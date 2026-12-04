@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**449 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**446 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 15 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 69 | 25 |
 | [Investments & Asset Management](#investments--asset-management) | 38 | 4 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 90 | 7 |
-| [Corporate Finance](#corporate-finance) | 77 | 6 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 88 | 7 |
+| [Corporate Finance](#corporate-finance) | 76 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 10 | 1 |
 | [Risk & Compliance](#risk--compliance) | 72 | 12 |
 | [Actuarial & Insurance](#actuarial--insurance) | 78 | 1 |
@@ -173,7 +173,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>90 open roles</sub>
+<sub>88 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -265,14 +265,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Air Products** | Accounting – Internal Audit, Intern | Allentown, PA | — | Aug 26 | [Apply ↗](https://coawp.com/go/55cb468a-c395-4473-b375-87d2952aad09?from=github-us-finance) |
 | ↳ | Accounting – Internal Audit, Intern | Allentown, PA | Spring 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/397571e5-aed9-49a5-93f7-54adc2d1b14f?from=github-us-finance) |
 | ↳ | IT & Cyber Audit, Intern | Allentown, PA | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/b5aae76c-e4c9-4065-8197-301f8275cacf?from=github-us-finance) |
-| **BNY** | Audit Program, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Aug 24 | [Apply ↗](https://coawp.com/go/5a5db3fd-3ca8-429b-b305-c0acae8737aa?from=github-us-finance) |
-| ↳ | Audit, Intern | Pittsburgh, PA<br><sub>Hybrid</sub> | Summer 2027 | Aug 24 | [Apply ↗](https://coawp.com/go/c120649a-e0b3-4191-a1b8-ed4df86c298c?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
 ## Corporate Finance
 
-<sub>77 open roles</sub>
+<sub>76 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -308,7 +306,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Citi** | Functions – Finance, Summer Associate | United States<br><sub>Hybrid</sub> | Summer 2027<br><sub>2 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/c6466d71-d80f-4d71-b6a2-7cdf9298cf77?from=github-us-finance) |
 | ↳ | Summer Associate – Finance Functions | Charlotte, NC<br><sub>Hybrid</sub> | Summer 2027<br><sub>2 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/80816ea1-a12a-4ebc-aa03-889fb3c82dbc?from=github-us-finance) |
 | **Baker Hughes** | Finance, Intern | Texas<br>Nevada | Summer 2027<br><sub>3 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/a1b21dad-a6ea-4766-9bc2-a3b15ea3bef0?from=github-us-finance) |
-| **ServiceNow** | Finance, Intern | Santa Clara, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/7841cf53-cc06-4ed8-9361-84c0d63727da?from=github-us-finance) |
 | **Aptiv (Wind River)** | Finance, Intern | Concord, NC | — | Oct 29 | [Apply ↗](https://coawp.com/go/7de96000-ac64-4dac-be46-8c40a9082419?from=github-us-finance) |
 | ↳ | Finance, Intern | Troy, MI | — | Oct 29 | [Apply ↗](https://coawp.com/go/d3f58ae3-c69e-4a01-90dc-626a1844d14a?from=github-us-finance) |
 | **Boston Scientific** | Finance & Accounting Emerging Leaders Program, Intern | Marlborough, MA | Summer 2028 | Oct 28 | [Apply ↗](https://coawp.com/go/2ca7fd49-e36c-4ff7-a190-6a5bdf101d29?from=github-us-finance) |
