@@ -15,9 +15,9 @@ If this list helps, star it so you can find it again and other students can find
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 89 | 26 |
 | [Investments & Asset Management](#investments--asset-management) | 38 | 4 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 90 | 7 |
-| [Corporate Finance](#corporate-finance) | 77 | 5 |
+| [Corporate Finance](#corporate-finance) | 77 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 11 | 1 |
-| [Risk & Compliance](#risk--compliance) | 73 | 11 |
+| [Risk & Compliance](#risk--compliance) | 73 | 12 |
 | [Actuarial & Insurance](#actuarial--insurance) | 78 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -297,6 +297,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | Finance – FP&A Analyst, Intern | Shelton, CT | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/895fc69b-04c2-43c0-8006-65b54f45f536?from=github-us-finance) |
 | **Mastronardi Produce** | Commercial Finance, Intern | Livonia, MI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/f88f2fd5-2b83-4ad4-85dd-6f84587434ef?from=github-us-finance) |
 | **Robinhood** | Corporate Treasury Operations, Intern | Washington, DC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/61673e15-2620-4e8a-be6f-f8a45db3ac89?from=github-us-finance) |
 | ↳ | Finance and Strategy, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/5f32694d-f9bd-4c3e-a281-a205de8452d9?from=github-us-finance) |
@@ -327,7 +328,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Adobe** | FP&A Finance & Reporting, Intern | San Jose, CA | Summer 2027<br><sub>5 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/7efd406d-6802-47ca-bd6c-ad16bb3b5a15?from=github-us-finance) |
 | **Citi** | Functions – Finance, Summer Associate | United States<br><sub>Hybrid</sub> | Summer 2027<br><sub>2 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/c6466d71-d80f-4d71-b6a2-7cdf9298cf77?from=github-us-finance) |
 | ↳ | Summer Associate – Finance Functions | Charlotte, NC<br><sub>Hybrid</sub> | Summer 2027<br><sub>2 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/80816ea1-a12a-4ebc-aa03-889fb3c82dbc?from=github-us-finance) |
-| **Hubbell** | Finance – FP&A Analyst, Intern | Shelton, CT | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/895fc69b-04c2-43c0-8006-65b54f45f536?from=github-us-finance) |
 | **Baker Hughes** | Finance, Intern | Texas<br>Nevada | Summer 2027<br><sub>3 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/a1b21dad-a6ea-4766-9bc2-a3b15ea3bef0?from=github-us-finance) |
 | **ServiceNow** | Finance, Intern | Santa Clara, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/7841cf53-cc06-4ed8-9361-84c0d63727da?from=github-us-finance) |
 | **Aptiv (Wind River)** | Finance, Intern | Concord, NC | — | Oct 29 | [Apply ↗](https://coawp.com/go/7de96000-ac64-4dac-be46-8c40a9082419?from=github-us-finance) |
@@ -403,6 +403,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | EHS, Intern | Broken Arrow, OK | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/2aa41101-2f1b-4efb-a29f-167025bb5095?from=github-us-finance) |
 | **Nestlé Canada** | Safety, Health & Environmental, Intern | Marysville, OH | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/6607f764-8425-4845-897d-a2cc34eea258?from=github-us-finance) |
 | **Robinhood** | Enterprise Risk Management, Intern | Washington, DC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/0cf99e22-e06a-4952-94f7-1233d41c415e?from=github-us-finance) |
 | ↳ | Crypto Compliance, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/015e9ddf-19bc-4b1f-bd97-24f2343a61b0?from=github-us-finance) |
@@ -443,7 +444,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **PCL Construction** | Accounting, Intern | Phoenix, AZ | — | Nov 7 | [Apply ↗](https://coawp.com/go/d393564a-b334-4850-8d38-326a43110d26?from=github-us-finance) |
 | ↳ | HSE, Intern | Long Beach, CA | — | Nov 7 | [Apply ↗](https://coawp.com/go/fd928a8a-af46-4825-98eb-1554d0488349?from=github-us-finance) |
 | **Emerson** | Environmental, Health, and Safety, Intern | Reno, NV | — | Nov 6 | [Apply ↗](https://coawp.com/go/25a2ec17-79c5-4bfe-9d24-c6a15128f268?from=github-us-finance) |
-| **Hubbell** | EHS, Intern | Broken Arrow, OK | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/2aa41101-2f1b-4efb-a29f-167025bb5095?from=github-us-finance) |
 | **Travelers** | Risk Control, Intern | Irvine, CA<br>Diamond Bar, CA<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/2d59e9b9-b850-4887-84a2-dc16edb805b1?from=github-us-finance) |
 | ↳ | Risk Control, Intern | Overland Park, KS<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/2ca1ef77-847a-4eda-b378-175157de8ff1?from=github-us-finance) |
 | ↳ | Risk Control, Intern | Saint Paul, MN<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/1d99df03-c7d2-4268-bb8e-8ef531fc50ed?from=github-us-finance) |
