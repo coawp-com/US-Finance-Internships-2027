@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**446 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**445 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Corporate Finance](#corporate-finance) | 76 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 10 | 1 |
 | [Risk & Compliance](#risk--compliance) | 72 | 12 |
-| [Actuarial & Insurance](#actuarial--insurance) | 78 | 1 |
+| [Actuarial & Insurance](#actuarial--insurance) | 77 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -455,7 +455,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>78 open roles</sub>
+<sub>77 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -535,8 +535,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Retirement Actuarial, Intern | St. Louis, MO<br>Detroit, MI<br><sub>Hybrid</sub> | — | Sep 2 | [Apply ↗](https://coawp.com/go/d89e1f0f-120d-478a-889c-39bd96c893df?from=github-us-finance) |
 | ↳ | Retirement Actuarial, Intern | Short Hills, NJ<br>Boston, MA | — | Sep 2 | [Apply ↗](https://coawp.com/go/3ce0ee51-9ae8-4fa1-a720-8264e337e542?from=github-us-finance) |
 | **Marsh McLennan** | Insurance, Intern | Fargo, ND | — | Aug 23 | [Apply ↗](https://coawp.com/go/78a8118f-efb2-4489-a5ff-d28fc668fc2a?from=github-us-finance) |
-| **Milliman** | Actuarial – FRM, Life, LTS, Co-op | Chicago, IL | Summer 2027 | Aug 12 | [Apply ↗](https://coawp.com/go/0b9cf34f-d8b1-497c-892d-7d24be6f4505?from=github-us-finance) |
-| **Marsh McLennan** | Insurance, Intern | Chesterfield, MO<br>Overland Park, KS | Summer 2027 | Jul 19 | [Apply ↗](https://coawp.com/go/2353bc1c-7b2b-483f-ba14-c0a74e1a9f99?from=github-us-finance) |
+| ↳ | Insurance, Intern | Chesterfield, MO<br>Overland Park, KS | Summer 2027 | Jul 19 | [Apply ↗](https://coawp.com/go/2353bc1c-7b2b-483f-ba14-c0a74e1a9f99?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
