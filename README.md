@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**445 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**446 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 15 | 0 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 69 | 25 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 70 | 25 |
 | [Investments & Asset Management](#investments--asset-management) | 38 | 4 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 88 | 7 |
 | [Corporate Finance](#corporate-finance) | 76 | 6 |
@@ -48,7 +48,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>69 open roles</sub>
+<sub>70 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -107,6 +107,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Summer Analyst – Technology | Boston, MA | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/b45625de-1d76-4c20-8e8a-5eb232607f33?from=github-us-finance) |
 | ↳ | Summer Analyst – Power, Energy & Infrastructure | Houston, TX | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/aa4c6e1c-db5a-44ff-a0e2-d842e8270d19?from=github-us-finance) |
 | **JLL** | Capital Markets, Intern | Los Angeles, CA | Summer 2027 | Oct 19 | [Apply ↗](https://coawp.com/go/a0fafb54-70c6-404e-9e61-b3c2a30a6394?from=github-us-finance) |
+| **Stifel** | Capital Structure Advisory MBA Summer Associate | New York City, NY | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/77308d18-5b00-401f-8eee-05495c261935?from=github-us-finance) |
 | **RBC** | Global Markets Summer Analyst – Securitization Financing | Wilmington, DE | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/ef8791cc-a828-43b9-ac81-d10c0339f91c?from=github-us-finance) |
 | **Citi** | Banking – Investment Banking Summer Associate | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/a507dd8a-fb48-4a70-927d-5aa6828024df?from=github-us-finance) |
 | ↳ | Banking – Investment Banking, Summer Associate | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/5e055459-2437-4717-b1ac-edc52384e09d?from=github-us-finance) |
