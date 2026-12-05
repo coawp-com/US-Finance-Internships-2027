@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**430 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**429 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 15 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 63 | 25 |
 | [Investments & Asset Management](#investments--asset-management) | 38 | 5 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 86 | 7 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 85 | 7 |
 | [Corporate Finance](#corporate-finance) | 71 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 10 | 1 |
 | [Risk & Compliance](#risk--compliance) | 69 | 12 |
@@ -167,7 +167,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>86 open roles</sub>
+<sub>85 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -183,7 +183,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cardinal Health** | Accounts Payable, Intern | Dublin, OH<br><sub>Hybrid</sub> | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/df4838f0-c194-41f4-90a5-767abac1b2dc?from=github-us-finance) |
 | **Kroll** | Transfer Pricing, Intern | Boston, MA | — | Nov 24 | [Apply ↗](https://coawp.com/go/57ee2321-9d52-4b06-b943-1aebc693c714?from=github-us-finance) |
 | **Brown & Brown** | Accounting, Intern | San Diego, CA | — | Nov 23 | [Apply ↗](https://coawp.com/go/cfd398fc-4978-4968-93eb-056137490bb9?from=github-us-finance) |
-| **Kiewit** | Accounting/​Audit, Intern | Omaha, NE | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/8d0a8d6e-588b-4bd7-84b5-8baae9e15bf7?from=github-us-finance) |
 | **Dow** | Administrative Functional Controllers, Co-op | Midland, MI | — | Nov 19 | [Apply ↗](https://coawp.com/go/3c8d298b-54ec-4485-a431-51958cc0755f?from=github-us-finance) |
 | **Watts Water Technologies** | Internal Audit, Intern | North Andover, MA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/293e9f70-d971-4ed3-872c-2e315ab5ff36?from=github-us-finance) |
 | **Juniper Square** | Associate – Fund Administration, Intern | United States<br><sub>Remote</sub> | Winter 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/8d5e7020-a5ba-4213-930f-e80673bd0678?from=github-us-finance) |
