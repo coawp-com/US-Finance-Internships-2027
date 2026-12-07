@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**235 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**234 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 0 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 35 | 2 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 34 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 27 | 3 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 44 | 4 |
 | [Corporate Finance](#corporate-finance) | 44 | 5 |
@@ -40,11 +40,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>35 open roles</sub>
+<sub>34 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | Los Angeles, CA | Summer 2028 | Dec 1 | [Apply ↗](https://coawp.com/go/204716f0-8409-4d72-9b8b-4cb916da804f?from=github-us-finance) |
 | **Robinhood** | Capital Markets, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/1525ddd6-ed7c-4870-9020-449ac926e6c5?from=github-us-finance) |
 | **Stifel** | Capital Structure Advisory Summer Analyst | New York City, NY | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/076aa63f-2679-4a0d-b6ea-0a771cdfa05d?from=github-us-finance) |
 | ↳ | Investment Banking Summer Analyst | Chicago, IL | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/67a0094a-4608-45f3-8f47-6baee7ab7e30?from=github-us-finance) |
