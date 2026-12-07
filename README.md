@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**232 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**228 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,12 +13,12 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 34 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 27 | 3 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 43 | 4 |
+| [Investments & Asset Management](#investments--asset-management) | 26 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 42 | 4 |
 | [Corporate Finance](#corporate-finance) | 43 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
 | [Risk & Compliance](#risk--compliance) | 44 | 4 |
-| [Actuarial & Insurance](#actuarial--insurance) | 32 | 2 |
+| [Actuarial & Insurance](#actuarial--insurance) | 30 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -83,7 +83,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>27 open roles</sub>
+<sub>26 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -106,8 +106,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Summer Associate – Real Estate Development | New York City, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/8921c426-2df5-43dd-9dd4-bff270155eba?from=github-us-finance) |
 | ↳ | Summer Associate (MBA) – Real Estate Investments | New York City, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/cfe186a4-c183-4ad4-9019-5a3b0888c93a?from=github-us-finance) |
 | **Point72** | Academy Investment Analyst Program, Intern | United States | Summer 2028<br><sub>3 months</sub> | Oct 19 | [Apply ↗](https://coawp.com/go/1e9198b9-6bc2-43f2-8e44-f80473c426d5?from=github-us-finance) |
-| **RGA** | Investments – Private Debt & Equity, Intern | Chesterfield, MO | Summer 2027 | Oct 18 | [Apply ↗](https://coawp.com/go/be6d70de-2d20-47c5-bab0-e8a5538876e6?from=github-us-finance) |
-| **Point72** | Sector Analyst – Proprietary Research, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/0531e39b-1ac7-46e4-921b-2dd8eb935645?from=github-us-finance) |
+| ↳ | Sector Analyst – Proprietary Research, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/0531e39b-1ac7-46e4-921b-2dd8eb935645?from=github-us-finance) |
 | ↳ | Fundamental Researcher – Canvas, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/7c364cbf-bfb3-4ad0-a669-b414ec2a8e0f?from=github-us-finance) |
 | **S&P Global** | Ratings Analytical, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/e0154bf7-c7b0-4528-8340-b7632166ea85?from=github-us-finance) |
 | **Robinhood** | Investment Analyst MBA, Intern | Menlo Park, CA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/371a13f0-e382-464f-887c-26cf34e32a43?from=github-us-finance) |
@@ -119,7 +118,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>43 open roles</sub>
+<sub>42 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -150,7 +149,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Hologic** | Internal Audit, Intern | Marlborough, MA | — | Nov 4 | [Apply ↗](https://coawp.com/go/b84b745f-f65d-42bc-8eb0-327cc0b16e98?from=github-us-finance) |
 | **Expeditors** | Accounting Agent, Intern | Kansas City, MO | — | Nov 3 | [Apply ↗](https://coawp.com/go/7a6a54ce-d855-4f80-95bc-9815ce12f6be?from=github-us-finance) |
 | **Arch Insurance** | Internal Audit, Intern | Raleigh, NC | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/be215221-93be-4780-aff7-5b439527a2f4?from=github-us-finance) |
-| **RGA** | Finance & Accounting, Intern | Chesterfield, MO | — | Nov 2 | [Apply ↗](https://coawp.com/go/96e533e7-c400-4bdd-8569-b8582c762c5a?from=github-us-finance) |
 | **Howmet Aerospace** | Finance, Intern | Hampton, VA | Summer 2027<br><sub>3 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/14e4bbc4-136d-4f6e-8c34-0dd5835c535c?from=github-us-finance) |
 | **Nelnet** | Finance & Accounting, Intern | Lincoln, NE | — | Oct 20 | [Apply ↗](https://coawp.com/go/fdf71872-428b-460a-ae57-3df92563378a?from=github-us-finance) |
 | **Texas Instruments** | Corporate Audit, Intern | Dallas, TX | — | Oct 15 | [Apply ↗](https://coawp.com/go/f334f3fd-00a7-4875-ab31-0361bf6e489d?from=github-us-finance) |
@@ -287,12 +285,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>32 open roles</sub>
+<sub>30 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Chubb** | Underwriting, Intern | New York City, NY | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/81b8b2eb-ec50-48bb-914a-ce124294c253?from=github-us-finance) |
-| **RGA** | Global Valuation Operations, Intern | Chesterfield, MO | — | Dec 2 | [Apply ↗](https://coawp.com/go/d6a0528d-23ee-417a-be4b-21f76af33fde?from=github-us-finance) |
 | **Zurich Canada** | Underwriting, Intern | Irvine, CA | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/f2ef7cc2-c087-419c-be06-4fc45658dc0f?from=github-us-finance) |
 | **Athene** | Annuity Product Support, Intern | West Des Moines, IA | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/5c3bf114-4f3f-44d3-bfbf-55f3a4e60ff4?from=github-us-finance) |
 | **WTW** | Corporate Risk and Broking – Facultative Reinsurance, Intern | New York City, NY<br><sub>Hybrid</sub> | — | Nov 17 | [Apply ↗](https://coawp.com/go/d9387461-1ef4-44ba-b686-5bf87801a0f7?from=github-us-finance) |
@@ -302,7 +299,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Underwriting, Intern | Boston, MA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/e9d8036d-ac38-41ad-ac60-03239862d735?from=github-us-finance) |
 | ↳ | Underwriting, Intern | Maitland, FL | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/4206b76e-1434-4c46-b8fc-9074de45794e?from=github-us-finance) |
 | **SCOR** | Operations, Intern | Charlotte, NC | — | Nov 10 | [Apply ↗](https://coawp.com/go/c523cdd0-8d4d-4cf9-80b4-c4376882ebf0?from=github-us-finance) |
-| **RGA** | Underwriting, Intern | Chesterfield, MO | — | Oct 29 | [Apply ↗](https://coawp.com/go/4ae18890-72a5-4d60-9b5a-1c50e17bf99c?from=github-us-finance) |
 | **Arch Insurance** | Premium Audit, Intern | Saint Paul, MN | — | Oct 21 | [Apply ↗](https://coawp.com/go/a92c1bd9-e6bb-4bc9-8c00-b7b297ddf2bb?from=github-us-finance) |
 | **Everest** | Actuarial Program, Intern | Warren Township, NJ | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/cec701e9-7e0d-4e70-8222-3c01586d8825?from=github-us-finance) |
 | ↳ | Underwriter Program, Intern | Warren Township, NJ<br>Miami, FL<br><sub>+1 more</sub> | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/9c4ec9dc-9a67-4b1a-a2b1-259c23ccae1f?from=github-us-finance) |
