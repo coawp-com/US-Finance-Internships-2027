@@ -2,7 +2,9 @@
 
 # US Finance Internships 2027
 
-**216 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**212 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+
+Top cities: New York City, Chicago, Houston, Boston and San Francisco. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 34 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 24 | 2 |
+| [Investments & Asset Management](#investments--asset-management) | 20 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 4 |
 | [Corporate Finance](#corporate-finance) | 40 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
@@ -83,20 +85,16 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>24 open roles</sub>
+<sub>20 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Brookfield Properties** | Logistics, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/84546aab-9dc2-402c-b9f2-eacc8d88fc99?from=github-us-finance) |
 | **Stifel** | Investment Team, Intern | New York City, NY | — | Dec 1 | [Apply ↗](https://coawp.com/go/5cc9f41a-5b2a-4965-9e98-8715b79d104f?from=github-us-finance) |
 | ↳ | Eaton Partners Project Management/​Execution Summer Analyst | Stamford, CT | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/6dcb410f-8cc0-440a-abac-3385f3a7ed5f?from=github-us-finance) |
 | ↳ | Investment Processes and Project Management, Intern | Cincinnati, OH | — | Nov 25 | [Apply ↗](https://coawp.com/go/52998716-7801-41e3-a010-29d2961ca329?from=github-us-finance) |
 | **iCapital** | Investment Due Diligence, Intern | New York City, NY | Summer 2027<br><sub>2 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/9c83725d-24cd-4cd5-a3e8-34108a061ccb?from=github-us-finance) |
 | ↳ | Investment Strategy, Intern | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/8e7ad4fe-6513-4674-bb3f-dcc485bfdb03?from=github-us-finance) |
 | ↳ | Portfolio Management, Intern | New York City, NY | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/30506b7a-49da-464d-885e-5b8fa38c744c?from=github-us-finance) |
-| **Brookfield Properties** | Logistics, Intern | Dallas, TX | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/c8472bf8-303f-497c-a0e3-7ac4bd95e443?from=github-us-finance) |
-| ↳ | Industrial Asset Management, Intern | East Rutherford, NJ | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/025e7d2d-1311-4413-9a85-12005c671a5c?from=github-us-finance) |
-| ↳ | Logistics, Intern | Atlanta, GA | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/c5957e2d-7ddd-4bcf-bbc4-50fd9bb6f2e2?from=github-us-finance) |
 | **Zurich Canada** | Investment Management, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/89fcda88-61e9-4452-9397-f3c483e79fa0?from=github-us-finance) |
 | **BNY** | Program – Investments, Intern | Pittsburgh, PA | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/562f6d0f-ce2b-4f06-8ae4-77e0806f5e9c?from=github-us-finance) |
 | **StepStone Group** | Private Debt Summer Senior Associate | New York City, NY | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/75268fc5-0e98-4c62-aad7-a1a6de1f2299?from=github-us-finance) |
@@ -310,6 +308,24 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
+## Questions
+
+### Where do these roles come from?
+
+From each employer's own job board, read every 2 hours. A role is added when the employer posts it and taken off when it closes, and Apply goes to the employer's own posting.
+
+### Internship or co-op?
+
+Both are here. A co-op is a work term taken as part of a school's co-op program; an internship usually isn't, and often runs one summer. Each role's Term column shows when it starts and how long it runs, where the posting says.
+
+### Can I use the data?
+
+Yes. Every role here is in [listings.json](listings.json), rewritten every 2 hours, under [CC BY 4.0](LICENSE): use it freely, with a link back to [coawp.com](https://coawp.com).
+
+### Who runs this list?
+
+[Jaskaran Shergill](https://github.com/jaskaran-shergill), who built [coawp.com](https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-finance). A role closed, wrong or missing? [Open an issue](https://github.com/coawp-com/US-Finance-Internships-2027/issues/new/choose).
+
 ---
 
-<sub>Every role here is read from the employer's own job board by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-finance">coawp.com</a>, and this page is rewritten every 2 hours. Apply takes you to the employer's own posting. Spotted a closed role or a mistake? <a href="https://github.com/coawp-com/US-Finance-Internships-2027/issues/new/choose">Report it</a>. Building something? Every role is in <a href="listings.json">listings.json</a>, free to use with a link back to coawp.com.</sub>
+<sub>Rewritten by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-finance">coawp.com</a> every 2 hours.</sub>
