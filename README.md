@@ -16,10 +16,10 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 6 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 35 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 19 | 0 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 6 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 7 |
 | [Corporate Finance](#corporate-finance) | 37 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
-| [Risk & Compliance](#risk--compliance) | 40 | 4 |
+| [Risk & Compliance](#risk--compliance) | 40 | 5 |
 | [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -117,6 +117,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Gerdau** | Accounting, Intern | Fort Smith, AR | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/79cef23a-6542-457c-9398-34830ab22b83?from=github-us-finance) |
 | **DV Trading** | Accounting, Intern | Chicago, IL | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/1a2a3a75-1441-449f-ad05-9c41449c189a?from=github-us-finance) |
 | **MongoDB** | Tax, Intern | New York City, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/adc14cac-ebd9-4868-b0e0-7f316f3763a8?from=github-us-finance) |
 | **BMW Group (BMW Canada)** | Accounting, Intern | Greer, SC | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/8e0f1e30-3eda-4942-ac26-ca7d4ab5f5ef?from=github-us-finance) |
@@ -143,7 +144,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Finance – FP&A & Controllership, Intern | Centralia, MO | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/e9be71b4-a830-4fbd-a4b3-f5882cde2b64?from=github-us-finance) |
 | **Tower Research Capital** | Finance, Intern | New York City, NY | — | Nov 10 | [Apply ↗](https://coawp.com/go/ebfa2a75-7114-44b9-aab6-d1edbabeb9a5?from=github-us-finance) |
 | **SharkNinja** | Accounting, Intern | Needham, MA | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/c0b9d2ee-bbfe-4776-bd04-76121bebccf2?from=github-us-finance) |
-| **Gerdau** | Accounting, Intern | Fort Smith, AR | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/79cef23a-6542-457c-9398-34830ab22b83?from=github-us-finance) |
 | **Expeditors** | Accounting Agent, Intern | Kansas City, MO | — | Nov 3 | [Apply ↗](https://coawp.com/go/7a6a54ce-d855-4f80-95bc-9815ce12f6be?from=github-us-finance) |
 | **Howmet Aerospace** | Finance, Intern | Hampton, VA | Summer 2027<br><sub>3 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/14e4bbc4-136d-4f6e-8c34-0dd5835c535c?from=github-us-finance) |
 | **Texas Instruments** | Corporate Audit, Intern | Dallas, TX | — | Oct 15 | [Apply ↗](https://coawp.com/go/f334f3fd-00a7-4875-ab31-0361bf6e489d?from=github-us-finance) |
@@ -224,6 +224,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Westinghouse Electric** | Compliance, Intern | Cranberry Township, PA | — | Dec 8 | [Apply ↗](https://coawp.com/go/3edcca39-8c85-4006-b04f-1b4c0da0c2e8?from=github-us-finance) |
 | **AbbVie** | Audit & Inspection, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/32f94213-6eca-4868-a1d6-b8a124d3c7ec?from=github-us-finance) |
 | **BMW Group (BMW Canada)** | Environmental Management, Intern | Spartanburg, SC | — | Dec 6 | [Apply ↗](https://coawp.com/go/407df923-6f2d-40b5-8db9-70116cfaae4b?from=github-us-finance) |
 | **PCL Construction** | Accounting, Intern | Phoenix, AZ | — | Dec 6 | [Apply ↗](https://coawp.com/go/d393564a-b334-4850-8d38-326a43110d26?from=github-us-finance) |
@@ -249,7 +250,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Colas Canada** | Environmental, Intern | Cheyenne, WY | — | Nov 12 | [Apply ↗](https://coawp.com/go/a5b901b9-d226-4ac6-825b-cb5712c0eba5?from=github-us-finance) |
 | **Kiewit** | Safety – Marine, Intern | Houston, TX | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/52690061-fe78-4d2d-9162-4e3c8b8c7649?from=github-us-finance) |
 | **Charles River Laboratories** | Environmental Health and Safety, Intern | Mattawan, MI | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/8ed7e960-c694-4de5-b9e5-e777f594387d?from=github-us-finance) |
-| **Westinghouse Electric** | Compliance, Intern | Cranberry Township, PA | — | Nov 9 | [Apply ↗](https://coawp.com/go/3edcca39-8c85-4006-b04f-1b4c0da0c2e8?from=github-us-finance) |
 | **Emerson** | Environmental, Health, and Safety, Intern | Reno, NV | — | Nov 6 | [Apply ↗](https://coawp.com/go/25a2ec17-79c5-4bfe-9d24-c6a15128f268?from=github-us-finance) |
 | **Ericsson** | Networks EHS, Intern | Plano, TX | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/6b16d446-3c48-4613-85be-0f249cd46cb9?from=github-us-finance) |
 | **McCormick** | Quality and Regulatory, Intern | Geneva, IL | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/68253690-b98b-434d-8cb9-9ada9b8b38e9?from=github-us-finance) |
