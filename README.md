@@ -16,10 +16,10 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 5 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 33 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 19 | 0 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 37 | 3 |
-| [Corporate Finance](#corporate-finance) | 33 | 2 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 37 | 2 |
+| [Corporate Finance](#corporate-finance) | 33 | 1 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
-| [Risk & Compliance](#risk--compliance) | 38 | 3 |
+| [Risk & Compliance](#risk--compliance) | 38 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
