@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 7 |
 | [Corporate Finance](#corporate-finance) | 37 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
-| [Risk & Compliance](#risk--compliance) | 40 | 5 |
+| [Risk & Compliance](#risk--compliance) | 40 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -224,6 +224,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Charles River Laboratories** | Environmental Health and Safety, Intern | Mattawan, MI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/8ed7e960-c694-4de5-b9e5-e777f594387d?from=github-us-finance) |
 | **Westinghouse Electric** | Compliance, Intern | Cranberry Township, PA | — | Dec 8 | [Apply ↗](https://coawp.com/go/3edcca39-8c85-4006-b04f-1b4c0da0c2e8?from=github-us-finance) |
 | **AbbVie** | Audit & Inspection, Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/32f94213-6eca-4868-a1d6-b8a124d3c7ec?from=github-us-finance) |
 | **BMW Group (BMW Canada)** | Environmental Management, Intern | Spartanburg, SC | — | Dec 6 | [Apply ↗](https://coawp.com/go/407df923-6f2d-40b5-8db9-70116cfaae4b?from=github-us-finance) |
@@ -249,7 +250,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **AGCO** | Environmental, Health & Safety, Intern | Hesston, KS | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/fe13bbf2-3144-47f0-81ca-0e3cbf137ea5?from=github-us-finance) |
 | **Colas Canada** | Environmental, Intern | Cheyenne, WY | — | Nov 12 | [Apply ↗](https://coawp.com/go/a5b901b9-d226-4ac6-825b-cb5712c0eba5?from=github-us-finance) |
 | **Kiewit** | Safety – Marine, Intern | Houston, TX | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/52690061-fe78-4d2d-9162-4e3c8b8c7649?from=github-us-finance) |
-| **Charles River Laboratories** | Environmental Health and Safety, Intern | Mattawan, MI | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/8ed7e960-c694-4de5-b9e5-e777f594387d?from=github-us-finance) |
 | **Emerson** | Environmental, Health, and Safety, Intern | Reno, NV | — | Nov 6 | [Apply ↗](https://coawp.com/go/25a2ec17-79c5-4bfe-9d24-c6a15128f268?from=github-us-finance) |
 | **Ericsson** | Networks EHS, Intern | Plano, TX | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/6b16d446-3c48-4613-85be-0f249cd46cb9?from=github-us-finance) |
 | **McCormick** | Quality and Regulatory, Intern | Geneva, IL | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/68253690-b98b-434d-8cb9-9ada9b8b38e9?from=github-us-finance) |
