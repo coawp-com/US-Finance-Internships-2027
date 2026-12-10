@@ -16,8 +16,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 6 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 34 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 20 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 8 |
-| [Corporate Finance](#corporate-finance) | 34 | 5 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 41 | 7 |
+| [Corporate Finance](#corporate-finance) | 34 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
 | [Risk & Compliance](#risk--compliance) | 35 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 19 | 1 |
