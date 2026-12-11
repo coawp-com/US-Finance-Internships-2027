@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**190 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**191 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Boston. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,8 +16,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 6 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 34 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 20 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 40 | 10 |
-| [Corporate Finance](#corporate-finance) | 34 | 4 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 42 | 12 |
+| [Corporate Finance](#corporate-finance) | 33 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
 | [Risk & Compliance](#risk--compliance) | 34 | 7 |
 | [Actuarial & Insurance](#actuarial--insurance) | 20 | 2 |
@@ -113,10 +113,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>40 open roles</sub>
+<sub>42 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Planet** | Finance & Accounting, Intern | San Francisco, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/1c76028c-0254-448e-a899-f879760723e5?from=github-us-finance) |
+| **AMETEK** | Accounting, Intern | Collegeville, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/7d801a0b-9c77-4c0b-a078-c0a147ef806b?from=github-us-finance) |
 | **Hubbell** | Accounting – Revenue & Compliance, Intern | St. Louis, MO | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/20a7c2cb-ae38-415a-a173-c1837da1f610?from=github-us-finance) |
 | ↳ | Finance – Fixed Assets, Intern | Leeds, AL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/17e35d06-c101-422f-ad06-2d3b997ae8d1?from=github-us-finance) |
 | ↳ | Finance – FP&A & Controllership, Intern | Centralia, MO | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/e9be71b4-a830-4fbd-a4b3-f5882cde2b64?from=github-us-finance) |
@@ -162,14 +164,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>34 open roles</sub>
+<sub>33 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **SentinelOne** | Financial Planning & Analysis, Intern | United States<br><sub>Remote</sub> | — | Dec 8 | [Apply ↗](https://coawp.com/go/870e2626-a1e6-45ef-ae32-e5c1abebfed5?from=github-us-finance) |
 | **MongoDB** | Finance, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ed4c8cc5-4774-4305-a270-22545cb2ffc7?from=github-us-finance) |
 | **Nestlé Canada** | Finance & Accounting, Intern | Arlington, VA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/5873cb5b-1235-4934-83aa-e1e1623f0d74?from=github-us-finance) |
-| **Nokia** | Corporate Development, Co-op | United States | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/a51de41b-4518-4d4e-a8fe-c3b9a129d84a?from=github-us-finance) |
 | **Hubbell** | Finance – FP&A Analyst, Intern | Shelton, CT | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/895fc69b-04c2-43c0-8006-65b54f45f536?from=github-us-finance) |
 | **Mastronardi Produce** | Commercial Finance, Intern | Livonia, MI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/f88f2fd5-2b83-4ad4-85dd-6f84587434ef?from=github-us-finance) |
 | **Robinhood** | Corporate Treasury Operations, Intern | Washington, DC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/61673e15-2620-4e8a-be6f-f8a45db3ac89?from=github-us-finance) |
