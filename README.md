@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**231 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**232 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Boston. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 6 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 33 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 23 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 45 | 11 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 46 | 11 |
 | [Corporate Finance](#corporate-finance) | 44 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
 | [Risk & Compliance](#risk--compliance) | 39 | 4 |
@@ -115,7 +115,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>45 open roles</sub>
+<sub>46 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -132,6 +132,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **PCL Construction** | Accounting, Intern | Phoenix, AZ | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/382d24e3-3575-4181-932e-a7311f6fb152?from=github-us-finance) |
 | **Nestlé Canada** | Finance Controlling, Intern | New York City, NY | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/471bb188-4d52-4b53-887d-4acc3ea913f4?from=github-us-finance) |
 | **Kiewit** | Finance Analyst, Intern | Lenexa, KS | — | Dec 4 | [Apply ↗](https://coawp.com/go/e67b29d0-392e-447d-b05b-61ad392990aa?from=github-us-finance) |
+| **Marmon Holdings** | Finance, Intern | Milford, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/8beb8e00-691b-45c3-a0c0-5b4f639c7dda?from=github-us-finance) |
 | **Minitab** | Accounting – Accounts Receivables, Intern | State College, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/405da37b-5292-46c9-9fb4-1fe1984995c2?from=github-us-finance) |
 | **Robinhood** | Financial Analyst, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/3e562a6c-15a9-44b9-8117-30c024d60f20?from=github-us-finance) |
 | ↳ | Internal Audit, Intern | Menlo Park, CA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/cc8ed441-bf9f-4b70-9185-23b4078c1744?from=github-us-finance) |
