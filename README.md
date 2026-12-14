@@ -13,11 +13,11 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 1 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 57 | 1 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 0 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 57 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 23 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 47 | 11 |
-| [Corporate Finance](#corporate-finance) | 47 | 5 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 47 | 9 |
+| [Corporate Finance](#corporate-finance) | 47 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 2 | 0 |
 | [Risk & Compliance](#risk--compliance) | 43 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 39 | 4 |
