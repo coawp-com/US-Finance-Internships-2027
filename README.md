@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**267 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**268 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Boston. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 7 | 0 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 8 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 57 | 0 |
 | [Investments & Asset Management](#investments--asset-management) | 23 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 47 | 10 |
@@ -26,12 +26,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Quantitative Finance & Trading
 
-<sub>7 open roles</sub>
+<sub>8 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **JPMorgan Chase** | Quantitative Research Analyst – Markets, Intern | New York City, NY | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/91c29b92-3324-4048-b612-fd5a2ac22b23?from=github-us-finance) |
 | **BMO** | Global Markets Technical Summer Analyst | New York City, NY | Summer 2028 | Nov 29 | [Apply ↗](https://coawp.com/go/9c925a3a-4051-452c-862d-2cbee94f8fc2?from=github-us-finance) |
+| **PIMCO** | PhD/​MFE Quantitative Portfolio Manager, Intern | Newport Beach, CA | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/a8bc0c02-e077-4f2f-9c0d-95d3a641e7ee?from=github-us-finance) |
 | **JPMorgan Chase** | Quantitative Research Associate – Markets, Intern | New York City, NY | Summer 2027 | Aug 4 | [Apply ↗](https://coawp.com/go/432c5671-d028-486e-abfb-95905a8fd253?from=github-us-finance) |
 | **DRW** | Quantitative Trading Analyst, Intern | Chicago, IL | Summer 2027 | Jul 13 | [Apply ↗](https://coawp.com/go/f74c84cc-55ee-4b0d-936e-8a32225e166a?from=github-us-finance) |
 | ↳ | Quantitative Research, Intern | Chicago, IL | — | Jul 13 | [Apply ↗](https://coawp.com/go/89790ba1-b945-42e4-9b0b-5ae40178d336?from=github-us-finance) |
