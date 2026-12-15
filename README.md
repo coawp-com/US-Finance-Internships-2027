@@ -2,9 +2,9 @@
 
 # US Finance Internships 2027
 
-**467 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**471 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, Chicago, San Francisco, Houston and Boston. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
+Top cities: New York City, Chicago, San Francisco, Boston and Houston. Terms: Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -15,11 +15,11 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 13 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 71 | 5 |
-| [Investments & Asset Management](#investments--asset-management) | 39 | 4 |
+| [Investments & Asset Management](#investments--asset-management) | 40 | 5 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 116 | 28 |
 | [Corporate Finance](#corporate-finance) | 83 | 10 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 15 | 3 |
-| [Risk & Compliance](#risk--compliance) | 74 | 13 |
+| [Risk & Compliance](#risk--compliance) | 77 | 13 |
 | [Actuarial & Insurance](#actuarial--insurance) | 56 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -128,10 +128,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>39 open roles</sub>
+<sub>40 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Brookfield** | Investment, Intern | Los Angeles, CA | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/d89adfeb-6750-45d0-8ddd-f75d932d5e87?from=github-us-finance) |
 | **Zurich Canada** | Investment Management, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 12 | [Apply ↗](https://coawp.com/go/89fcda88-61e9-4452-9397-f3c483e79fa0?from=github-us-finance) |
 | **GCM Grosvenor** | Sophomore PE Secondaries Insight Day, Intern | Chicago, IL | Summer 2028 | Dec 10 | [Apply ↗](https://coawp.com/go/460c0e6e-e617-4b95-9cc2-cecf3c4aa8b1?from=github-us-finance) |
 | **Healthpeak Properties** | Summer Analyst – Senior Housing Asset Management | Irvine, CA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/b4a95502-8d2c-4863-aebd-5cee8d297110?from=github-us-finance) |
@@ -417,7 +418,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>74 open roles</sub>
+<sub>77 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -458,6 +459,9 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Robinhood** | Enterprise Risk Management, Intern | Washington, DC | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/0cf99e22-e06a-4952-94f7-1233d41c415e?from=github-us-finance) |
 | ↳ | Crypto Compliance, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/015e9ddf-19bc-4b1f-bd97-24f2343a61b0?from=github-us-finance) |
 | **Fortive** | EHS Specialist, Intern | Keene, NH | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/63a26c59-607c-49a2-8320-a180d037c916?from=github-us-finance) |
+| **State Street** | Centralized Modeling, Analytics and Operations, Intern | Boston, MA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/e24a5d26-b4d5-4b5e-a91d-c248351b354b?from=github-us-finance) |
+| ↳ | Enterprise Risk Management – Interest Rate Risk, Intern | Boston, MA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/a9054036-3eff-4ec9-9951-6ab95aad3cd3?from=github-us-finance) |
+| ↳ | Enterprise Risk Management – Market Risk, Intern | Boston, MA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/20c34cb7-68b6-4142-9fee-d753463f2805?from=github-us-finance) |
 | **ContiTech** | EHS (Environmental Health & Safety), Co-op | Marysville, OH | — | Nov 30 | [Apply ↗](https://coawp.com/go/3ee710a4-d8bc-4e9b-aee2-f6787609b33b?from=github-us-finance) |
 | **BetaNXT** | Enterprise Risk & Audit, Intern | New York City, NY | Summer 2027 | Nov 27 | [Apply ↗](https://coawp.com/go/4d06525a-62fa-4f53-b9f8-ca95de856053?from=github-us-finance) |
 | **Fortive** | EHS, Intern | Everett, WA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/12491e80-b402-4a98-a432-49bcecb98757?from=github-us-finance) |
