@@ -16,11 +16,11 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 13 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 74 | 9 |
 | [Investments & Asset Management](#investments--asset-management) | 41 | 4 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 134 | 20 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 133 | 20 |
 | [Corporate Finance](#corporate-finance) | 84 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 16 | 4 |
 | [Risk & Compliance](#risk--compliance) | 83 | 15 |
-| [Actuarial & Insurance](#actuarial--insurance) | 59 | 5 |
+| [Actuarial & Insurance](#actuarial--insurance) | 60 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -181,7 +181,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>134 open roles</sub>
+<sub>133 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -237,7 +237,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Tax JD, Intern | Los Angeles, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/54b7f43e-b7c2-478a-b653-14254b8b0277?from=github-us-finance) |
 | ↳ | Tax JD, Intern | Sacramento, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/76c910b7-b47e-4210-83ff-11572259e08e?from=github-us-finance) |
 | **UHY** | Audit, Intern | West Hartford, CT | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/0d150533-83c8-4377-9516-d1191411ba63?from=github-us-finance) |
-| **Kiewit** | Finance Analyst, Intern | Lenexa, KS | — | Dec 4 | [Apply ↗](https://coawp.com/go/e67b29d0-392e-447d-b05b-61ad392990aa?from=github-us-finance) |
 | **Xometry** | SEC Reporting & Technical Accounting, Intern | North Bethesda, MD | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/a28d6e64-16b3-418b-80b6-d2c3af3e73c6?from=github-us-finance) |
 | **Lucid Motors** | Accounting, Intern | New Hampshire | — | Dec 4 | [Apply ↗](https://coawp.com/go/275778b9-044a-4ad1-92c8-5f988e734010?from=github-us-finance) |
 | **Marmon Holdings** | Finance, Intern | Milford, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/8beb8e00-691b-45c3-a0c0-5b4f639c7dda?from=github-us-finance) |
@@ -534,11 +533,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>59 open roles</sub>
+<sub>60 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Arch Insurance** | Professional Liability Underwriting, Intern | Chicago, IL | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/fdeb0f88-72de-4a3f-83a7-8e03e8e847ac?from=github-us-finance) |
+| **Intermountain Healthcare** | Actuarial, Intern | Murray, UT<br><sub>Remote</sub> | — | Dec 14 | [Apply ↗](https://coawp.com/go/17608233-cf69-46b1-9e7b-8dbc30bbbce8?from=github-us-finance) |
 | **W.R. Berkley** | Underwriting, Intern | Chicago, IL | — | Dec 14 | [Apply ↗](https://coawp.com/go/e6c908c8-8398-4911-aba7-188f6f25b616?from=github-us-finance) |
 | **Zurich Canada** | Underwriting, Intern | Denver, CO | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/33c259ed-a7ab-4c7e-b186-0f1b3d8c3cce?from=github-us-finance) |
 | ↳ | Underwriting, Intern | Maitland, FL | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/4206b76e-1434-4c46-b8fc-9074de45794e?from=github-us-finance) |
