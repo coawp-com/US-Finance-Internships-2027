@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**504 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**502 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Boston and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,8 +16,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 13 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 74 | 9 |
 | [Investments & Asset Management](#investments--asset-management) | 41 | 4 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 133 | 21 |
-| [Corporate Finance](#corporate-finance) | 84 | 8 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 132 | 20 |
+| [Corporate Finance](#corporate-finance) | 83 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 16 | 4 |
 | [Risk & Compliance](#risk--compliance) | 84 | 15 |
 | [Actuarial & Insurance](#actuarial--insurance) | 59 | 6 |
@@ -181,12 +181,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>133 open roles</sub>
+<sub>132 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Custom Truck One Source** | Internal Audit, Intern | Overland Park, KS | — | Dec 16 | [Apply ↗](https://coawp.com/go/392d7307-a696-4869-85be-ceec77a60cda?from=github-us-finance) |
-| **Enterprise Mobility Canada** | Accounting, Intern | Honolulu, HI | Spring 2027<br><sub>4 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/dca92cb6-2d20-4622-ac42-a996cb793820?from=github-us-finance) |
 | **Cerity Partners** | Tax Admin, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Spring 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/cde0b735-34c0-45fa-8cee-9efcd792e2c3?from=github-us-finance) |
 | **Crowe** | Accounting Advisory, Intern | Concord, NC<br>New York City, NY | — | Dec 13 | [Apply ↗](https://coawp.com/go/c660d03c-5ff1-4a46-846f-6e3736fb1109?from=github-us-finance) |
 | ↳ | Audit, Intern | Concord, NC<br>Washington, DC<br><sub>+6 more</sub> | Winter 2028<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/84fabbac-846f-4e09-bc05-50417f16bb11?from=github-us-finance) |
@@ -323,7 +322,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>84 open roles</sub>
+<sub>83 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -362,7 +361,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **DTCC** | Accounting, Intern | Tampa, FL<br>Jersey City, NJ<br><sub>+1 more</sub> | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/cb33fe13-ec1a-4dd3-be0b-82dd0504bf2b?from=github-us-finance) |
 | **GoFundMe** | Finance, Intern | San Francisco, CA | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/e8f415d2-4f8c-43d4-a481-f069857f6f06?from=github-us-finance) |
 | **HighTower Advisors** | Finance, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/fbaad4db-bf92-4a62-b560-0479b6558341?from=github-us-finance) |
-| **Galaxy** | FP&A, Intern | New York City, NY | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/c78add4f-35a9-4e86-8696-52ae726b3f12?from=github-us-finance) |
 | **Colas Canada** | Finance, Intern | Cheyenne, WY | — | Nov 19 | [Apply ↗](https://coawp.com/go/3bff06c4-604b-4d34-bdd6-b3a640c1f2ad?from=github-us-finance) |
 | **TouchTunes** | MBA, Intern | New York City, NY | — | Nov 19 | [Apply ↗](https://coawp.com/go/6c31989f-7c35-4e3e-9d92-c383a8427624?from=github-us-finance) |
 | **Cummins** | Finance, Intern | Galesburg, MI<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/0a00c332-d396-4e65-8c0b-729337c9dbca?from=github-us-finance) |
