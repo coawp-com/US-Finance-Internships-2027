@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**505 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**507 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Boston and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,10 +16,10 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 13 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 74 | 9 |
 | [Investments & Asset Management](#investments--asset-management) | 42 | 4 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 133 | 14 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 134 | 15 |
 | [Corporate Finance](#corporate-finance) | 82 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 16 | 2 |
-| [Risk & Compliance](#risk--compliance) | 85 | 13 |
+| [Risk & Compliance](#risk--compliance) | 86 | 14 |
 | [Actuarial & Insurance](#actuarial--insurance) | 60 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -182,12 +182,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>133 open roles</sub>
+<sub>134 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Custom Truck One Source** | Internal Audit, Intern | Overland Park, KS | — | Dec 16 | [Apply ↗](https://coawp.com/go/392d7307-a696-4869-85be-ceec77a60cda?from=github-us-finance) |
 | **American Family Insurance Group** | Internal Data and Analytics Audit, Intern | Madison, WI<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/af375a5b-64aa-4ea0-be3e-5b57f0d41239?from=github-us-finance) |
+| **Novogradac** | Staff Accountant, Intern | St. Louis, MO | — | Dec 15 | [Apply ↗](https://coawp.com/go/40128e71-fecf-477b-9d9a-570c88ae8551?from=github-us-finance) |
 | **Cerity Partners** | Tax Admin, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Spring 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/cde0b735-34c0-45fa-8cee-9efcd792e2c3?from=github-us-finance) |
 | **Crowe** | Accounting Advisory, Intern | Concord, NC<br>New York City, NY | — | Dec 13 | [Apply ↗](https://coawp.com/go/c660d03c-5ff1-4a46-846f-6e3736fb1109?from=github-us-finance) |
 | ↳ | Audit, Intern | Concord, NC<br>Washington, DC<br><sub>+6 more</sub> | Winter 2028<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/84fabbac-846f-4e09-bc05-50417f16bb11?from=github-us-finance) |
@@ -440,10 +441,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>85 open roles</sub>
+<sub>86 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Returnship Program – Compliance, Intern | Dallas, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/f7e2a0fb-41ed-408c-9b33-13c1ae95b52b?from=github-us-finance) |
 | **Allegiant Air** | Safety and Security, Intern | Las Vegas, NV | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/2cf2b382-daf5-49dc-8cac-81c658503579?from=github-us-finance) |
 | **Tools for Humanity** | Plan Examination, Intern | New York City, NY | — | Dec 16 | [Apply ↗](https://coawp.com/go/44c2c8ab-b6eb-4748-b7bc-1b7ca2559685?from=github-us-finance) |
 | **AECOM** | Risk Management, Intern | New York City, NY | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/f5f1c87c-b3b3-4f31-ade3-1e744e95017c?from=github-us-finance) |
