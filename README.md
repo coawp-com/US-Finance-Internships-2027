@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 139 | 16 |
 | [Corporate Finance](#corporate-finance) | 83 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 16 | 3 |
-| [Risk & Compliance](#risk--compliance) | 89 | 17 |
+| [Risk & Compliance](#risk--compliance) | 89 | 18 |
 | [Actuarial & Insurance](#actuarial--insurance) | 61 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -461,6 +461,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Corsair** | Sustainability & Environmental Affairs, Intern | Duluth, GA | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/d61442f5-8687-4103-9044-e7ecdaca8d01?from=github-us-finance) |
+| **Hubbell** | EHS, Co-op | Leeds, AL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/47ec16ae-f815-40a4-b40f-98bb5e82123c?from=github-us-finance) |
 | **PCL Construction** | Industrial HSE, Intern | Houston, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/e03e5d9e-20e3-414d-8ae8-4f746acf7075?from=github-us-finance) |
 | **Kroll** | Investigations Diligence & Compliance, Intern | Boston, MA | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/a6b36f81-f5ce-4d78-b12d-13db32aa626f?from=github-us-finance) |
 | **Goldman Sachs** | Returnship Program – Compliance, Intern | Dallas, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/f7e2a0fb-41ed-408c-9b33-13c1ae95b52b?from=github-us-finance) |
@@ -520,7 +521,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cummins** | School to Work – Finance, Student | Columbus, IN<br><sub>Remote</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/0ab82bb5-056c-457e-bdd4-f93e5074daf0?from=github-us-finance) |
 | **Acciona** | Quality, Safety, Environmental, and Sustainability, Intern | Illinois | — | Nov 22 | [Apply ↗](https://coawp.com/go/62802df4-e054-4e11-a77b-6f3355b5d8e2?from=github-us-finance) |
 | **Legrand** | Environmental, Health, and Safety (EHS), Intern | Canonsburg, PA | — | Nov 19 | [Apply ↗](https://coawp.com/go/5c00e825-f829-4099-a617-7168f5e5af99?from=github-us-finance) |
-| **Hubbell** | EHS, Co-op | Leeds, AL | Spring 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/47ec16ae-f815-40a4-b40f-98bb5e82123c?from=github-us-finance) |
 | **Mars** | Petcare Health, Safety, and Environment, Intern | Lewisburg, OH<br>Arkansas | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/f0355e1b-5a55-4045-88f7-d8bcbdc0d7e4?from=github-us-finance) |
 | **iCapital** | Risk Services, Intern | New York City, NY | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/11c40bed-c2c5-4a4d-84ed-c4e014662510?from=github-us-finance) |
 | **Wabtec** | Environmental Health & Safety, Intern | Erie, PA | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/3bdbe613-d3c9-4d05-b50c-16527de8070e?from=github-us-finance) |
