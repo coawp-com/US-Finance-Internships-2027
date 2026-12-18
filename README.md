@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**521 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**522 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Boston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 15 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 77 | 9 |
 | [Investments & Asset Management](#investments--asset-management) | 45 | 5 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 135 | 13 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 136 | 14 |
 | [Corporate Finance](#corporate-finance) | 84 | 6 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 16 | 3 |
 | [Risk & Compliance](#risk--compliance) | 88 | 15 |
@@ -190,11 +190,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>135 open roles</sub>
+<sub>136 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Tools for Humanity** | Accounting College Aide, Intern | New York City, NY | — | Dec 17 | [Apply ↗](https://coawp.com/go/1e0a6768-f8d6-41c9-b8de-d7b436d5a0eb?from=github-us-finance) |
+| **Menasha Corporation** | Internal Audit, Intern | Neenah, WI<br><sub>Hybrid</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/d6abb32b-5faa-4c7a-ad91-15548e7ae5dd?from=github-us-finance) |
 | **Custom Truck One Source** | Internal Audit, Intern | Overland Park, KS | — | Dec 16 | [Apply ↗](https://coawp.com/go/392d7307-a696-4869-85be-ceec77a60cda?from=github-us-finance) |
 | **American Family Insurance Group** | Internal Data and Analytics Audit, Intern | Madison, WI<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/af375a5b-64aa-4ea0-be3e-5b57f0d41239?from=github-us-finance) |
 | **Novogradac** | Staff Accountant, Intern | St. Louis, MO | — | Dec 15 | [Apply ↗](https://coawp.com/go/40128e71-fecf-477b-9d9a-570c88ae8551?from=github-us-finance) |
