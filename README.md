@@ -16,11 +16,11 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 13 | 0 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 73 | 9 |
 | [Investments & Asset Management](#investments--asset-management) | 43 | 5 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 136 | 16 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 135 | 15 |
 | [Corporate Finance](#corporate-finance) | 82 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 15 | 2 |
 | [Risk & Compliance](#risk--compliance) | 86 | 14 |
-| [Actuarial & Insurance](#actuarial--insurance) | 60 | 4 |
+| [Actuarial & Insurance](#actuarial--insurance) | 61 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -182,7 +182,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>136 open roles</sub>
+<sub>135 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -195,7 +195,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Audit, Intern | Concord, NC<br>Washington, DC<br><sub>+6 more</sub> | Winter 2028<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/84fabbac-846f-4e09-bc05-50417f16bb11?from=github-us-finance) |
 | ↳ | Tax, Intern | Concord, NC<br>Los Angeles, CA<br><sub>+6 more</sub> | Winter 2028 | Dec 13 | [Apply ↗](https://coawp.com/go/810e2e96-4ff6-46e8-b287-c1277e03eb55?from=github-us-finance) |
 | **Markel** | Finance Program, Intern | Richmond, VA | Summer 2027<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/9a9bf23d-812c-4052-9ebf-65e498154618?from=github-us-finance) |
-| **Novogradac** | Staff Accountant, Intern | Boston, MA | — | Dec 13 | [Apply ↗](https://coawp.com/go/772c8ca0-f52b-4f3b-8a47-d788cfb648dc?from=github-us-finance) |
 | **Zayo** | Corporate Functions – General & Administrative (G&A), Intern | Denver, CO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/121d1107-44ca-4307-b20e-e09e447f1ef5?from=github-us-finance) |
 | **Kiewit** | Finance Analyst, Intern | Peachtree City, GA | Summer 2027 | Dec 12 | [Apply ↗](https://coawp.com/go/bead87b4-d1c1-48c7-aed2-a44aa82048df?from=github-us-finance) |
 | **Tiffany &** | Consolidations, Intern | Whippany, NJ | Summer 2027 | Dec 12 | [Apply ↗](https://coawp.com/go/53203d19-1036-40ad-ba14-3475e81fea92?from=github-us-finance) |
@@ -537,11 +536,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>60 open roles</sub>
+<sub>61 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **National Life** | Actuarial Systems, Intern | Addison, VT | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/e003ec7d-cd28-49ab-b8b2-ee2e964490b3?from=github-us-finance) |
+| **Auto-Owners Insurance** | Personal Lines Underwriting, Intern | Columbia, SC | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/0f6d2144-3f08-4494-9a28-e1594653e745?from=github-us-finance) |
 | **Arch Insurance** | Professional Liability Underwriting, Intern | Chicago, IL | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/fdeb0f88-72de-4a3f-83a7-8e03e8e847ac?from=github-us-finance) |
 | **Intermountain Healthcare** | Actuarial, Intern | Murray, UT<br><sub>Remote</sub> | — | Dec 14 | [Apply ↗](https://coawp.com/go/17608233-cf69-46b1-9e7b-8dbc30bbbce8?from=github-us-finance) |
 | **W.R. Berkley** | Underwriting, Intern | Chicago, IL | — | Dec 14 | [Apply ↗](https://coawp.com/go/e6c908c8-8398-4911-aba7-188f6f25b616?from=github-us-finance) |
