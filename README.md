@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**544 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**545 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Boston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 78 | 10 |
-| [Investments & Asset Management](#investments--asset-management) | 46 | 6 |
+| [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 150 | 27 |
 | [Corporate Finance](#corporate-finance) | 82 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 19 | 4 |
@@ -138,7 +138,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>46 open roles</sub>
+<sub>47 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -158,6 +158,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **PanAgora** | Investments, Intern | Boston, MA | — | Dec 3 | [Apply ↗](https://coawp.com/go/35e18f2f-e882-4543-9d42-a47824e9402f?from=github-us-finance) |
 | **Illinois Housing Development Authority** | Multifamily, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/a36ad094-18a4-4606-87e8-bd98a8cabac2?from=github-us-finance) |
 | **Newmark Group** | Intern | Chicago, IL | — | Dec 1 | [Apply ↗](https://coawp.com/go/2ee8d121-6e9b-49bf-ad1e-abcc7a27fde6?from=github-us-finance) |
+| **Portman Holdings** | Intern | Atlanta, GA | — | Dec 1 | [Apply ↗](https://coawp.com/go/8dafad16-02bc-48e4-8baa-615b87b71f30?from=github-us-finance) |
 | **Stifel** | Investment Team, Intern | New York City, NY | — | Dec 1 | [Apply ↗](https://coawp.com/go/5cc9f41a-5b2a-4965-9e98-8715b79d104f?from=github-us-finance) |
 | **Bank of China USA** | Strategy and Research Department, Intern<br><sub>Requires Mandarin</sub> | New York City, NY | — | Nov 30 | [Apply ↗](https://coawp.com/go/856a5aae-0ac8-41f0-9068-51e00f8c4d37?from=github-us-finance) |
 | **Stifel** | Eaton Partners Project Management/​Execution Summer Analyst | Stamford, CT | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/6dcb410f-8cc0-440a-abac-3385f3a7ed5f?from=github-us-finance) |
