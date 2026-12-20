@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**548 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**547 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Boston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 78 | 5 |
 | [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 152 | 23 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 23 |
 | [Corporate Finance](#corporate-finance) | 83 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 19 | 3 |
 | [Risk & Compliance](#risk--compliance) | 94 | 18 |
@@ -194,7 +194,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>152 open roles</sub>
+<sub>151 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -238,8 +238,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Landmark Credit Union** | Internal Audit, Intern | Brookfield, WI | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/05d7fa3f-b2d7-4811-a961-418096d7a026?from=github-us-finance) |
 | **Oil Dri** | Internal Audit, Intern | Chicago, IL | — | Dec 10 | [Apply ↗](https://coawp.com/go/3c0782a7-0c89-4aac-830b-abd61b63bf91?from=github-us-finance) |
 | **AMETEK** | Accounting, Intern | Collegeville, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/7d801a0b-9c77-4c0b-a078-c0a147ef806b?from=github-us-finance) |
-| **Hubbell** | Accounting – Revenue & Compliance, Intern | St. Louis, MO | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/20a7c2cb-ae38-415a-a173-c1837da1f610?from=github-us-finance) |
-| ↳ | Finance – Fixed Assets, Intern | Leeds, AL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/17e35d06-c101-422f-ad06-2d3b997ae8d1?from=github-us-finance) |
+| **Hubbell** | Finance – Fixed Assets, Intern | Leeds, AL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/17e35d06-c101-422f-ad06-2d3b997ae8d1?from=github-us-finance) |
 | ↳ | Finance – FP&A & Controllership, Intern | Centralia, MO | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/e9be71b4-a830-4fbd-a4b3-f5882cde2b64?from=github-us-finance) |
 | **Lowes Foods Grocery Stores** | Finance – Accounts Payable & Accounts Receivable, Intern | Winston-Salem, NC | — | Dec 9 | [Apply ↗](https://coawp.com/go/106348cf-d24c-43f3-9b8c-18f63d7f7cbb?from=github-us-finance) |
 | ↳ | Finance – Staff Accounting, Intern | Winston-Salem, NC | — | Dec 9 | [Apply ↗](https://coawp.com/go/9938d558-ceac-47f3-8cf2-7bdfb1b36f9a?from=github-us-finance) |
