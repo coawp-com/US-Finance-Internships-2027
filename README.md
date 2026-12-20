@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**547 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**548 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Boston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -17,7 +17,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 78 | 5 |
 | [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 23 |
-| [Corporate Finance](#corporate-finance) | 83 | 8 |
+| [Corporate Finance](#corporate-finance) | 84 | 9 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 19 | 3 |
 | [Risk & Compliance](#risk--compliance) | 94 | 18 |
 | [Actuarial & Insurance](#actuarial--insurance) | 59 | 4 |
@@ -354,7 +354,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>83 open roles</sub>
+<sub>84 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -363,6 +363,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Oracle** | Financial Analyst – One Finance, Intern | Nashville, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/35159344-85b5-4e7a-a95f-f3543d474d58?from=github-us-finance) |
 | **Stripe** | Finance & Strategy, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/cfb39ffb-4900-406c-9113-5570e40f7220?from=github-us-finance) |
 | **Carpenter Technology** | Operations Finance, Intern | Latrobe, PA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/34d171de-27b6-4e69-8d1e-f1599f2e82f9?from=github-us-finance) |
+| **Fidelity National Information Services** | MBA Financial Analyst, Intern | Jacksonville, FL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/651efe4d-3665-4cd3-9d52-ca5ace5df858?from=github-us-finance) |
 | **Mouser** | Financial Planning and Analysis, Intern | Mansfield, TX | — | Dec 15 | [Apply ↗](https://coawp.com/go/a27da3aa-c0c7-4dbe-95ae-5956b0dbee94?from=github-us-finance) |
 | **Performance Contracting Group** | Financial Operations, Intern | Portland, OR | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/fdbd2791-88a7-4fd0-823b-560651969434?from=github-us-finance) |
 | **Tiffany &** | CVM Group Budgets & Data, Intern | New York City, NY | — | Dec 14 | [Apply ↗](https://coawp.com/go/090db810-0383-4f7d-8dd7-32d061b0f5d4?from=github-us-finance) |
