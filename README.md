@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**548 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**546 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Boston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -14,13 +14,13 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 79 | 5 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 78 | 5 |
 | [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 23 |
 | [Corporate Finance](#corporate-finance) | 83 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 19 | 3 |
 | [Risk & Compliance](#risk--compliance) | 93 | 18 |
-| [Actuarial & Insurance](#actuarial--insurance) | 60 | 5 |
+| [Actuarial & Insurance](#actuarial--insurance) | 59 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -51,7 +51,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>79 open roles</sub>
+<sub>78 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -133,7 +133,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Summer Analyst – Technology | Charlotte, NC | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/4bd40e04-8a0b-47f7-9246-25eba76a7597?from=github-us-finance) |
 | ↳ | Summer Analyst – Technology | Boston, MA | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/b45625de-1d76-4c20-8e8a-5eb232607f33?from=github-us-finance) |
 | ↳ | Summer Analyst – Power, Energy & Infrastructure | Houston, TX | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/aa4c6e1c-db5a-44ff-a0e2-d842e8270d19?from=github-us-finance) |
-| **JPMorgan Chase** | Global Investment Banking Summer Associate Program | New York City, NY<br>San Francisco, CA<br><sub>+3 more</sub> | Summer 2027 | Sep 2 | [Apply ↗](https://coawp.com/go/0b3b3c8b-b6b5-463b-83ac-ba81bac4e454?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
@@ -577,14 +576,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>60 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Chubb** | Actuarial, Intern | Philadelphia, PA | — | Dec 18 | [Apply ↗](https://coawp.com/go/a51a0de3-99b8-45df-8881-53f0372f5f39?from=github-us-finance) |
 | **Auto-Owners Insurance** | Personal Lines Underwriting, Intern | Columbia, SC | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/0f6d2144-3f08-4494-9a28-e1594653e745?from=github-us-finance) |
 | **Arch Insurance** | Professional Liability Underwriting, Intern | Chicago, IL | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/fdeb0f88-72de-4a3f-83a7-8e03e8e847ac?from=github-us-finance) |
-| **Intermountain Healthcare** | Actuarial, Intern | Murray, UT<br><sub>Remote</sub> | — | Dec 14 | [Apply ↗](https://coawp.com/go/17608233-cf69-46b1-9e7b-8dbc30bbbce8?from=github-us-finance) |
 | **W.R. Berkley** | Underwriting, Intern | Chicago, IL | — | Dec 14 | [Apply ↗](https://coawp.com/go/e6c908c8-8398-4911-aba7-188f6f25b616?from=github-us-finance) |
 | **Zurich Canada** | Underwriting, Intern | Denver, CO | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/33c259ed-a7ab-4c7e-b186-0f1b3d8c3cce?from=github-us-finance) |
 | ↳ | Underwriting, Intern | Maitland, FL | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/4206b76e-1434-4c46-b8fc-9074de45794e?from=github-us-finance) |
