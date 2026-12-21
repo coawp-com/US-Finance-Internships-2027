@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**579 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**581 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -13,24 +13,25 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 17 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 83 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 47 | 5 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 154 | 25 |
 | [Corporate Finance](#corporate-finance) | 90 | 10 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 25 | 4 |
-| [Risk & Compliance](#risk--compliance) | 104 | 20 |
+| [Risk & Compliance](#risk--compliance) | 105 | 21 |
 | [Actuarial & Insurance](#actuarial--insurance) | 60 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
 ## Quantitative Finance & Trading
 
-<sub>16 open roles</sub>
+<sub>17 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Schonfeld** | Quantitative Research, Intern | Greenwich, CT | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/fae46d0e-ab12-4586-a964-5ea03ecb4576?from=github-us-finance) |
+| **Jain Global** | Commodities Extern, Intern | Houston, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/267b6ece-ca5b-466c-8245-624afd46fd3b?from=github-us-finance) |
 | **Base Power** | Quantitative Developer, Intern | Austin, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/c701d0d1-c470-4dad-b8c9-81b7ae4b7473?from=github-us-finance) |
 | **MerQube** | Financial Engineering, Intern | New York City, NY | — | Dec 7 | [Apply ↗](https://coawp.com/go/72922338-0ba0-4b54-afd4-600a4c3eeca7?from=github-us-finance) |
 | **JPMorgan Chase** | Quantitative Research Analyst – Markets, Intern | New York City, NY | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/91c29b92-3324-4048-b612-fd5a2ac22b23?from=github-us-finance) |
@@ -495,10 +496,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>104 open roles</sub>
+<sub>105 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **ServisFirst Bank** | Intern | Tampa, FL | — | Dec 21 | [Apply ↗](https://coawp.com/go/bbc371a6-9895-4b3c-b47f-16288a71b2e4?from=github-us-finance) |
 | **Goldman Sachs** | Returnship Program – Risk, Intern | Salt Lake City, UT | — | Dec 18 | [Apply ↗](https://coawp.com/go/ab9ca3e4-6444-4fa6-b129-fdf4c5ea0fcc?from=github-us-finance) |
 | ↳ | Returnship Program – Compliance, Intern | Salt Lake City, UT | — | Dec 18 | [Apply ↗](https://coawp.com/go/d9141379-fb68-4e9a-bb61-4802d296f550?from=github-us-finance) |
 | ↳ | Returnship Program – Compliance, Intern | Dallas, TX | — | Dec 18 | [Apply ↗](https://coawp.com/go/6b4723f3-92ef-4b6a-a50d-794023161bd2?from=github-us-finance) |
