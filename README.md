@@ -16,10 +16,10 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 79 | 6 |
 | [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 152 | 24 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 24 |
 | [Corporate Finance](#corporate-finance) | 87 | 9 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 25 | 5 |
-| [Risk & Compliance](#risk--compliance) | 101 | 22 |
+| [Risk & Compliance](#risk--compliance) | 102 | 23 |
 | [Actuarial & Insurance](#actuarial--insurance) | 59 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -195,7 +195,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>152 open roles</sub>
+<sub>151 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -326,7 +326,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ryan** | Abandoned and Unclaimed Property Consulting, Intern | Boston, MA | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/c646edb6-bc27-43e2-8cd7-83dcf60b0191?from=github-us-finance) |
 | ↳ | Real Property Tax, Intern | Irvine, CA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/33ad8aac-ad4d-49bb-950e-3a0747348105?from=github-us-finance) |
 | **Howmet Aerospace** | Finance, Intern | Hampton, VA | Summer 2027<br><sub>3 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/14e4bbc4-136d-4f6e-8c34-0dd5835c535c?from=github-us-finance) |
-| **Kiewit** | Finance Analyst – Industrial, Intern | Waltham, MA | — | Oct 31 | [Apply ↗](https://coawp.com/go/77a34a70-49a4-4385-a09a-9d1c3bfdcabb?from=github-us-finance) |
 | **Brookfield** | Accounting – Real Estate, Intern | New York City, NY | Summer 2027<br><sub>12 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/7a65f4c2-56b4-4b68-8ae0-4c3dc85fec6c?from=github-us-finance) |
 | **Ferrovial** | Accounting, Intern | The Woodlands, TX | — | Oct 28 | [Apply ↗](https://coawp.com/go/7520d0ba-3261-4392-88ab-68c9952cbdac?from=github-us-finance) |
 | **Prologis** | Accounting, Intern | Denver, CO | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/759401e1-021c-4f4c-b467-bf948d2e2c67?from=github-us-finance) |
@@ -486,7 +485,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>101 open roles</sub>
+<sub>102 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -495,6 +494,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Returnship Program – Compliance, Intern | Dallas, TX | — | Dec 18 | [Apply ↗](https://coawp.com/go/6b4723f3-92ef-4b6a-a50d-794023161bd2?from=github-us-finance) |
 | ↳ | Returnship Program – Risk, Intern | Dallas, TX | — | Dec 18 | [Apply ↗](https://coawp.com/go/094b4768-6f57-4a6f-b325-5b8cb0fc3365?from=github-us-finance) |
 | **Corsair** | Sustainability & Environmental Affairs, Intern | Duluth, GA | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/d61442f5-8687-4103-9044-e7ecdaca8d01?from=github-us-finance) |
+| **Flex** | EHS, Co-op | Orangeburg, SC | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/ab8e6f99-7b27-4289-947d-8a4f3ee9af35?from=github-us-finance) |
 | **Hubbell** | EHS, Co-op | Leeds, AL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/47ec16ae-f815-40a4-b40f-98bb5e82123c?from=github-us-finance) |
 | **PCL Construction** | Industrial HSE, Intern | Houston, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/e03e5d9e-20e3-414d-8ae8-4f746acf7075?from=github-us-finance) |
 | **Kroll** | Investigations Diligence & Compliance, Intern | Boston, MA | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/a6b36f81-f5ce-4d78-b12d-13db32aa626f?from=github-us-finance) |
