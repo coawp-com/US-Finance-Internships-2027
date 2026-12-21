@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**569 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**570 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Boston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -14,13 +14,13 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 16 | 1 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 79 | 6 |
-| [Investments & Asset Management](#investments--asset-management) | 47 | 6 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 24 |
-| [Corporate Finance](#corporate-finance) | 88 | 10 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 25 | 5 |
-| [Risk & Compliance](#risk--compliance) | 103 | 24 |
-| [Actuarial & Insurance](#actuarial--insurance) | 60 | 4 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 79 | 2 |
+| [Investments & Asset Management](#investments--asset-management) | 47 | 5 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 151 | 23 |
+| [Corporate Finance](#corporate-finance) | 88 | 9 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 25 | 4 |
+| [Risk & Compliance](#risk--compliance) | 104 | 20 |
+| [Actuarial & Insurance](#actuarial--insurance) | 60 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -486,7 +486,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>103 open roles</sub>
+<sub>104 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -511,6 +511,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Honeywell** | HSE, Intern | Geneva, OH<br>Nebraska City, NE | — | Dec 15 | [Apply ↗](https://coawp.com/go/8acf28f0-677d-478c-bb59-a9e8ec932062?from=github-us-finance) |
 | **CHA Consulting** | Health & Safety, Intern | Boston, MA<br>Norwell, MA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/5ca7cded-aa25-4587-a706-130d4dd12ebe?from=github-us-finance) |
 | **Bunge** | Compliance – Legal, Intern | Chesterfield, MO | — | Dec 14 | [Apply ↗](https://coawp.com/go/432c2855-7c6a-49d7-a7bc-483e9cd7cb20?from=github-us-finance) |
+| **Global Partners** | Credit Analyst, Intern | Tallahassee, FL | — | Dec 14 | [Apply ↗](https://coawp.com/go/1e11d6f3-c604-4e81-9397-8810b08b0435?from=github-us-finance) |
 | **Navy Federal** | HR Data Risk Governance, Intern | Vienna, VA<br>Pensacola, FL<br><sub>Hybrid</sub> | — | Dec 14 | [Apply ↗](https://coawp.com/go/35dc560c-6bcc-45d3-99c6-15ed68492888?from=github-us-finance) |
 | **The State Bar of California** | Client Trust Account Program, Intern | Los Angeles, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/0a2c5457-345e-477e-98f1-24a9173fd2c7?from=github-us-finance) |
 | ↳ | License, Regulation & Compliance, Intern | San Francisco, CA<br>Los Angeles, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/f9c07146-a4da-4c82-9beb-e12162337160?from=github-us-finance) |
