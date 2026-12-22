@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**628 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**630 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -17,9 +17,9 @@ If this list helps, star it so you can find it again and other students can find
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 92 | 10 |
 | [Investments & Asset Management](#investments--asset-management) | 54 | 7 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 158 | 22 |
-| [Corporate Finance](#corporate-finance) | 94 | 9 |
+| [Corporate Finance](#corporate-finance) | 95 | 9 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 27 | 4 |
-| [Risk & Compliance](#risk--compliance) | 120 | 21 |
+| [Risk & Compliance](#risk--compliance) | 121 | 22 |
 | [Actuarial & Insurance](#actuarial--insurance) | 62 | 2 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -387,7 +387,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>94 open roles</sub>
+<sub>95 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -422,6 +422,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Starfish Space** | Finance, Intern | Tukwila, WA<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/117f25f9-016e-4424-af7f-a74ad6368492?from=github-us-finance) |
 | **Xometry** | Corporate Development, Intern | North Bethesda, MD | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/fcd288d4-2f45-4f21-8855-0c14860a144e?from=github-us-finance) |
 | **Heaven Hill** | Production Finance & Accounting, Intern | Louisville, KY | 4 months | Dec 4 | [Apply ↗](https://coawp.com/go/8324fe7d-5f24-449a-b502-6011d3b91f16?from=github-us-finance) |
+| **AstraZeneca** | Finance – LIFT Program, Intern | Gaithersburg, MD<br>Rockville, MD | — | Dec 3 | [Apply ↗](https://coawp.com/go/d85221bd-bcaa-4993-bcfe-1fa9f1021e82?from=github-us-finance) |
 | **Marmon Holdings** | Finance and Accounting, Intern | Hartselle, AL<br><sub>Hybrid</sub> | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/af94f51d-fdbe-4772-9ef4-18348affc4ff?from=github-us-finance) |
 | **Mastronardi Produce** | Commercial Finance, Intern | Livonia, MI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/f88f2fd5-2b83-4ad4-85dd-6f84587434ef?from=github-us-finance) |
 | **Emerson Collective** | Finance, Intern | San Francisco, CA<br>Palo Alto, CA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/5f9dc2d2-24c5-4ea1-ad88-5d0fc79e8990?from=github-us-finance) |
@@ -526,10 +527,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>120 open roles</sub>
+<sub>121 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | EHS, Co-op | United States | — | Dec 21 | [Apply ↗](https://coawp.com/go/448208d7-fb01-4080-88ff-5f232f60e016?from=github-us-finance) |
 | **KeyBank** | Commercial Bank – Credit, Intern | Denver, CO | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/80aa91d7-374a-40d2-b062-a04ff07c0c89?from=github-us-finance) |
 | **RBC** | Corporate Banking Summer Analyst – Capital Markets | New York City, NY | Summer 2028 | Dec 20 | [Apply ↗](https://coawp.com/go/7bd4da06-a12d-461c-81eb-88b9e00e955f?from=github-us-finance) |
 | **Takeda** | Environmental Health Safety (EHS), Intern | Thousand Oaks, CA | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/90a4eada-2295-4771-ba51-d27977b4ba89?from=github-us-finance) |
