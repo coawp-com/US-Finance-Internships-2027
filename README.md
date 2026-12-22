@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-**588 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
+**587 open internships, co-ops and student jobs** in banking, capital markets, investments, accounting, risk, actuarial and insurance across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 17 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 86 | 5 |
 | [Investments & Asset Management](#investments--asset-management) | 48 | 6 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 155 | 27 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 154 | 27 |
 | [Corporate Finance](#corporate-finance) | 90 | 10 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 26 | 4 |
 | [Risk & Compliance](#risk--compliance) | 104 | 21 |
@@ -204,7 +204,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>155 open roles</sub>
+<sub>154 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -283,7 +283,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **PwC** | Tax JD, Intern | San Francisco, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/2cd649ee-32f1-4edb-942f-672527b4d669?from=github-us-finance) |
 | ↳ | Tax JD, Intern | Los Angeles, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/54b7f43e-b7c2-478a-b653-14254b8b0277?from=github-us-finance) |
 | ↳ | Tax JD, Intern | Sacramento, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/76c910b7-b47e-4210-83ff-11572259e08e?from=github-us-finance) |
-| **UHY** | Audit, Intern | West Hartford, CT | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/0d150533-83c8-4377-9516-d1191411ba63?from=github-us-finance) |
 | **Xometry** | SEC Reporting & Technical Accounting, Intern | North Bethesda, MD | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/a28d6e64-16b3-418b-80b6-d2c3af3e73c6?from=github-us-finance) |
 | **Lucid Motors** | Accounting, Intern | New Hampshire | — | Dec 4 | [Apply ↗](https://coawp.com/go/275778b9-044a-4ad1-92c8-5f988e734010?from=github-us-finance) |
 | **BlueCross BlueShield of South Carolina** | Accounting, Intern | Springfield, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/35e0d171-4f0a-4bda-ba5a-376ccad6b0c5?from=github-us-finance) |
