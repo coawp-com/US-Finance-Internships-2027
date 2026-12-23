@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **815 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 22, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **814 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 87 added in the past 7 days</sub>
+<sub>The newest 5 of 67 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,14 +25,14 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 51 | 2 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 51 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 105 | 10 |
-| [Investments & Asset Management](#investments--asset-management) | 66 | 8 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 25 |
-| [Corporate Finance](#corporate-finance) | 112 | 11 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 4 |
-| [Risk & Compliance](#risk--compliance) | 155 | 25 |
-| [Actuarial & Insurance](#actuarial--insurance) | 74 | 2 |
+| [Investments & Asset Management](#investments--asset-management) | 66 | 7 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 20 |
+| [Corporate Finance](#corporate-finance) | 112 | 9 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 3 |
+| [Risk & Compliance](#risk--compliance) | 154 | 16 |
+| [Actuarial & Insurance](#actuarial--insurance) | 74 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -602,7 +602,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>155 open roles</sub>
+<sub>154 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -727,7 +727,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Model Risk, Intern | Indianapolis, IN | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/60902dcc-944c-411e-b697-c0ce378ae67f?from=github-us-finance) |
 | **ABB** | Health, Safety and Environment, Intern | Pinetops, NC | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/9d2b44b9-94a8-49f3-95b0-805efda95db7?from=github-us-finance) |
 | **Cambridge Investment Research** | Compliance, Intern | Fairfield, IA | — | Oct 18 | [Apply ↗](https://coawp.com/go/f2fe3a00-e598-46c2-a1d9-e9bcaaacebc7?from=github-us-finance) |
-| **Enterprise Bank & Trust** | Credit, Intern | Creve Coeur, MO<br>Chandler, AZ | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/d669d9c5-11e9-42e2-bcda-747dd2c4bc69?from=github-us-finance) |
 | **McCormick** | Quality and Regulatory, Intern | Geneva, IL | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/68253690-b98b-434d-8cb9-9ada9b8b38e9?from=github-us-finance) |
 | **Rocket Lab** | Export Compliance, Intern | Long Beach, CA | Spring 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/7f377079-d818-4580-8aec-541d12052af9?from=github-us-finance) |
 | **Andersen Corporation** | Environmental Health & Safety Engineering, Intern | Cottage Grove, MN | — | Oct 11 | [Apply ↗](https://coawp.com/go/a0c46b7b-ca6a-47c2-ad6b-9b366e25d055?from=github-us-finance) |
