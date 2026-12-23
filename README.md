@@ -8,15 +8,15 @@ Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Sp
 
 ## New this week
 
-<sub>The newest 5 of 66 added in the past 7 days</sub>
+<sub>The newest 5 of 67 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Westinghouse Electric** | Environment Health & Safety, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/0c2bcb9e-7253-475c-bfd9-8e87a4355318?from=github-us-finance) |
 | **EY** | FAIT, Intern<br><sub>Requires Spanish</sub> | Pennsylvania | — | Dec 21 | [Apply ↗](https://coawp.com/go/c5cb07db-1241-4e6d-ad0c-005e549f2857?from=github-us-finance) |
 | **Hubbell** | EHS, Co-op | United States | — | Dec 21 | [Apply ↗](https://coawp.com/go/448208d7-fb01-4080-88ff-5f232f60e016?from=github-us-finance) |
 | **Menasha Corporation** | Accounting, Intern | Neenah, WI | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/bea4822b-d662-4250-b784-c0e9ed1d34f0?from=github-us-finance) |
 | **Self-Help Credit Union** | Real Estate Project Management, Intern | California | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/88945557-8e67-490b-a560-e52e05c70a24?from=github-us-finance) |
-| **Cowboy Space** | Finance Manager, Intern | Kent, WA | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/66c1a2f4-2705-42cb-adca-ca78dadc2369?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 203 | 20 |
 | [Corporate Finance](#corporate-finance) | 111 | 9 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 3 |
-| [Risk & Compliance](#risk--compliance) | 150 | 15 |
+| [Risk & Compliance](#risk--compliance) | 150 | 16 |
 | [Actuarial & Insurance](#actuarial--insurance) | 76 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -294,6 +294,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Tax, Intern | Chicago, IL<br>Louisville, KY<br><sub>+18 more</sub> | Winter 2028 | Dec 13 | [Apply ↗](https://coawp.com/go/810e2e96-4ff6-46e8-b287-c1277e03eb55?from=github-us-finance) |
 | **Markel** | Finance Program, Intern | Richmond, VA | Summer 2027<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/9a9bf23d-812c-4052-9ebf-65e498154618?from=github-us-finance) |
 | **Zayo** | Corporate Functions – General & Administrative (G&A), Intern | Denver, CO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/121d1107-44ca-4307-b20e-e09e447f1ef5?from=github-us-finance) |
+| **PCL Construction** | Accounting, Intern | Denver, CO | 3 months | Dec 12 | [Apply ↗](https://coawp.com/go/80b5c585-88e9-414d-a817-d100abb0549d?from=github-us-finance) |
 | **Tiffany &** | Consolidations, Intern | Whippany, NJ | Summer 2027 | Dec 12 | [Apply ↗](https://coawp.com/go/53203d19-1036-40ad-ba14-3475e81fea92?from=github-us-finance) |
 | ↳ | North America Accounting, Intern | Whippany, NJ | — | Dec 12 | [Apply ↗](https://coawp.com/go/bb138cdf-891c-431a-a0ae-405e167fec11?from=github-us-finance) |
 | **AMETEK** | Accounting, Intern | [Collegeville, PA](https://coawp.com/go/4d81ae7b-5be1-48a7-9977-8b3469298d35?from=github-us-finance)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=ametek&q=%22Accounting%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 11 | [Apply ↗](https://coawp.com/go/4d81ae7b-5be1-48a7-9977-8b3469298d35?from=github-us-finance) |
@@ -372,7 +373,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ICONIQ Capital** | Tax, Intern | New York City, NY | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/d2395919-52b1-4fa5-a9a4-ba0900495c61?from=github-us-finance) |
 | **TransUnion** | Accounting, Intern | Chicago, IL | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/8a65062b-af56-4e63-a5de-eb26b8fcbc7f?from=github-us-finance) |
 | **Fanatics** | Accounting & Controllership, Intern | New York City, NY | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/be4570b2-2023-4d14-b269-31744c59df5d?from=github-us-finance) |
-| **PCL Construction** | Accounting, Intern | Denver, CO | 3 months | Nov 13 | [Apply ↗](https://coawp.com/go/80b5c585-88e9-414d-a817-d100abb0549d?from=github-us-finance) |
 | **Schonfeld** | Compensation Accounting, Intern | New York City, NY | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/664fb01b-2639-4bbf-896c-bb9eb314b8d0?from=github-us-finance) |
 | **ICONIQ Capital** | Fund Accounting, Intern | New York City, NY | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/96da7996-efc2-40c0-a1b7-f3c0b88e4a65?from=github-us-finance) |
 | **Tapestry** | Finance, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/acc40730-1428-43ce-bc3e-46c4d4b35c5a?from=github-us-finance) |
@@ -601,6 +601,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Westinghouse Electric** | Environment Health & Safety, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/0c2bcb9e-7253-475c-bfd9-8e87a4355318?from=github-us-finance) |
 | **Hubbell** | EHS, Co-op | United States | — | Dec 21 | [Apply ↗](https://coawp.com/go/448208d7-fb01-4080-88ff-5f232f60e016?from=github-us-finance) |
 | **Vallourec** | HSSE, Intern | Youngstown, OH | — | Dec 21 | [Apply ↗](https://coawp.com/go/9113960f-5106-467c-9798-437c2e3d5786?from=github-us-finance) |
 | **KeyBank** | Commercial Bank – Credit, Intern | Denver, CO | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/80aa91d7-374a-40d2-b062-a04ff07c0c89?from=github-us-finance) |
@@ -686,7 +687,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Amgen** | R&D Local Safety Officer, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/d041251b-5c58-40c8-b65e-524787147e3b?from=github-us-finance) |
 | **Clean Harbors** | Compliance Specialist, Intern | [La Porte, TX](https://coawp.com/go/537e0e0e-c1e8-4cb5-81ec-c137e1d75a50?from=github-us-finance)<br>[Utah](https://coawp.com/go/0dbfc9a8-d322-46ac-a91b-86582b71c4cf?from=github-us-finance) | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/537e0e0e-c1e8-4cb5-81ec-c137e1d75a50?from=github-us-finance) |
 | **JPMorgan Chase** | Market Risk Management, Intern | New York City, NY | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/e58ae344-b518-4f33-bd37-87f4da2f3338?from=github-us-finance) |
-| **Westinghouse Electric** | Environment Health & Safety, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/0c2bcb9e-7253-475c-bfd9-8e87a4355318?from=github-us-finance) |
 | **Cummins** | School to Work – Finance, Student | Columbus, IN<br><sub>Remote</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/0ab82bb5-056c-457e-bdd4-f93e5074daf0?from=github-us-finance) |
 | **Acciona** | Quality, Safety, Environmental, and Sustainability, Intern | Illinois | — | Nov 22 | [Apply ↗](https://coawp.com/go/62802df4-e054-4e11-a77b-6f3355b5d8e2?from=github-us-finance) |
 | **First PREMIER Bank** | Dispute Review, Intern | Sioux Falls, SD | 3 months | Nov 22 | [Apply ↗](https://coawp.com/go/da6c8b32-6631-4a03-9b2c-73be55f5ac66?from=github-us-finance) |
