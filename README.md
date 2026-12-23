@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **814 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **813 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 67 added in the past 7 days</sub>
+<sub>The newest 5 of 66 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 20 |
 | [Corporate Finance](#corporate-finance) | 112 | 9 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 3 |
-| [Risk & Compliance](#risk--compliance) | 154 | 16 |
+| [Risk & Compliance](#risk--compliance) | 153 | 15 |
 | [Actuarial & Insurance](#actuarial--insurance) | 74 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -602,7 +602,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>154 open roles</sub>
+<sub>153 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -615,7 +615,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Returnship Program – Compliance, Intern | [Salt Lake City, UT](https://coawp.com/go/d9141379-fb68-4e9a-bb61-4802d296f550?from=github-us-finance)<br>[Dallas, TX](https://coawp.com/go/6b4723f3-92ef-4b6a-a50d-794023161bd2?from=github-us-finance) | — | Dec 18 | [Apply ↗](https://coawp.com/go/d9141379-fb68-4e9a-bb61-4802d296f550?from=github-us-finance) |
 | **Corsair** | Sustainability & Environmental Affairs, Intern | Duluth, GA | Summer 2027<br><sub>3 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/d61442f5-8687-4103-9044-e7ecdaca8d01?from=github-us-finance) |
 | **BWXT** | Safety, Intern | Barberton, OH | — | Dec 17 | [Apply ↗](https://coawp.com/go/3ff4e28a-1738-4d15-8c21-84850172a31b?from=github-us-finance) |
-| **Flex** | EHS, Co-op | Orangeburg, SC | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/ab8e6f99-7b27-4289-947d-8a4f3ee9af35?from=github-us-finance) |
 | **Freudenberg Group** | Chemical Regulations, Intern | Howell, MI | — | Dec 17 | [Apply ↗](https://coawp.com/go/2c2d9f6d-3911-44c4-8374-96de2fbc59c5?from=github-us-finance) |
 | **Hubbell** | EHS, Co-op | Leeds, AL | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/47ec16ae-f815-40a4-b40f-98bb5e82123c?from=github-us-finance) |
 | **PCL Construction** | Industrial HSE, Intern | Houston, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/e03e5d9e-20e3-414d-8ae8-4f746acf7075?from=github-us-finance) |
