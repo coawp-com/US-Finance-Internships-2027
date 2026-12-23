@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **808 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **807 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investments & Asset Management](#investments--asset-management) | 66 | 7 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 203 | 20 |
 | [Corporate Finance](#corporate-finance) | 111 | 9 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 3 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 3 |
 | [Risk & Compliance](#risk--compliance) | 150 | 15 |
 | [Actuarial & Insurance](#actuarial--insurance) | 76 | 1 |
 
@@ -554,7 +554,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Banking & Wealth Advisory
 
-<sub>47 open roles</sub>
+<sub>46 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -588,7 +588,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Retail Banking, Intern | Massachusetts | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/c189cc70-0a1e-43f1-ae98-a2437d2b07aa?from=github-us-finance) |
 | ↳ | Customer Information Center, Intern | Massachusetts<br>Brockton, MA<br><sub>+3 more</sub> | — | Nov 2 | [Apply ↗](https://coawp.com/go/9f769845-30a8-4344-bd11-3a6663e995f6?from=github-us-finance) |
 | **CIBC** | Commercial Banking, Intern | Atlanta, GA | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/7c078ce6-69c8-4411-a98e-00950cb37fc6?from=github-us-finance) |
-| **Fidelity Investments** | Investor Center, Intern | Boston, MA | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/ece2f902-1f4e-445f-8e3a-9b4ea8dfc1fb?from=github-us-finance) |
 | **Goldman Sachs** | Summer Analyst – Wealth Management, Tax and Trust Services | Delaware | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/e398c422-b5ce-450c-b165-12c78cee803e?from=github-us-finance) |
 | **JPMorgan Chase** | Private Bank MBA Summer Associate Program | Baltimore, MD<br>Washington, DC<br><sub>+40 more</sub> | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/8f882f83-2f64-424d-8838-ad616d842d92?from=github-us-finance) |
 | **Compeer Financial** | Ag Lending, Intern | Sycamore, IL | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/576af186-5bf1-426f-94d9-054400250201?from=github-us-finance) |
