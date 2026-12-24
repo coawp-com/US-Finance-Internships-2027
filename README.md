@@ -239,7 +239,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Point72** | Sector Analyst – Proprietary Research, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/0531e39b-1ac7-46e4-921b-2dd8eb935645?from=github-us-finance) |
 | ↳ | Fundamental Researcher – Canvas, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/7c364cbf-bfb3-4ad0-a669-b414ec2a8e0f?from=github-us-finance) |
 | **Invesco** | MBA Value Summer Research Associate | Houston, TX | — | Oct 13 | [Apply ↗](https://coawp.com/go/645e71a8-dae6-442f-a5b6-cf6ee89ad152?from=github-us-finance) |
-| **Verition Group** | Investment, Intern | Boston, MA | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/9d03d56e-2ba1-4a0d-a5e0-78a2178ede12?from=github-us-finance) |
+| **Verition Group** | Investment, Intern | Chicago, IL<br>Greenwich, CT<br><sub>+5 more</sub> | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/9d03d56e-2ba1-4a0d-a5e0-78a2178ede12?from=github-us-finance) |
 | **Zekelman Industries (Atlas Tube)** | Asset Management, Intern | Austin, TX | Summer 2027 | Sep 29 | [Apply ↗](https://coawp.com/go/6a9882a0-408e-4aad-b963-38d648423cf3?from=github-us-finance) |
 | **K1 Investment Management** | Business Development, Intern | Manhattan Beach, CA | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/e39c74a0-a567-49d0-bfbd-f4a141bc6fbb?from=github-us-finance) |
 | **Greenwood Village South** | Real Estate Investment, Co-op | Des Moines, IA | 6 months | Sep 22 | [Apply ↗](https://coawp.com/go/003e705a-4ee3-4e86-83a5-4fa7b3823080?from=github-us-finance) |
