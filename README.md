@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **808 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **807 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 102 | 3 |
 | [Investments & Asset Management](#investments--asset-management) | 66 | 3 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 8 |
-| [Corporate Finance](#corporate-finance) | 110 | 5 |
+| [Corporate Finance](#corporate-finance) | 109 | 5 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
 | [Risk & Compliance](#risk--compliance) | 153 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 75 | 0 |
@@ -434,7 +434,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>110 open roles</sub>
+<sub>109 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -482,7 +482,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Investor Relations, Intern | New York City, NY | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/cbf55d3c-2f64-4f07-acfe-7f521fba228e?from=github-us-finance) |
 | **iHeartMedia** | Finance, Intern | New York City, NY | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/be45aa20-3bc0-4b67-ab5e-504868c898b7?from=github-us-finance) |
 | **Tactile Medical** | Finance, Intern | Minneapolis, MN | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/c79b6513-37a1-4b24-a2d3-e5b59de94588?from=github-us-finance) |
-| **Acciona** | Financial Analysis, Intern | Georgia | — | Nov 26 | [Apply ↗](https://coawp.com/go/c20464e1-88a8-4744-bbbd-08f818ae12c6?from=github-us-finance) |
 | **Lucid Motors** | Financial Planning & Analysis, Intern | New Hampshire | — | Nov 26 | [Apply ↗](https://coawp.com/go/6854edd9-0d7f-4676-81d3-becb997e2925?from=github-us-finance) |
 | **First PREMIER Bank** | Customer Care, Intern | Sioux Falls, SD | 3 months | Nov 24 | [Apply ↗](https://coawp.com/go/3795020c-90cd-476a-87e7-6635cd98ad7a?from=github-us-finance) |
 | **First Premier Bank (first.com)** | Customer Care, Intern | Sioux Falls, SD | — | Nov 24 | [Apply ↗](https://coawp.com/go/e62d474e-74c4-409e-9c9c-451940887dd4?from=github-us-finance) |
