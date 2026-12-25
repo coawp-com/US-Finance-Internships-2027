@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **810 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **809 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 7 of 47 added in the past 7 days</sub>
+<sub>The newest 7 of 23 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,13 +26,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 51 | 0 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 103 | 3 |
-| [Investments & Asset Management](#investments--asset-management) | 66 | 7 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 19 |
-| [Corporate Finance](#corporate-finance) | 110 | 5 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 1 |
-| [Risk & Compliance](#risk--compliance) | 154 | 11 |
-| [Actuarial & Insurance](#actuarial--insurance) | 75 | 1 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 102 | 3 |
+| [Investments & Asset Management](#investments--asset-management) | 66 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 205 | 7 |
+| [Corporate Finance](#corporate-finance) | 110 | 4 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
+| [Risk & Compliance](#risk--compliance) | 154 | 6 |
+| [Actuarial & Insurance](#actuarial--insurance) | 75 | 0 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -96,7 +96,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>103 open roles</sub>
+<sub>102 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -152,7 +152,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Public Finance Analyst, Intern | New York City, NY | Summer 2028 | Nov 22 | [Apply ↗](https://coawp.com/go/271ec0e8-06b0-4987-998f-6c779a47b026?from=github-us-finance) |
 | ↳ | Sales, Trading and Structuring Analyst Program, Intern | New York City, NY | Summer 2028 | Nov 22 | [Apply ↗](https://coawp.com/go/7826c38d-9636-4265-a5c5-4cf6af62d371?from=github-us-finance) |
 | **BMO** | Middle Market M&A, Intern | [Seattle, WA](https://coawp.com/go/6d8dc84b-7d31-43b0-9736-2327a9a11fd1?from=github-us-finance)<br>[Minneapolis, MN](https://coawp.com/go/e234c0a4-c76b-480e-b587-0a402cf67aa0?from=github-us-finance) | Summer 2028 | Nov 16 | [Apply ↗](https://coawp.com/go/6d8dc84b-7d31-43b0-9736-2327a9a11fd1?from=github-us-finance) |
-| ↳ | Investment Banking Summer Associate | New York City, NY | — | Nov 12 | [Apply ↗](https://coawp.com/go/801a4623-dc01-4676-979a-178d9f15fc22?from=github-us-finance) |
 | **Tampa International Forest Products** | Commodity Trading, Intern | Tampa, FL | — | Nov 11 | [Apply ↗](https://coawp.com/go/fdadc8f0-0532-4fad-b206-2d97477d01d3?from=github-us-finance) |
 | **EP Wealth Advisors** | M&A Partnerships, Intern | Torrance, CA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/ea340d6a-ceec-46a5-88e1-196d91b34723?from=github-us-finance) |
 | **Lazard** | Summer Analyst – Private Capital Advisory | New York City, NY | Summer 2028 | Nov 11 | [Apply ↗](https://coawp.com/go/0da96cb8-48b7-48df-b33e-958aa4c266e9?from=github-us-finance) |
