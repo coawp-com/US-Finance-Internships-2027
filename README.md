@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **929 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **930 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 49 added in the past 7 days</sub>
+<sub>The newest 5 of 50 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 231 | 14 |
 | [Corporate Finance](#corporate-finance) | 129 | 12 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 48 | 0 |
-| [Risk & Compliance](#risk--compliance) | 174 | 10 |
+| [Risk & Compliance](#risk--compliance) | 175 | 11 |
 | [Actuarial & Insurance](#actuarial--insurance) | 103 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -665,12 +665,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>174 open roles</sub>
+<sub>175 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Vallourec** | Safety, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/a07623c6-e223-4fcb-a158-7cce2183b6ef?from=github-us-finance) |
 | **tarte cosmetics** | Compliance, Intern | New York City, NY | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/ce05d2ba-73a5-4778-894b-c08cf477e20c?from=github-us-finance) |
+| ↳ | Regulatory, Intern | New York City, NY | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/1d96dd74-977f-48f5-82dc-4914a6944468?from=github-us-finance) |
 | **Westinghouse Electric** | Environment Health & Safety, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 22 | [Apply ↗](https://coawp.com/go/0c2bcb9e-7253-475c-bfd9-8e87a4355318?from=github-us-finance) |
 | **Fannie Mae** | Condominium Project Underwriter/​Analyst Associate, Co-op | Plano, TX<br>Reston, VA<br><sub>Hybrid, +1 more</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/34325975-d339-4325-8624-52a6e3c20b08?from=github-us-finance) |
 | **Hubbell** | EHS, Co-op | United States | — | Dec 21 | [Apply ↗](https://coawp.com/go/448208d7-fb01-4080-88ff-5f232f60e016?from=github-us-finance) |
