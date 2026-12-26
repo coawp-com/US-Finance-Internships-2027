@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **928 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **925 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -27,12 +27,12 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 56 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 106 | 4 |
-| [Investments & Asset Management](#investments--asset-management) | 82 | 3 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 231 | 14 |
+| [Investments & Asset Management](#investments--asset-management) | 79 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 230 | 14 |
 | [Corporate Finance](#corporate-finance) | 129 | 12 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
 | [Risk & Compliance](#risk--compliance) | 175 | 12 |
-| [Actuarial & Insurance](#actuarial--insurance) | 103 | 4 |
+| [Actuarial & Insurance](#actuarial--insurance) | 104 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -193,7 +193,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>82 open roles</sub>
+<sub>79 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -240,7 +240,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Conning** | Credit Research, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/af296e31-225e-477e-ac28-5f82721217cd?from=github-us-finance) |
 | ↳ | Insurance Solutions, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/42c81798-62b5-404f-9204-29504ef7cd36?from=github-us-finance) |
 | **Brookfield Properties** | Industrial Asset Management, Intern | East Rutherford, NJ | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/025e7d2d-1311-4413-9a85-12005c671a5c?from=github-us-finance) |
-| **Neuberger Berman** | Secondaries MBA, Intern | New York City, NY | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/82719467-bf9a-4725-845b-3b7bf0a9da11?from=github-us-finance) |
 | **Rockland Trust** | Part Time Research, Intern | Rockland, MA | — | Nov 16 | [Apply ↗](https://coawp.com/go/b3c2d1f7-dc0a-403e-8435-9cc75024c7be?from=github-us-finance) |
 | **Duetti** | Investment, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/7a26b51d-16b0-4b05-a9cf-0db192633e16?from=github-us-finance) |
 | ↳ | Investment, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 13 | [Apply ↗](https://coawp.com/go/5ac1c4f1-6cba-4135-bd7b-1b4676ed2e19?from=github-us-finance) |
@@ -249,7 +248,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nelnet** | Investments, Intern | Lincoln, NE | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/828421e7-a068-4b49-864e-8ded73978e65?from=github-us-finance) |
 | **BNY** | Program – Investments, Intern | Pittsburgh, PA | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/562f6d0f-ce2b-4f06-8ae4-77e0806f5e9c?from=github-us-finance) |
 | **StepStone Group** | Private Debt Summer Senior Associate | New York City, NY | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/75268fc5-0e98-4c62-aad7-a1a6de1f2299?from=github-us-finance) |
-| **Neuberger Berman** | Private Markets MBA, Intern | New York City, NY | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/44e0f499-44b7-43f1-bd7c-c3bd21b68dee?from=github-us-finance) |
 | **Strada Education Foundation** | Impact Investments, Intern | Washington, DC<br><sub>Hybrid</sub> | Summer 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/e946450d-0906-4018-8ed6-d2493927af7c?from=github-us-finance) |
 | **Welltower** | Summer Associate – Real Estate Development | New York City, NY<br>Dallas, TX | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/01470c21-f857-4e99-83e4-d6cde18dad48?from=github-us-finance) |
 | ↳ | Summer Associate – Real Estate Development | New York City, NY | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/8921c426-2df5-43dd-9dd4-bff270155eba?from=github-us-finance) |
@@ -259,7 +257,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Point72** | Sector Analyst – Proprietary Research, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/0531e39b-1ac7-46e4-921b-2dd8eb935645?from=github-us-finance) |
 | ↳ | Fundamental Researcher – Canvas, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/7c364cbf-bfb3-4ad0-a669-b414ec2a8e0f?from=github-us-finance) |
 | **Invesco** | MBA Value Summer Research Associate | Houston, TX | — | Oct 13 | [Apply ↗](https://coawp.com/go/645e71a8-dae6-442f-a5b6-cf6ee89ad152?from=github-us-finance) |
-| **Neuberger Berman** | MBA – Stewardship & Sustainable Investing, Intern | New York City, NY<br>London, OH | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/65169b0b-0fca-4f17-b6da-d6eecbd0c08a?from=github-us-finance) |
 | **Verition Group** | Investment, Intern | Chicago, IL<br>Greenwich, CT<br><sub>+5 more</sub> | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/9d03d56e-2ba1-4a0d-a5e0-78a2178ede12?from=github-us-finance) |
 | **Zekelman Industries (Atlas Tube)** | Asset Management, Intern | Austin, TX | Summer 2027 | Sep 29 | [Apply ↗](https://coawp.com/go/6a9882a0-408e-4aad-b963-38d648423cf3?from=github-us-finance) |
 | **K1 Investment Management** | Business Development, Intern | Manhattan Beach, CA | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/e39c74a0-a567-49d0-bfbd-f4a141bc6fbb?from=github-us-finance) |
@@ -281,7 +278,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>231 open roles</sub>
+<sub>230 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -458,7 +455,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Jewelers Mutual** | Accounting, Intern | Neenah, WI | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/fec4a292-e2b2-4e26-a16c-bab1ae4a991b?from=github-us-finance) |
 | **Great Southern Wood Preserving** | Accounting, Intern | Abbeville, AL | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/4287585f-d0a4-4cdb-b3bb-d534822e8985?from=github-us-finance) |
 | **Jewelers Mutual** | Accounting, Intern | Miami, FL | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/ee7a56ad-88b8-48be-8a90-0ec172d43275?from=github-us-finance) |
-| **Voya Financial** | Accounting, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/162965ea-1609-4cda-857c-c4cfab4aee38?from=github-us-finance) |
 | **Vertiv** | Finance – SEC Reporting, Intern | Westerville, OH | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/4b50a4cc-acfe-4f6a-8203-48df84119a98?from=github-us-finance) |
 | **SCOR** | P&C Finance, Intern | New York City, NY | — | Sep 10 | [Apply ↗](https://coawp.com/go/d76ade1a-88bf-4ea5-ab39-65ce7f01fe98?from=github-us-finance) |
 | **Melaleuca** | Cost Accounting, Intern | Idaho Falls, ID | Summer 2027<br><sub>4 months</sub> | Sep 10 | [Apply ↗](https://coawp.com/go/e77b5858-d263-4609-9622-c52d7a3f5aea?from=github-us-finance) |
@@ -837,7 +833,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>103 open roles</sub>
+<sub>104 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -915,6 +911,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Westfield** | Actuarial, Intern | Chicago, IL | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/5cd00bf6-3541-4db1-99fd-79347baf21f6?from=github-us-finance) |
 | **SCOR** | Actuarial, Intern | Charlotte, NC | — | Sep 25 | [Apply ↗](https://coawp.com/go/ca579417-8a6f-4afd-9697-36310fbacaac?from=github-us-finance) |
 | **WTW** | Corporate Risk and Broking (CRB) – Broking Placement, Intern | New York City, NY<br>Chicago, IL<br><sub>Hybrid, +5 more</sub> | Summer 2027<br><sub>2 months</sub> | Sep 23 | [Apply ↗](https://coawp.com/go/878f332a-09d6-417c-b25e-2e05341e229f?from=github-us-finance) |
+| **National Indemnity Company** | 2027 Summer Internships | Omaha, NE | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/6f04dfb9-3778-4118-a0a9-aa3d5f2ea451?from=github-us-finance) |
 | **Westfield** | Claims, Intern | Berkeley Heights, NJ | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/5b5f809e-7f71-4065-843f-9a4375a8d1ed?from=github-us-finance) |
 | ↳ | Underwriting, Intern | [Chicago, IL](https://coawp.com/go/7759d288-0ba5-4c3c-bced-9eace733ae1c?from=github-us-finance)<br>[Alpharetta, GA](https://coawp.com/go/e20144bd-bd6c-4759-b85f-8ba416da7420?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/eca80615-22cb-4a1b-98db-c0cd605de454?from=github-us-finance) | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/7759d288-0ba5-4c3c-bced-9eace733ae1c?from=github-us-finance) |
 | **WTW** | Early Careers: National Processing Group, Intern | Memphis, TN<br><sub>Hybrid</sub> | — | Sep 14 | [Apply ↗](https://coawp.com/go/46efb726-e6fe-4bed-997e-00ecfcac7914?from=github-us-finance) |
