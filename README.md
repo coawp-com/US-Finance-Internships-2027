@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **916 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **914 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 227 | 12 |
 | [Corporate Finance](#corporate-finance) | 129 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
-| [Risk & Compliance](#risk--compliance) | 173 | 8 |
+| [Risk & Compliance](#risk--compliance) | 171 | 8 |
 | [Actuarial & Insurance](#actuarial--insurance) | 102 | 3 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -654,7 +654,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>173 open roles</sub>
+<sub>171 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -786,7 +786,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Risk Control, Intern | Irvine, CA<br>Diamond Bar, CA<br><sub>Hybrid</sub> | — | Nov 4 | [Apply ↗](https://coawp.com/go/2d59e9b9-b850-4887-84a2-dc16edb805b1?from=github-us-finance) |
 | **Michelin** | Environmental Health and Safety, Intern | South Carolina | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/98d4a4bb-b4f2-473a-942f-edc2cb61f003?from=github-us-finance) |
 | **Rockland Trust** | Fraud Prevention, Intern | Rockland, MA | — | Nov 2 | [Apply ↗](https://coawp.com/go/aec76ad4-6574-494d-915c-9da42c0ef7d3?from=github-us-finance) |
-| **The Federal Reserve System** | Undergraduate – Business Analysis, Intern | Minneapolis, MN | Summer 2027 | Nov 1 | [Apply ↗](https://coawp.com/go/c124575b-2d20-46dc-a59a-b7010a55031c?from=github-us-finance) |
 | **Stratolaunch** | Security, Intern | Mojave, CA | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/0fc5bf50-c3c8-4860-8ac2-73b082391982?from=github-us-finance) |
 | **Berkshire Hathaway Energy** | LNG EHS Support, Intern | Lusby, MD | Summer 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/f1ba0ccf-f150-4765-ad6e-f67ab74d9f21?from=github-us-finance) |
 | **Commonwealth Fusion Systems** | EHS Engineer, Intern | Devens, MA | Spring, Summer 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/84cceab1-96ac-4811-a373-739bae0db92f?from=github-us-finance) |
@@ -805,7 +804,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **DTCC** | Governance & Reporting, Intern | Tampa, FL | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/4e6acec8-cdb8-4020-bcd4-cf6d607b6b7c?from=github-us-finance) |
 | **Novelis** | Environmental, Health, and Safety, Intern | Guthrie, KY | — | Sep 22 | [Apply ↗](https://coawp.com/go/150276ec-1604-42d7-927f-731b10acf72f?from=github-us-finance) |
 | **CRH (Dufferin Construction)** | Environmental, Intern | Dunbar, WV | — | Sep 20 | [Apply ↗](https://coawp.com/go/48ce828e-c275-42b4-a1d8-c790688b10f1?from=github-us-finance) |
-| **The Federal Reserve System** | Assistant Examiner, Intern | Richmond, VA | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/b3405f03-356c-46d3-bb45-81f9cbf5f995?from=github-us-finance) |
 | **Colas** | Environmental, Intern | Irwindale, CA | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/99cbfddc-3423-45d2-a3da-919965fd1527?from=github-us-finance) |
 | **Langan** | Environmental Permitting & Compliance, Co-op | Houston, TX | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/4344bd10-43d2-4d65-892f-716a0e504e39?from=github-us-finance) |
 | **Saronic** | EHS, Intern | Austin, TX<br>Franklin, LA | Summer 2027<br><sub>4 months</sub> | Sep 9 | [Apply ↗](https://coawp.com/go/02298eea-3a32-460f-bfca-f2a4a3eb3778?from=github-us-finance) |
