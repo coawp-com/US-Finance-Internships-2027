@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **918 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **918 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 51 added in the past 7 days</sub>
+<sub>The newest 5 of 36 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,13 +26,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 56 | 2 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 106 | 4 |
-| [Investments & Asset Management](#investments--asset-management) | 79 | 3 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 228 | 14 |
-| [Corporate Finance](#corporate-finance) | 129 | 12 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 106 | 1 |
+| [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 228 | 12 |
+| [Corporate Finance](#corporate-finance) | 129 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
-| [Risk & Compliance](#risk--compliance) | 174 | 12 |
-| [Actuarial & Insurance](#actuarial--insurance) | 100 | 4 |
+| [Risk & Compliance](#risk--compliance) | 174 | 8 |
+| [Actuarial & Insurance](#actuarial--insurance) | 100 | 3 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
