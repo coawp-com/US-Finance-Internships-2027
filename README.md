@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **915 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **916 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 54 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 106 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 227 | 12 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 228 | 12 |
 | [Corporate Finance](#corporate-finance) | 130 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 46 | 0 |
 | [Risk & Compliance](#risk--compliance) | 171 | 8 |
@@ -276,7 +276,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>227 open roles</sub>
+<sub>228 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -393,6 +393,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Avista** | Accounting & Finance, Intern | Spokane, WA | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/db9a4fea-7e6a-483d-8a3b-bec88a4cbecd?from=github-us-finance) |
 | **Lutron** | Tax, Intern | Coopersburg, PA | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/03877273-be92-4617-9222-2b4361d97dc6?from=github-us-finance) |
 | **HighTower Advisors** | Accounting, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/1e66afb1-72c4-433a-b307-d31af6aafcd1?from=github-us-finance) |
+| **Servco** | Corporate Reporting, Intern | Honolulu, HI | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/c118e7f9-5646-48ad-bb74-b783d5413934?from=github-us-finance) |
 | **Fanatics** | Accounting & Finance Automation, Intern | Los Angeles, CA | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/fc27e596-e810-4bc8-94ba-10f999383e74?from=github-us-finance) |
 | **Butler County Regional Transit Authority** | Finance Assistant, Student | Hamilton, OH | — | Nov 19 | [Apply ↗](https://coawp.com/go/183f280e-410a-4c2a-8d02-bff12e2c98b7?from=github-us-finance) |
 | **Nova-Tech Engineering** | Accounting Specialist, Intern | Willmar, MN | — | Nov 19 | [Apply ↗](https://coawp.com/go/245bcca7-28ad-4b6a-9c04-adc6c961ae07?from=github-us-finance) |
