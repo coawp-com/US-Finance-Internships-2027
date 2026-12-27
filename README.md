@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **904 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **905 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 99 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 78 | 2 |
+| [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 217 | 12 |
 | [Corporate Finance](#corporate-finance) | 129 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 0 |
@@ -196,7 +196,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>78 open roles</sub>
+<sub>79 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -264,6 +264,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **K1 Investment Management** | Business Development, Intern | Manhattan Beach, CA | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/e39c74a0-a567-49d0-bfbd-f4a141bc6fbb?from=github-us-finance) |
 | **Greenwood Village South** | Real Estate Investment, Co-op | Des Moines, IA | 6 months | Sep 22 | [Apply ↗](https://coawp.com/go/003e705a-4ee3-4e86-83a5-4fa7b3823080?from=github-us-finance) |
 | **Aramco Americas** | Venture Capital Graduate, Intern | Palo Alto, CA | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/bc0a3bea-b05d-464e-b985-ee7774451629?from=github-us-finance) |
+| **Brevan Howard** | Venture Capital Program, Intern | New York City, NY | Summer 2027 | Sep 20 | [Apply ↗](https://coawp.com/go/b3fc1184-797f-476d-adba-bd599cd550c8?from=github-us-finance) |
 | **BlackRock** | Quantitative Masters Program – Portfolio Management, Intern | New York City, NY | — | Sep 14 | [Apply ↗](https://coawp.com/go/e1df2097-e2a0-4680-9711-9f2dd7358909?from=github-us-finance) |
 | **Graham Capital Management** | 2027 Graham Capital Summer Internship – CT /​ NYC | New York City, NY<br>Norwalk, CT | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/cb5c6bcf-dc12-4543-bea4-c838548892d3?from=github-us-finance) |
 | **Robinhood** | Investment Analyst MBA, Intern | Menlo Park, CA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/371a13f0-e382-464f-887c-26cf34e32a43?from=github-us-finance) |
