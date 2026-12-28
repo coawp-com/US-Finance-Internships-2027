@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **907 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **909 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 99 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 219 | 13 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 221 | 13 |
 | [Corporate Finance](#corporate-finance) | 129 | 8 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 0 |
 | [Risk & Compliance](#risk--compliance) | 178 | 9 |
@@ -281,7 +281,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>219 open roles</sub>
+<sub>221 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -388,6 +388,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Kroll** | Transfer Pricing, Intern | Boston, MA | — | Nov 24 | [Apply ↗](https://coawp.com/go/57ee2321-9d52-4b06-b943-1aebc693c714?from=github-us-finance) |
 | **Legrand** | Finance, Intern | Canonsburg, PA | — | Nov 24 | [Apply ↗](https://coawp.com/go/0eb07622-d64f-4045-a63a-9575ba46bca0?from=github-us-finance) |
 | **Avista** | Accounting & Finance, Intern | Spokane, WA | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/db9a4fea-7e6a-483d-8a3b-bec88a4cbecd?from=github-us-finance) |
+| **Brown & Brown** | Accounting, Intern | San Diego, CA | — | Nov 23 | [Apply ↗](https://coawp.com/go/cfd398fc-4978-4968-93eb-056137490bb9?from=github-us-finance) |
 | **HighTower Advisors** | Accounting, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/1e66afb1-72c4-433a-b307-d31af6aafcd1?from=github-us-finance) |
 | **Servco** | Corporate Reporting, Intern | Honolulu, HI | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/c118e7f9-5646-48ad-bb74-b783d5413934?from=github-us-finance) |
 | **Fanatics** | Accounting & Finance Automation, Intern | Los Angeles, CA | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/fc27e596-e810-4bc8-94ba-10f999383e74?from=github-us-finance) |
@@ -438,6 +439,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Withum** | Audit, Intern | Princeton, FL<br>Irvine, CA<br><sub>+23 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/7cf68a75-b7c5-4fe2-835c-613c3f7ca6d6?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Columbia, SC<br><sub>+21 more</sub> | Spring 2027<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c1ae2ab8-225d-4905-a817-8b6872034f5c?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Irvine, CA<br><sub>+25 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c81bd486-5f59-41f1-bad8-f82a879d9d54?from=github-us-finance) |
+| **Brown & Brown** | Finance, Intern | Daytona Beach, FL | — | Oct 8 | [Apply ↗](https://coawp.com/go/99ea7c28-6679-4a1e-8471-9ef4547db8a2?from=github-us-finance) |
 | **Encova** | Accounting, Intern | Columbus, OH<br>Charleston, WV<br><sub>Hybrid</sub> | Summer 2027 | Sep 29 | [Apply ↗](https://coawp.com/go/bf4fb70f-653b-453f-a11b-512396a6375d?from=github-us-finance) |
 | **Ryan** | Employment Tax, Intern | Austin, TX | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/3ce7592b-5609-405b-a0b8-6ced130482b2?from=github-us-finance) |
 | ↳ | State Income/​Franchise Tax, Intern | Austin, TX | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/76e3477e-4b89-4bda-9344-7f8a7bb30926?from=github-us-finance) |
