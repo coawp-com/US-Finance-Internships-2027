@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **926 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **927 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 2 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 79 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 221 | 10 |
@@ -38,7 +38,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Quantitative Finance & Trading
 
-<sub>60 open roles</sub>
+<sub>61 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -55,6 +55,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Akuna Capital** | Trading Sneak Peek Program, Intern | Chicago, IL | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/fe355a20-e055-4493-9257-e9ab02bc34f0?from=github-us-finance) |
 | ↳ | Trading Sneak Peek Program, Intern | Chicago, IL | — | Nov 19 | [Apply ↗](https://coawp.com/go/8b2689ff-d60e-4f66-a184-a237a30a0032?from=github-us-finance) |
 | ↳ | Trading Sneak Peek Program, Intern | Chicago, IL | Winter 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/7f2a9d10-fd35-4479-bdea-783200887fc6?from=github-us-finance) |
+| **American Century Investments** | Quantitative Summer Associate | Santa Clara, CA | — | Nov 10 | [Apply ↗](https://coawp.com/go/4cc3c125-5509-44cd-bf89-e7029c69a04b?from=github-us-finance) |
 | **Imperial Oil** | Trading, Co-op | Spring, TX | 3 or 4 months | Nov 4 | [Apply ↗](https://coawp.com/go/474ad8d3-db39-4d2a-81ec-d5d6592ea339?from=github-us-finance) |
 | **IMC Trading** | Research Analyst, Intern | Chicago, IL | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/a563f294-9885-4b2e-989e-b2a945162210?from=github-us-finance) |
 | **SCM** | Quantitative Research Analyst, Intern | Radnor, PA | — | Nov 4 | [Apply ↗](https://coawp.com/go/a142ec9c-7915-4d5f-aef1-b12abe538150?from=github-us-finance) |
