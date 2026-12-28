@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **922 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **923 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 79 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 223 | 10 |
-| [Corporate Finance](#corporate-finance) | 129 | 4 |
+| [Corporate Finance](#corporate-finance) | 130 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 0 |
 | [Risk & Compliance](#risk--compliance) | 179 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 96 | 0 |
@@ -493,7 +493,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>129 open roles</sub>
+<sub>130 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -523,6 +523,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Mouser** | Financial Planning and Analysis, Intern | Mansfield, TX | — | Dec 15 | [Apply ↗](https://coawp.com/go/a27da3aa-c0c7-4dbe-95ae-5956b0dbee94?from=github-us-finance) |
 | **Performance Contracting Group** | Financial Operations, Intern | Portland, OR | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/fdbd2791-88a7-4fd0-823b-560651969434?from=github-us-finance) |
 | **Berkeley Research Group** | Corporate Finance – Transaction Advisory, Intern | Houston, TX<br>Dallas, TX | — | Dec 14 | [Apply ↗](https://coawp.com/go/18ae631e-5ac4-4ff5-8f08-08405dd886e6?from=github-us-finance) |
+| **Koppers** | Financial Data Analyst, Intern | Peachtree City, GA<br><sub>Hybrid</sub> | — | Dec 14 | [Apply ↗](https://coawp.com/go/a37e4433-97f3-439f-9477-f27191248d0d?from=github-us-finance) |
 | **PulteGroup** | Finance, Intern | Bonita Springs, FL | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/f0228f99-13d3-498e-851d-086c0b0d86ec?from=github-us-finance) |
 | **Voya Financial** | Treasury and Capital Management, Intern | New York City, NY | — | Dec 14 | [Apply ↗](https://coawp.com/go/9a2eee00-5428-4a70-abca-0975dd01b594?from=github-us-finance) |
 | **Xcel Energy** | MBA Financial, Intern | Minneapolis, MN | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/ff88348d-397f-408a-825b-3b78894f136b?from=github-us-finance) |
