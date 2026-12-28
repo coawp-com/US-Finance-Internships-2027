@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **907 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **906 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 38 added in the past 7 days</sub>
+<sub>The newest 5 of 22 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,13 +26,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 2 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 98 | 1 |
-| [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 220 | 13 |
-| [Corporate Finance](#corporate-finance) | 129 | 8 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 98 | 0 |
+| [Investments & Asset Management](#investments--asset-management) | 78 | 0 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 220 | 10 |
+| [Corporate Finance](#corporate-finance) | 129 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 47 | 0 |
-| [Risk & Compliance](#risk--compliance) | 178 | 9 |
-| [Actuarial & Insurance](#actuarial--insurance) | 96 | 3 |
+| [Risk & Compliance](#risk--compliance) | 178 | 6 |
+| [Actuarial & Insurance](#actuarial--insurance) | 96 | 0 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -195,7 +195,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>79 open roles</sub>
+<sub>78 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -270,7 +270,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **PIMCO** | Associate – Portfolio Management, Intern | Newport Beach, CA | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/15e9f83d-a363-466a-9db4-b5dff146aacc?from=github-us-finance) |
 | ↳ | MBA – Credit Research Analyst, Intern | Newport Beach, CA | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/686e1204-d432-43ad-a031-6720379b5ad9?from=github-us-finance) |
 | ↳ | Trade Support Analyst, Intern | Newport Beach, CA | Summer 2027 | Aug 17 | [Apply ↗](https://coawp.com/go/35ecdc3a-73fc-4377-a11b-f12092100dad?from=github-us-finance) |
-| **Waggoner Financial** | Equity Research, Intern | Lansing, MI | Summer 2027 | Aug 10 | [Apply ↗](https://coawp.com/go/9b16efdd-bfba-4f38-a869-1aebf2076348?from=github-us-finance) |
 | **StepStone Group** | Venture Capital Summer Associate | Baltimore, MD | Summer 2027 | Aug 3 | [Apply ↗](https://coawp.com/go/9bc2e0a4-1a1b-4c66-9fed-e12b94ebd343?from=github-us-finance) |
 | ↳ | Venture Capital Summer Analyst | Baltimore, MD | Summer 2027 | Aug 3 | [Apply ↗](https://coawp.com/go/32a7bd5c-f6b6-48cd-b0d1-aef0f1148324?from=github-us-finance) |
 | ↳ | Private Equity Summer Analyst | La Jolla, CA | Summer 2027 | Aug 3 | [Apply ↗](https://coawp.com/go/572eb00e-e67f-4a65-aa7e-c5866e3e793f?from=github-us-finance) |
