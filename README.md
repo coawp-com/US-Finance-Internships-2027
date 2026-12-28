@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **909 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **908 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 2 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 99 | 1 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 98 | 1 |
 | [Investments & Asset Management](#investments--asset-management) | 79 | 2 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 221 | 13 |
 | [Corporate Finance](#corporate-finance) | 129 | 8 |
@@ -105,7 +105,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>99 open roles</sub>
+<sub>98 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -184,7 +184,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Summer Analyst – Shareholder Advisory & Activism Defense | New York City, NY | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/3c0de5f8-dfdc-4d8e-b743-4d2fc6bd4393?from=github-us-finance) |
 | ↳ | Summer Analyst – Industrials & Technology | Minneapolis, MN | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/a8e7c0a4-8452-4023-be25-c636ba93d393?from=github-us-finance) |
 | ↳ | Summer Analyst – Technology | [San Francisco, CA](https://coawp.com/go/efd346b6-fb3b-43f6-8c13-2cede9107db9?from=github-us-finance)<br>[Boston, MA](https://coawp.com/go/b45625de-1d76-4c20-8e8a-5eb232607f33?from=github-us-finance) | Summer 2028 | Oct 23 | [Apply ↗](https://coawp.com/go/efd346b6-fb3b-43f6-8c13-2cede9107db9?from=github-us-finance) |
-| **Baird** | Institutional Equities Sales & Trading Shadow Week, Intern | Milwaukee, WI | — | Oct 5 | [Apply ↗](https://coawp.com/go/caca5bbf-76cd-4277-abb2-9cf78369a19d?from=github-us-finance) |
 | **Tradeweb** | Brokerage Sales, Intern | Jersey City, NJ | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/b80b7db4-fd73-4986-93f3-0799f03f56b9?from=github-us-finance) |
 | **Welltower** | Capital Markets, Intern | New York City, NY | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/616a3ba5-afc1-4d1b-94c2-84c67c9b8c43?from=github-us-finance) |
 | **Goldman Sachs** | Investment Banking Summer Associate | [Houston, TX](https://coawp.com/go/6042bb67-b401-4d7e-b2c2-5a8d31da4b38?from=github-us-finance)<br>[Chicago, IL](https://coawp.com/go/bfb73a31-75e8-44fe-bb5d-e8e94b18ddaf?from=github-us-finance)<br>[Los Angeles, CA](https://coawp.com/go/f7737ee7-ce0b-4e3a-a7ad-dfe7b88497f9?from=github-us-finance)<br>[San Francisco, CA](https://coawp.com/go/7dc81afb-1754-4f51-aa60-998fa0bf179b?from=github-us-finance) | Summer 2027 | Sep 4 | [Apply ↗](https://coawp.com/go/6042bb67-b401-4d7e-b2c2-5a8d31da4b38?from=github-us-finance) |
