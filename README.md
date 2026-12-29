@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **963 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **962 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 62 | 3 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 88 | 10 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 225 | 3 |
 | [Corporate Finance](#corporate-finance) | 135 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
@@ -303,7 +303,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>226 open roles</sub>
+<sub>225 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -473,7 +473,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Coinbase** | Tax Information Reporting, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 21 | [Apply ↗](https://coawp.com/go/f399f498-b8ec-4b2f-bdb7-48a698032b12?from=github-us-finance) |
 | **American Family Insurance Group** | Internal Audit, Intern | Madison, WI<br><sub>Hybrid</sub> | Summer 2027 | Sep 20 | [Apply ↗](https://coawp.com/go/33ce5881-d5b3-4a2d-ba25-523f1c0880c6?from=github-us-finance) |
 | **UL Solutions** | Finance/​Accounting/​Tax, Intern | Northbrook, IL<br>Chicago, IL | Summer 2027 | Sep 18 | [Apply ↗](https://coawp.com/go/07b94325-e3cf-4a91-872d-bdf7a48d4273?from=github-us-finance) |
-| **GM Financial** | Internal Audit, Intern | Fort Worth, TX<br><sub>Hybrid</sub> | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/22f8c840-fd35-470a-ae13-82018202efde?from=github-us-finance) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Tax – Corporate Tax, Intern | Austintown, OH | Summer 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/dbb1a63d-0254-49fa-bd2c-ba1d16f4489b?from=github-us-finance) |
 | **Ankura** | Risk Advisory – Forensics, Intern | Dallas, TX | — | Sep 15 | [Apply ↗](https://coawp.com/go/6d92be0b-a73c-41c2-9fa8-1e5e5ddd4ff4?from=github-us-finance) |
 | **Novogradac** | Leadership Program, Intern | Atlanta, GA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/016330c3-620c-4b4d-970c-77e05b7347f5?from=github-us-finance) |
