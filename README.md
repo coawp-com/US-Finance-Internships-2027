@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **963 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **964 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 88 | 10 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 4 |
-| [Corporate Finance](#corporate-finance) | 135 | 4 |
+| [Corporate Finance](#corporate-finance) | 136 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 99 | 1 |
@@ -508,7 +508,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>135 open roles</sub>
+<sub>136 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -580,6 +580,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **GoFundMe** | Finance, Intern | San Francisco, CA | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/e8f415d2-4f8c-43d4-a481-f069857f6f06?from=github-us-finance) |
 | **HighTower Advisors** | Finance, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/fbaad4db-bf92-4a62-b560-0479b6558341?from=github-us-finance) |
 | **Amrize (Lafarge)** | Corporate Financial Planning & Analysis, Intern | Chicago, IL | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/0f53aea1-d15c-4a12-9be5-d3cdc4d16a77?from=github-us-finance) |
+| **Burlington Stores** | Financial Planning Analyst – Store Operations, Intern | Burlington, NC<br><sub>Hybrid</sub> | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/acb8b851-8324-4572-b9c9-fde37af6f1de?from=github-us-finance) |
 | **TouchTunes** | MBA, Intern | New York City, NY | — | Nov 19 | [Apply ↗](https://coawp.com/go/6c31989f-7c35-4e3e-9d92-c383a8427624?from=github-us-finance) |
 | **Cummins** | Finance, Intern | Galesburg, MI<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/0a00c332-d396-4e65-8c0b-729337c9dbca?from=github-us-finance) |
 | **Continental** | Finance & Controlling, Intern | Plymouth, IN | Spring 2027<br><sub>12 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/800d4a70-c3b1-4b63-b790-39f1900cb0b4?from=github-us-finance) |
