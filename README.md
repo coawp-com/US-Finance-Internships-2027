@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **927 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **926 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 78 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 221 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 220 | 3 |
 | [Corporate Finance](#corporate-finance) | 131 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 0 |
 | [Risk & Compliance](#risk--compliance) | 180 | 2 |
@@ -290,7 +290,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>221 open roles</sub>
+<sub>220 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -327,7 +327,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Custom Truck One Source** | Internal Audit, Intern | Overland Park, KS | — | Dec 16 | [Apply ↗](https://coawp.com/go/392d7307-a696-4869-85be-ceec77a60cda?from=github-us-finance) |
 | **American Family Insurance Group** | Internal Data and Analytics Audit, Intern | Madison, WI<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/af375a5b-64aa-4ea0-be3e-5b57f0d41239?from=github-us-finance) |
 | **BlueCross BlueShield of South Carolina** | Audit – Accounting, Intern | Columbia, SC | — | Dec 15 | [Apply ↗](https://coawp.com/go/c604ee74-0878-49bb-ae2e-7099491003ce?from=github-us-finance) |
-| **Hilcorp** | Finance, Co-op | Houston, TX | — | Dec 15 | [Apply ↗](https://coawp.com/go/9358f6cf-42a0-4194-b3ca-97c53a1d2c06?from=github-us-finance) |
 | **Marmon Holdings** | Accounting, Intern | Chicago, IL | — | Dec 15 | [Apply ↗](https://coawp.com/go/4d8b3f68-a219-42b0-81a3-26233e669b97?from=github-us-finance) |
 | **Origin Bank** | Internal Audit, Intern | Ruston, LA | — | Dec 15 | [Apply ↗](https://coawp.com/go/2adfe6fc-02c3-47a9-97d0-c1d3ff2657d4?from=github-us-finance) |
 | **Ryan** | Credits and Incentives, Intern | The Woodlands, TX | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/5a80879a-1338-4215-ac98-409115c24168?from=github-us-finance) |
