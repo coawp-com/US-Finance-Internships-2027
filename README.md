@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **947 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **948 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investments & Asset Management](#investments--asset-management) | 78 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 225 | 3 |
 | [Corporate Finance](#corporate-finance) | 133 | 3 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 58 | 0 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 98 | 0 |
 
@@ -635,7 +635,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Banking & Wealth Advisory
 
-<sub>58 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -655,6 +655,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Retail Banking, Intern | St. Louis, MO | — | Dec 7 | [Apply ↗](https://coawp.com/go/871758c0-ecc9-4618-bde2-a76e4196fd3e?from=github-us-finance) |
 | **BMO** | Corporate Banking Global Trade Analyst, Intern | Chicago, IL | Summer 2028 | Dec 6 | [Apply ↗](https://coawp.com/go/404b7eaa-9657-49d4-b674-9a90cdf6027f?from=github-us-finance) |
 | **Centier Bank** | Investment Services, Intern | Merrillville, IN | — | Nov 26 | [Apply ↗](https://coawp.com/go/edba1a8a-0d57-4a5f-b9b3-2b33dd96636d?from=github-us-finance) |
+| **Baird** | Investment Solutions, Intern | Milwaukee, WI | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/44b7c5b0-6340-4c35-bfa7-d9b896b4db62?from=github-us-finance) |
 | **Axos Bank** | Commercial Lending, Intern | [San Diego, CA](https://coawp.com/go/da1a45ae-6132-4f58-8e95-602c10a2a6c1?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/4110ddf4-0dd5-439c-a23b-df13f10fc9a7?from=github-us-finance) | — | Nov 23 | [Apply ↗](https://coawp.com/go/da1a45ae-6132-4f58-8e95-602c10a2a6c1?from=github-us-finance) |
 | **Baird** | Private Wealth Management, Intern | Abilene, TX<br><sub>Remote</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/7dd9aa47-bb2a-4da2-9bf9-89b36cfe6558?from=github-us-finance) |
 | **BankWest** | Various, Intern | Pierre, SD | — | Nov 23 | [Apply ↗](https://coawp.com/go/21589a22-3d67-4af5-ad46-9de4e4d70092?from=github-us-finance) |
