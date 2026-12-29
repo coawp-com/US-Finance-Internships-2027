@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **965 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **966 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 62 | 3 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 112 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 89 | 10 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 225 | 4 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 4 |
 | [Corporate Finance](#corporate-finance) | 136 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 3 |
@@ -305,7 +305,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>225 open roles</sub>
+<sub>226 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -482,6 +482,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Novogradac** | Leadership Program, Intern | Atlanta, GA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/016330c3-620c-4b4d-970c-77e05b7347f5?from=github-us-finance) |
 | **Avery Dennison** | Accounting (Part-Time), Co-op | Mentor, OH | Spring 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/06ae3f33-0f58-4ea0-8f84-a7745ea1f3ec?from=github-us-finance) |
 | **Great Southern Wood Preserving** | Accounting, Intern | Abbeville, AL | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/4287585f-d0a4-4cdb-b3bb-d534822e8985?from=github-us-finance) |
+| **Central Hudson** | Accounting, Intern | Poughkeepsie, NY | — | Sep 13 | [Apply ↗](https://coawp.com/go/c5a7e2ba-668c-4286-9a9e-038c1be062e8?from=github-us-finance) |
 | **Jewelers Mutual** | Accounting, Intern | Miami, FL | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/ee7a56ad-88b8-48be-8a90-0ec172d43275?from=github-us-finance) |
 | **Voya Financial** | Accounting, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/162965ea-1609-4cda-857c-c4cfab4aee38?from=github-us-finance) |
 | **Vertiv** | Finance – SEC Reporting, Intern | Westerville, OH | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/4b50a4cc-acfe-4f6a-8203-48df84119a98?from=github-us-finance) |
