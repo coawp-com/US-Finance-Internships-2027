@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **960 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **961 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 22 added in the past 7 days</sub>
+<sub>The newest 5 of 23 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -32,7 +32,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
-| [Actuarial & Insurance](#actuarial--insurance) | 98 | 0 |
+| [Actuarial & Insurance](#actuarial--insurance) | 99 | 1 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -878,10 +878,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>98 open roles</sub>
+<sub>99 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Blue Cross Blue Shield of Arizona** | Actuarial, Intern | Phoenix, AZ<br><sub>Hybrid</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/838480a4-ca81-45f0-8810-e77c987f18c0?from=github-us-finance) |
 | **Markel** | Surety Department, Intern | Austin, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/ef9c96d0-22ad-4af1-aab7-40f629d6d9da?from=github-us-finance) |
 | **Sompo International Holdings** | Claims – EPL, Intern | Morristown, NJ | — | Dec 21 | [Apply ↗](https://coawp.com/go/f2dde738-b0fa-4aa8-8cc8-b0272bfe7ef4?from=github-us-finance) |
 | ↳ | Claims – Financial Lines, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/43b83b2c-2da9-4398-b19c-9f8b64ba6e36?from=github-us-finance) |
