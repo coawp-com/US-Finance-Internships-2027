@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **949 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **948 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 78 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 3 |
-| [Corporate Finance](#corporate-finance) | 133 | 3 |
+| [Corporate Finance](#corporate-finance) | 132 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 98 | 0 |
@@ -497,7 +497,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>133 open roles</sub>
+<sub>132 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -544,7 +544,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **MongoDB** | Finance, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ed4c8cc5-4774-4305-a270-22545cb2ffc7?from=github-us-finance) |
 | **Nestlé** | Finance & Accounting, Intern | Arlington, VA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/5873cb5b-1235-4934-83aa-e1e1623f0d74?from=github-us-finance) |
 | **Schnucks** | Finance, Intern | United States | — | Dec 7 | [Apply ↗](https://coawp.com/go/c47d2243-ab7a-4ed3-a52e-74f6b245d36b?from=github-us-finance) |
-| **Midwest Bank Centre** | Finance and Accounting, Intern | St. Louis, MO | — | Dec 7 | [Apply ↗](https://coawp.com/go/6a3935d5-8fba-468f-a1d2-7a9a0b2fd730?from=github-us-finance) |
 | **Starfish Space** | Finance, Intern | Tukwila, WA<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/117f25f9-016e-4424-af7f-a74ad6368492?from=github-us-finance) |
 | **Shamrock Foods** | Finance (Treasury), Intern | Phoenix, AZ | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/c31b7ec9-534a-4169-864d-c2cab4ad9e3a?from=github-us-finance) |
 | **Xometry** | Corporate Development, Intern | North Bethesda, MD | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/fcd288d4-2f45-4f21-8855-0c14860a144e?from=github-us-finance) |
