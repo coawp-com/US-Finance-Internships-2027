@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **928 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **930 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 78 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 220 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 222 | 3 |
 | [Corporate Finance](#corporate-finance) | 131 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 0 |
 | [Risk & Compliance](#risk--compliance) | 181 | 2 |
@@ -290,7 +290,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>220 open roles</sub>
+<sub>222 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -304,6 +304,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **EY** | FAIT, Intern<br><sub>Requires Spanish</sub> | Pennsylvania | — | Dec 21 | [Apply ↗](https://coawp.com/go/c5cb07db-1241-4e6d-ad0c-005e549f2857?from=github-us-finance) |
 | **Menasha Corporation** | Accounting, Intern | Neenah, WI | Summer 2027<br><sub>4 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/bea4822b-d662-4250-b784-c0e9ed1d34f0?from=github-us-finance) |
 | **WTW** | Captive and Insurance Management Solutions, Intern | Burlington, VT | Summer 2027<br><sub>8 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/1b71c646-0c0c-4276-b91c-15ffa9b92dda?from=github-us-finance) |
+| **Houlihan Lokey** | Financial Analyst – Transaction Advisory Services, Intern | New York City, NY | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/d6d7ed87-1a72-4625-bae7-2e2e682aad15?from=github-us-finance) |
 | **S&T Bank** | Accounting, Intern | United States | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/3b49fdba-4ff8-4b6f-8708-b824564bf83e?from=github-us-finance) |
 | **Digital Control** | Accounting, Intern | Kent, WA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/b3d13a57-47ef-4042-a4c2-a00a61e45d93?from=github-us-finance) |
 | **Goldman Sachs** | Returnship Program – Internal Audit, Technology Audit, Intern | New York City, NY | — | Dec 18 | [Apply ↗](https://coawp.com/go/da55bb85-04d5-46c8-839f-e29edffa0555?from=github-us-finance) |
@@ -318,6 +319,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Carpenter Technology** | Accouting Intern | Reading, PA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/0e7c6e71-86e0-416a-b533-dad89b65fc38?from=github-us-finance) |
 | **FedEx Freight** | Accounting, Intern | Memphis, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/4bf1dc19-e578-4a5e-81bc-9f168f543d58?from=github-us-finance) |
 | **Nidec** | Internal Audit, Co-op | St. Louis, MO | — | Dec 17 | [Apply ↗](https://coawp.com/go/66d530e4-1047-4f75-b4f5-1bdf6afbe12b?from=github-us-finance) |
+| **ATC** | Audit and Risk Management, Intern | Pewaukee, WI | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/db236133-465e-4a35-8d6f-3cac65478411?from=github-us-finance) |
 | **First Financial Bank** | Internal Audit, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/591f4c9c-a296-493a-947a-93e14e59a571?from=github-us-finance) |
 | **Howden** | Accounting, Intern | San Diego, CA | — | Dec 16 | [Apply ↗](https://coawp.com/go/cb6637a1-0290-4b05-9441-f8f5892853dc?from=github-us-finance) |
 | **Menasha Corporation** | Internal Audit, Intern | Neenah, WI<br><sub>Hybrid</sub> | — | Dec 16 | [Apply ↗](https://coawp.com/go/d6abb32b-5faa-4c7a-ad91-15548e7ae5dd?from=github-us-finance) |
