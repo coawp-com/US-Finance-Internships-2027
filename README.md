@@ -2,21 +2,21 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **961 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **963 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 23 added in the past 7 days</sub>
+<sub>The newest 5 of 25 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Nielsen** | Finance, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/60ce3f57-bc5e-483d-b519-90b2d80df6d0?from=github-us-finance) |
+| **Engineers Gate** | Quantitative Researcher, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/ddd6177f-8586-43ec-8b06-d0e0fabb710d?from=github-us-finance) |
 | **Vallourec** | Safety, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/0c5661e4-fca6-4004-b911-04a815ba2f05?from=github-us-finance) |
 | **Comstock Companies** | Asset Management – Real Estate, Intern | Reston, VA | — | Dec 28 | [Apply ↗](https://coawp.com/go/b26ec039-0b03-4efd-8386-1dbbac18ed27?from=github-us-finance) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | New York City, NY<br>Boston, MA<br><sub>+5 more</sub> | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/77b4a529-bd42-4332-8228-d99caaa67074?from=github-us-finance) |
-| ↳ | Sophomore Analyst – Latin America Advisory, Intern | New York City, NY | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/cad0290e-930f-438b-b088-89b6d88db0c1?from=github-us-finance) |
-| **Blackstone** | Absolute Return Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/4e41a70a-38d1-4deb-8d28-a81717bd093f?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -25,11 +25,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 62 | 3 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 88 | 10 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 3 |
-| [Corporate Finance](#corporate-finance) | 134 | 3 |
+| [Corporate Finance](#corporate-finance) | 135 | 4 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
 | [Risk & Compliance](#risk--compliance) | 183 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 99 | 1 |
@@ -38,10 +38,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Quantitative Finance & Trading
 
-<sub>61 open roles</sub>
+<sub>62 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Engineers Gate** | Quantitative Researcher, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/ddd6177f-8586-43ec-8b06-d0e0fabb710d?from=github-us-finance) |
 | **Engelhart** | Quantitative Research, Intern | Houston, TX | Summer 2027<br><sub>6 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/3c95d9d7-b5e4-4598-9f7d-6c5f3aee9c2e?from=github-us-finance) |
 | **Qube Research & Technologies** | Quantitative Research, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/4250bf06-5b8a-49fc-a4d6-0116d78d2672?from=github-us-finance) |
 | **Schonfeld** | Quantitative Research, Intern | Greenwich, CT | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/fae46d0e-ab12-4586-a964-5ea03ecb4576?from=github-us-finance) |
@@ -507,10 +508,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>134 open roles</sub>
+<sub>135 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Nielsen** | Finance, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/60ce3f57-bc5e-483d-b519-90b2d80df6d0?from=github-us-finance) |
 | **Cummins** | Finance Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/0bb77d12-b1c3-4efe-bed8-a33ae0fdeacf?from=github-us-finance) |
 | ↳ | Corporate Development, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Dec 24 | [Apply ↗](https://coawp.com/go/0f75f3f9-df96-4f87-883f-b5ccafd197df?from=github-us-finance) |
 | **Crusoe** | FP&A, Intern | San Francisco, CA | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/54d6b493-16cc-4cdf-90c3-58524498e247?from=github-us-finance) |
