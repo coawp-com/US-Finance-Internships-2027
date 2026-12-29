@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **948 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **949 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
-| [Investments & Asset Management](#investments--asset-management) | 78 | 1 |
+| [Investments & Asset Management](#investments--asset-management) | 79 | 1 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 226 | 3 |
 | [Corporate Finance](#corporate-finance) | 132 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 0 |
@@ -208,7 +208,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>78 open roles</sub>
+<sub>79 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -251,6 +251,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | PSG, Intern | Naperville, IL | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/5ef161a1-ef30-41b9-a7c3-70fb087c3fa7?from=github-us-finance) |
 | **Conning** | Credit Research, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/af296e31-225e-477e-ac28-5f82721217cd?from=github-us-finance) |
 | ↳ | Insurance Solutions, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/42c81798-62b5-404f-9204-29504ef7cd36?from=github-us-finance) |
+| **Barry-Wehmiller** | Summer Analyst | Clayton, MO | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/be9ad0d3-972c-4cdf-b29f-c549d3177b4f?from=github-us-finance) |
 | **Brookfield Properties** | Industrial Asset Management, Intern | East Rutherford, NJ | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/025e7d2d-1311-4413-9a85-12005c671a5c?from=github-us-finance) |
 | **Dimensional Fund Advisors** | Strategy Research (PhD), Intern | Austin, TX | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/4fd64f61-72ec-46d7-8ff9-d1002c58a9f3?from=github-us-finance) |
 | **Neuberger Berman** | Secondaries MBA, Intern | New York City, NY | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/82719467-bf9a-4725-845b-3b7bf0a9da11?from=github-us-finance) |
