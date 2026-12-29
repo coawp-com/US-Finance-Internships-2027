@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **922 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **924 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 77 | 1 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 219 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 221 | 3 |
 | [Corporate Finance](#corporate-finance) | 130 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 0 |
 | [Risk & Compliance](#risk--compliance) | 180 | 2 |
@@ -289,7 +289,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>219 open roles</sub>
+<sub>221 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -333,6 +333,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **TransUnion** | Global Audit and Advisory (GAA), Intern | Chicago, IL | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/7c085801-2eb5-4057-866b-04923fa769d7?from=github-us-finance) |
 | **Voya Financial** | Finance, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/71ef898f-3096-488a-b886-2718fd284575?from=github-us-finance) |
 | **Cerity Partners** | Tax Admin, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Spring 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/cde0b735-34c0-45fa-8cee-9efcd792e2c3?from=github-us-finance) |
+| **Argonne National Laboratory** | Financial Management Program, Intern | Lemont, IL<br>United States | — | Dec 13 | [Apply ↗](https://coawp.com/go/58cbe529-8463-4a9c-8372-a615b811e1cf?from=github-us-finance) |
 | **Crowe** | Audit, Intern | Chicago, IL<br>Washington, DC<br><sub>+23 more</sub> | Winter 2028<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/84fabbac-846f-4e09-bc05-50417f16bb11?from=github-us-finance) |
 | ↳ | Tax, Intern | Chicago, IL<br>Louisville, KY<br><sub>+18 more</sub> | Winter 2028 | Dec 13 | [Apply ↗](https://coawp.com/go/810e2e96-4ff6-46e8-b287-c1277e03eb55?from=github-us-finance) |
 | **Invenergy** | Accounting, Intern | Chicago, IL | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/3d57cb17-3c82-4e59-a7be-737646f2d5bf?from=github-us-finance) |
@@ -441,6 +442,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cambridge Investment Research** | Accounting, Intern | Fairfield, IA | — | Oct 18 | [Apply ↗](https://coawp.com/go/a05c460f-753b-4797-a8de-071b66aad5bb?from=github-us-finance) |
 | **Texas Instruments** | Corporate Audit, Intern | Dallas, TX | — | Oct 15 | [Apply ↗](https://coawp.com/go/f334f3fd-00a7-4875-ab31-0361bf6e489d?from=github-us-finance) |
 | **Ferrovial** | Accounting, Intern | [Tampa, FL](https://coawp.com/go/025715fa-5fac-49d2-9288-2891cb7761a0?from=github-us-finance)<br>[Atlanta, GA](https://coawp.com/go/28aedbc7-dda8-472b-9b80-b9ae8cc4e37d?from=github-us-finance) | — | Oct 13 | [Apply ↗](https://coawp.com/go/025715fa-5fac-49d2-9288-2891cb7761a0?from=github-us-finance) |
+| **Grand Canyon Education** | Accounts Payable Clerk – Accounting, Student | Phoenix, AZ | — | Oct 13 | [Apply ↗](https://coawp.com/go/ee259b3f-6a67-4f21-9880-6989e32ddecb?from=github-us-finance) |
 | **Withum** | Audit, Intern | Princeton, FL<br>Irvine, CA<br><sub>+23 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/7cf68a75-b7c5-4fe2-835c-613c3f7ca6d6?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Columbia, SC<br><sub>+21 more</sub> | Spring 2027<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c1ae2ab8-225d-4905-a817-8b6872034f5c?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Irvine, CA<br><sub>+25 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c81bd486-5f59-41f1-bad8-f82a879d9d54?from=github-us-finance) |
