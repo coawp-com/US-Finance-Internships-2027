@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **922 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **922 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 25 added in the past 7 days</sub>
+<sub>The newest 5 of 13 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,11 +27,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 61 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 109 | 2 |
-| [Investments & Asset Management](#investments--asset-management) | 77 | 2 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 219 | 9 |
-| [Corporate Finance](#corporate-finance) | 130 | 4 |
+| [Investments & Asset Management](#investments--asset-management) | 77 | 1 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 219 | 3 |
+| [Corporate Finance](#corporate-finance) | 130 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 50 | 0 |
-| [Risk & Compliance](#risk--compliance) | 180 | 6 |
+| [Risk & Compliance](#risk--compliance) | 180 | 2 |
 | [Actuarial & Insurance](#actuarial--insurance) | 96 | 0 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
