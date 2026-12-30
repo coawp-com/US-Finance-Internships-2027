@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **975 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **976 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 111 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 89 | 10 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 229 | 9 |
-| [Corporate Finance](#corporate-finance) | 134 | 3 |
+| [Corporate Finance](#corporate-finance) | 135 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
 | [Risk & Compliance](#risk--compliance) | 187 | 6 |
 | [Actuarial & Insurance](#actuarial--insurance) | 103 | 3 |
@@ -513,7 +513,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>134 open roles</sub>
+<sub>135 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -603,6 +603,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Blue Bird** | Finance, Intern | Macon, GA | — | Nov 10 | [Apply ↗](https://coawp.com/go/152ab02f-db53-4303-8fc4-5eef63e1c5e5?from=github-us-finance) |
 | **SharkNinja** | Category Finance, Intern | Needham, MA | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/5ba07fd0-e002-45df-ac05-811063cccdf9?from=github-us-finance) |
 | ↳ | Commercial Finance – Americas, Intern | Needham, MA | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/494a0403-950d-468f-97d7-085b8298aad6?from=github-us-finance) |
+| **NVIDIA** | Financial Analyst – Hardware FP&A, Intern | Santa Clara, CA | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/58b5244a-5e61-4583-b332-78234ace5078?from=github-us-finance) |
 | **Howmet Aerospace** | Treasury, Intern | Pittsburgh, PA<br><sub>Hybrid</sub> | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/853af267-268d-44be-8f7d-3f71cac6e717?from=github-us-finance) |
 | **Adobe** | FP&A Finance & Reporting, Intern | San Jose, CA | Summer 2027<br><sub>5 months</sub> | Nov 4 | [Apply ↗](https://coawp.com/go/7efd406d-6802-47ca-bd6c-ad16bb3b5a15?from=github-us-finance) |
 | **Federal Home Loan Bank of Indianapolis** | Treasury, Intern | Indianapolis, IN | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/b80949f2-9d37-49c1-86c3-616603bf436e?from=github-us-finance) |
