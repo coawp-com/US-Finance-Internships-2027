@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **987 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **990 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 42 added in the past 7 days</sub>
+<sub>The newest 5 of 43 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -28,11 +28,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 119 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 91 | 11 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 231 | 13 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 232 | 13 |
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
 | [Risk & Compliance](#risk--compliance) | 189 | 8 |
-| [Actuarial & Insurance](#actuarial--insurance) | 103 | 4 |
+| [Actuarial & Insurance](#actuarial--insurance) | 105 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -311,7 +311,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>231 open roles</sub>
+<sub>232 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -482,6 +482,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Tax, Intern | Princeton, FL<br>Columbia, SC<br><sub>+21 more</sub> | Spring 2027<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c1ae2ab8-225d-4905-a817-8b6872034f5c?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Irvine, CA<br><sub>+25 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c81bd486-5f59-41f1-bad8-f82a879d9d54?from=github-us-finance) |
 | **Brown & Brown** | Finance, Intern | Daytona Beach, FL | — | Oct 8 | [Apply ↗](https://coawp.com/go/99ea7c28-6679-4a1e-8471-9ef4547db8a2?from=github-us-finance) |
+| **Midland States Bank** | Finance, Intern | Effingham, IL | Summer 2027 | Oct 4 | [Apply ↗](https://coawp.com/go/39c6208b-72e1-4270-b4aa-a0694f927b26?from=github-us-finance) |
 | **SCOR** | L&H Finance, Intern | Charlotte, NC<br>Kansas City, MO | — | Sep 23 | [Apply ↗](https://coawp.com/go/6c8283b1-df24-4ad5-8e17-e87eca4b84ea?from=github-us-finance) |
 | **Greenwood Village South** | Accounting, Intern | Des Moines, IA | — | Sep 22 | [Apply ↗](https://coawp.com/go/206ea264-d182-4f9f-ac02-1d4f33806f3d?from=github-us-finance) |
 | **Coinbase** | Tax Information Reporting, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 21 | [Apply ↗](https://coawp.com/go/f399f498-b8ec-4b2f-bdb7-48a698032b12?from=github-us-finance) |
@@ -898,18 +899,20 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>103 open roles</sub>
+<sub>105 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Brown & Brown** | Specific Stop Loss Claim Auditor, Intern | United States<br><sub>Remote</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/82c30f3b-dab6-48f2-b885-7f5c3057c514?from=github-us-finance) |
 | **Cigna Group** | Pharmacy Underwriting Program, Intern | Morris Plains, NJ<br>Bloomfield, CT<br><sub>Hybrid</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/5edc0082-f2a3-4951-941f-03ac09d5f5ae?from=github-us-finance) |
+| **MSIG USA** | Catastrophe Modeling, Intern | Atlanta, GA<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/e923447f-69c5-426f-8696-ac40fde8725b?from=github-us-finance) |
 | **Blue Cross Blue Shield of Arizona** | Actuarial, Intern | Phoenix, AZ<br><sub>Hybrid</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/838480a4-ca81-45f0-8810-e77c987f18c0?from=github-us-finance) |
 | **Blue Cross Blue Shield of Massachusetts** | Actuary, Intern | Boston, MA | — | Dec 27 | [Apply ↗](https://coawp.com/go/4ac3c5c8-49e9-45cb-a5e1-07ef0594aa64?from=github-us-finance) |
 | **Markel** | Surety Department, Intern | Austin, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/ef9c96d0-22ad-4af1-aab7-40f629d6d9da?from=github-us-finance) |
 | **Sompo International Holdings** | Claims – EPL, Intern | Morristown, NJ | — | Dec 21 | [Apply ↗](https://coawp.com/go/f2dde738-b0fa-4aa8-8cc8-b0272bfe7ef4?from=github-us-finance) |
 | ↳ | Claims – Financial Lines, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/43b83b2c-2da9-4398-b19c-9f8b64ba6e36?from=github-us-finance) |
 | **Hilb Group** | Property & Casualty, Intern | Hammond, IN | — | Dec 20 | [Apply ↗](https://coawp.com/go/d65735aa-c3b0-4bc2-95bd-65f4fb33fe26?from=github-us-finance) |
+| **MSIG USA** | Underwriting – Surety, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/0b9d7d20-dab8-419f-b7c4-5fdc7887f4b8?from=github-us-finance) |
 | **Nationwide** | E-Risk E&O Underwriting, Intern | Rockaway, NJ | Summer 2027<br><sub>3 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/71981f13-0fc6-4701-b2e7-fa93aeb40018?from=github-us-finance) |
 | **Ryan Specialty** | Underwriting Operations, Intern | Baton Rouge, LA | Spring 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/5d6d54ab-74f1-402e-a842-de0083b59c30?from=github-us-finance) |
 | **Chubb** | Actuarial, Intern | Philadelphia, PA | — | Dec 18 | [Apply ↗](https://coawp.com/go/a51a0de3-99b8-45df-8881-53f0372f5f39?from=github-us-finance) |
