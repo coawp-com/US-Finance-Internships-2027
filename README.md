@@ -51,7 +51,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **MerQube** | Financial Engineering, Intern | New York City, NY | — | Dec 7 | [Apply ↗](https://coawp.com/go/72922338-0ba0-4b54-afd4-600a4c3eeca7?from=github-us-finance) |
 | **JPMorgan Chase** | Quantitative Research Analyst – Markets, Intern | New York City, NY | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/91c29b92-3324-4048-b612-fd5a2ac22b23?from=github-us-finance) |
 | **Castleton Commodities International** | Commodities Trading Summer Analyst Program, Intern | Stamford, CT<br>Houston, TX | Summer 2028 | Dec 2 | [Apply ↗](https://coawp.com/go/6c332663-f6fb-4fa3-bb57-34bfe24c88d2?from=github-us-finance) |
-| **BMO** | Global Markets Technical Summer Analyst | New York City, NY | Summer 2028 | Nov 29 | [Apply ↗](https://coawp.com/go/9c925a3a-4051-452c-862d-2cbee94f8fc2?from=github-us-finance) |
+| **BMO** | Global Markets Technical Summer Analyst | New York City, NY | Summer 2028 | Nov 29 | [Apply ↗](https://coawp.com/go/eec165bc-d59b-4065-929b-ff6c4883a010?from=github-us-finance) |
 | **Barclays** | Markets Quantitative Analyst Program, Intern | New York City, NY | Summer 2028 | Nov 22 | [Apply ↗](https://coawp.com/go/11d0e5de-c5c7-4c49-a30b-6683eb37acdd?from=github-us-finance) |
 | **Akuna Capital** | Trading Sneak Peek Program, Intern | Chicago, IL | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/fe355a20-e055-4493-9257-e9ab02bc34f0?from=github-us-finance) |
 | ↳ | Trading Sneak Peek Program, Intern | Chicago, IL | — | Nov 19 | [Apply ↗](https://coawp.com/go/8b2689ff-d60e-4f66-a184-a237a30a0032?from=github-us-finance) |
@@ -155,7 +155,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Financial Analyst – Fund Opinions, Intern | New York City, NY<br>Chicago, IL | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/8575325c-be1d-447d-9d2e-bb96ee7a9067?from=github-us-finance) |
 | ↳ | Financial Analyst – Transaction Opinions, Intern | Dallas, TX<br>Atlanta, GA<br><sub>+3 more</sub> | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/de67188c-e8df-493c-b24b-037688be420a?from=github-us-finance) |
 | **Huntington Bancshares** | Capstone Partners, Intern | Boston, MA<br>New York City, NY<br><sub>+4 more</sub> | Summer 2028 | Nov 30 | [Apply ↗](https://coawp.com/go/99c14e86-fc45-4f79-aaae-4dc7597e4dd6?from=github-us-finance) |
-| **BMO** | Global Markets Summer Analyst | New York City, NY | Summer 2028 | Nov 29 | [Apply ↗](https://coawp.com/go/b5cf7bcb-819c-43cc-9279-958b10f18d94?from=github-us-finance) |
+| **BMO** | Global Markets Summer Analyst | New York City, NY | Summer 2028 | Nov 29 | [Apply ↗](https://coawp.com/go/ee757104-a9df-4a9c-b38d-85147cf0bbb2?from=github-us-finance) |
 | **JPMorgan Chase** | Market Sales Analyst, Intern | New York City, NY | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/3a62ed72-5f59-4657-acff-d66a9a4c92b9?from=github-us-finance) |
 | ↳ | Latin American Debt Capital Markets Analyst, Intern<br><sub>Requires Spanish</sub> | New York City, NY | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/8311df46-8347-4c82-935f-b2619900dac8?from=github-us-finance) |
 | **PJT Partners** | Summer Associate – Restructuring & Special Situations Group | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/5233f19e-fddc-4afc-8ca7-7d306c14d85f?from=github-us-finance) |
