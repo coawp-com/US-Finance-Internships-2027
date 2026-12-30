@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **990 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **989 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -32,7 +32,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
 | [Risk & Compliance](#risk--compliance) | 189 | 8 |
-| [Actuarial & Insurance](#actuarial--insurance) | 104 | 4 |
+| [Actuarial & Insurance](#actuarial--insurance) | 103 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -900,7 +900,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>104 open roles</sub>
+<sub>103 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -944,7 +944,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Acuity Insurance** | Claims, Intern | Sheboygan, WI | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/f6fb3dbf-3ede-4bda-8683-5bf2313e3c82?from=github-us-finance) |
 | **RGA** | Global Valuation Operations, Intern | Chesterfield, MO | — | Dec 2 | [Apply ↗](https://coawp.com/go/d6a0528d-23ee-417a-be4b-21f76af33fde?from=github-us-finance) |
 | **Security Benefit** | Valuation Actuarial, Intern | Overland Park, KS<br>Topeka, KS<br><sub>Remote, +1 more</sub> | — | Dec 2 | [Apply ↗](https://coawp.com/go/746d53d6-e94e-4a24-a53b-ba3318843285?from=github-us-finance) |
-| **Venerable** | Actuarial, Intern | West Chester, PA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/8f06fa00-c6d1-4c7d-bd41-14aca04bf037?from=github-us-finance) |
 | **Ascension** | Actuarial, Intern | United States<br><sub>Remote</sub> | — | Nov 25 | [Apply ↗](https://coawp.com/go/835a3871-4204-4f5f-8776-e6f7c4dffa49?from=github-us-finance) |
 | **Howden** | Underwriting – Transactional Risk, Intern | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/49bb6196-5a0c-4996-bc2a-85cbf5ff179b?from=github-us-finance) |
 | **Great American Insurance Company** | Risk Solutions Claims, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/d934ac8f-909b-4c3d-9a20-f6ff37f2588f?from=github-us-finance) |
