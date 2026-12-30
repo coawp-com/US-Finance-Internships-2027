@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **989 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **990 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 41 added in the past 7 days</sub>
+<sub>The newest 5 of 42 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 62 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 119 | 2 |
-| [Investments & Asset Management](#investments--asset-management) | 90 | 10 |
+| [Investments & Asset Management](#investments--asset-management) | 91 | 11 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 232 | 13 |
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
@@ -216,7 +216,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>90 open roles</sub>
+<sub>91 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -229,6 +229,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Real Estate Partners Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/c3fea1f7-d39c-40b4-ad2e-503311afdb3e?from=github-us-finance) |
 | ↳ | Summer Analyst – BXPE | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/c66abd19-9515-4602-8408-808ea77e3220?from=github-us-finance) |
 | ↳ | Summer Analyst – Credit & Insurance | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/fbabfbef-ac99-4019-a2eb-2ada062925d6?from=github-us-finance) |
+| ↳ | Summer Analyst – Private Equity Infrastructure | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/1277cdac-9436-4ccc-b5c1-5396b42e2b23?from=github-us-finance) |
 | ↳ | Summer Analyst – Tactical Opportunities | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/8760874d-e957-4cb4-91a1-fb4b8c3f58ef?from=github-us-finance) |
 | **Barclays** | Equity Research Analyst, Intern | New York City, NY | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/563e2e57-f99f-4218-9673-98a11e95cada?from=github-us-finance) |
 | **Self-Help Credit Union** | Real Estate Project Management, Intern | California | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/88945557-8e67-490b-a560-e52e05c70a24?from=github-us-finance) |
