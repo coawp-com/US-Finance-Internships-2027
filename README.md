@@ -2,21 +2,21 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **983 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **987 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 34 added in the past 7 days</sub>
+<sub>The newest 5 of 38 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
+| **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
+| **Westinghouse Electric** | Global Environmental Health and Safety Audit, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/0617ecb1-2514-4e67-aaed-4432ee3f0f70?from=github-us-finance) |
 | **Mouser** | Global Trade Compliance, Intern | Mansfield, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/fabf5bcb-a8cd-4ccc-97cc-a58ce8151d67?from=github-us-finance) |
 | **Nielsen** | Finance, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/60ce3f57-bc5e-483d-b519-90b2d80df6d0?from=github-us-finance) |
-| **Engineers Gate** | Quantitative Researcher, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/ddd6177f-8586-43ec-8b06-d0e0fabb710d?from=github-us-finance) |
-| **Vallourec** | Safety, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/0c5661e4-fca6-4004-b911-04a815ba2f05?from=github-us-finance) |
-| **BMO** | Corporate Audit Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/2af07536-83c1-4c7a-90cd-5eaa6be36db3?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -28,10 +28,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 62 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 119 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 90 | 10 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 227 | 9 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 230 | 12 |
 | [Corporate Finance](#corporate-finance) | 135 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
-| [Risk & Compliance](#risk--compliance) | 187 | 6 |
+| [Risk & Compliance](#risk--compliance) | 188 | 7 |
 | [Actuarial & Insurance](#actuarial--insurance) | 103 | 3 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -312,14 +312,17 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>227 open roles</sub>
+<sub>230 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
+| **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
 | **BMO** | Corporate Audit Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/2af07536-83c1-4c7a-90cd-5eaa6be36db3?from=github-us-finance) |
 | ↳ | Finance Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/36bd8143-2f7e-49ea-a2bf-a7bab61ef7d7?from=github-us-finance) |
 | **Novogradac** | Staff Accountant, Intern | [San Mateo, CA](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance)<br>[Walnut Creek, CA](https://coawp.com/go/44ad5fae-9c06-4dc4-9342-e8202eba6453?from=github-us-finance)<br>[Petaluma, CA](https://coawp.com/go/797c4d77-d7a8-48ac-8b94-823d5eb4b46d?from=github-us-finance)<br>[Philadelphia, PA](https://coawp.com/go/0659afc4-5a12-4413-b23e-99abf4abc55e?from=github-us-finance)<br><sub>[+13 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=novogradac&q=%22Staff%20Accountant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance) |
 | **Ryan** | Complex Property Tax, Intern | Austin, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/9458a4c3-4180-4d9f-9119-b930f86a123b?from=github-us-finance) |
+| **Shaw Industries Group** | Corporate Tax, Intern | Dalton, GA | Spring 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7323ad84-61a8-40c9-a0a7-369b1d357cfd?from=github-us-finance) |
 | **Tools for Humanity** | Tax Audit, Intern | New York City, NY | 3 months | Dec 25 | [Apply ↗](https://coawp.com/go/ea1b5083-3573-464b-bed4-9335a8428e14?from=github-us-finance) |
 | **Cummins** | Accounting, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/a820f86d-d352-4d37-bc04-792750544f59?from=github-us-finance) |
 | **Dataiku** | Finance – Tax, Treasury and Accounts Payable, Intern | New York City, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/d100df76-e928-4f16-a849-f0a3e610769b?from=github-us-finance) |
@@ -711,10 +714,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>187 open roles</sub>
+<sub>188 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Westinghouse Electric** | Global Environmental Health and Safety Audit, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/0617ecb1-2514-4e67-aaed-4432ee3f0f70?from=github-us-finance) |
 | **Mouser** | Global Trade Compliance, Intern | Mansfield, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/fabf5bcb-a8cd-4ccc-97cc-a58ce8151d67?from=github-us-finance) |
 | **Vallourec** | Safety, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/0c5661e4-fca6-4004-b911-04a815ba2f05?from=github-us-finance) |
 | **BMO** | Enterprise Risk Management, Co-op | [Chicago, IL](https://coawp.com/go/00791c4f-72ef-4dd7-bfa5-8aaf40d83f7d?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/fca3fa7d-af46-4a5d-9bc9-a833b732f72c?from=github-us-finance) | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/00791c4f-72ef-4dd7-bfa5-8aaf40d83f7d?from=github-us-finance) |
