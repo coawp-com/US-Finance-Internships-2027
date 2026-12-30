@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **974 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **975 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 33 added in the past 7 days</sub>
+<sub>The newest 5 of 34 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -32,7 +32,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
 | [Risk & Compliance](#risk--compliance) | 187 | 6 |
-| [Actuarial & Insurance](#actuarial--insurance) | 102 | 2 |
+| [Actuarial & Insurance](#actuarial--insurance) | 103 | 3 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -887,10 +887,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>102 open roles</sub>
+<sub>103 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Brown & Brown** | Specific Stop Loss Claim Auditor, Intern | United States<br><sub>Remote</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/82c30f3b-dab6-48f2-b885-7f5c3057c514?from=github-us-finance) |
 | **Cigna Group** | Pharmacy Underwriting Program, Intern | Morris Plains, NJ<br>Bloomfield, CT<br><sub>Hybrid</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/5edc0082-f2a3-4951-941f-03ac09d5f5ae?from=github-us-finance) |
 | **Blue Cross Blue Shield of Arizona** | Actuarial, Intern | Phoenix, AZ<br><sub>Hybrid</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/838480a4-ca81-45f0-8810-e77c987f18c0?from=github-us-finance) |
 | **Markel** | Surety Department, Intern | Austin, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/ef9c96d0-22ad-4af1-aab7-40f629d6d9da?from=github-us-finance) |
