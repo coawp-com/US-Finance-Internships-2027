@@ -2,21 +2,21 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **987 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **988 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 43 added in the past 7 days</sub>
+<sub>The newest 5 of 44 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
 | **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
+| **BetaNXT** | Finance & Accounting, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5d00f544-6332-43d9-bb97-fc46a4466f96?from=github-us-finance) |
 | **Westinghouse Electric** | Global Environmental Health and Safety Audit, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/0617ecb1-2514-4e67-aaed-4432ee3f0f70?from=github-us-finance) |
 | **Mouser** | Global Trade Compliance, Intern | Mansfield, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/fabf5bcb-a8cd-4ccc-97cc-a58ce8151d67?from=github-us-finance) |
-| **Nielsen** | Finance, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/60ce3f57-bc5e-483d-b519-90b2d80df6d0?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 60 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 119 | 2 |
 | [Investments & Asset Management](#investments--asset-management) | 90 | 11 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 230 | 13 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 231 | 14 |
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 60 | 0 |
 | [Risk & Compliance](#risk--compliance) | 189 | 8 |
@@ -310,12 +310,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>230 open roles</sub>
+<sub>231 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
 | **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
+| **BetaNXT** | Finance & Accounting, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5d00f544-6332-43d9-bb97-fc46a4466f96?from=github-us-finance) |
 | **BMO** | Corporate Audit Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/2af07536-83c1-4c7a-90cd-5eaa6be36db3?from=github-us-finance) |
 | ↳ | Finance Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/36bd8143-2f7e-49ea-a2bf-a7bab61ef7d7?from=github-us-finance) |
 | **Granite Construction** | Office Admin, Intern | Ukiah, CA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/59330df7-3eb1-4fcc-bc9b-3f6f85469828?from=github-us-finance) |
