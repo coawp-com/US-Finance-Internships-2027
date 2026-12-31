@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,024 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,025 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 121 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 94 | 11 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 240 | 14 |
-| [Corporate Finance](#corporate-finance) | 139 | 2 |
+| [Corporate Finance](#corporate-finance) | 140 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
 | [Risk & Compliance](#risk--compliance) | 198 | 9 |
 | [Actuarial & Insurance](#actuarial--insurance) | 113 | 6 |
@@ -534,7 +534,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>139 open roles</sub>
+<sub>140 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -670,6 +670,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Honeywell Aerospace** | Program Management and Support, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/63a1c1cf-858a-42bc-a1c7-41e2846b113b?from=github-us-finance) |
 | **Chevron** | Finance & Commercial MBA Development Program (FCMP), Intern | Houston, TX | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/7bf9ecfd-98e2-45d3-964a-0b5d37a4dab7?from=github-us-finance) |
 | **Amgen** | Finance & Strategy Leadership Development Program, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Aug 27 | [Apply ↗](https://coawp.com/go/5347e681-6492-43b8-b2c8-3d1e3b28d8a4?from=github-us-finance) |
+| **Cardinal Health** | Finance, Intern | Dublin, OH | Summer 2027 | Aug 27 | [Apply ↗](https://coawp.com/go/32af6e9d-b770-4ff9-b037-26f4a99d9c26?from=github-us-finance) |
 | **Honeywell** | Business Management, Intern | United States | Summer 2027 | Aug 27 | [Apply ↗](https://coawp.com/go/86d6ad95-b15a-4034-ab10-243768bedc69?from=github-us-finance) |
 | **Ecolab** | MBA Finance, Intern | Saint Paul, MN | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/5a54a824-c53f-44da-b584-286fcac02eec?from=github-us-finance) |
 | **Wabtec** | Finance, Intern | Chicago, IL | Summer 2027 | Aug 18 | [Apply ↗](https://coawp.com/go/de9df0d3-2a5f-4688-941a-39b61403bde0?from=github-us-finance) |
