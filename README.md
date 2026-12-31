@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,021 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,024 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 48 added in the past 7 days</sub>
+<sub>The newest 11 of 51 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -16,7 +16,7 @@ Top cities: New York City, Chicago, San Francisco, Dallas and Houston. Terms: Sp
 | **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
 | **BetaNXT** | Finance & Accounting, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5d00f544-6332-43d9-bb97-fc46a4466f96?from=github-us-finance) |
 | **Marsh McLennan** | Actuarial Science, Intern | Raleigh, NC<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/b2ebdc4e-5622-4cf3-939f-bbffa83d0cff?from=github-us-finance) |
-| **Santander** | Investment Banking Summer Analyst Program | San Francisco, CA | Summer 2028 | Dec 29 | [Apply ↗](https://coawp.com/go/79fa67c7-c0f6-4742-bbc6-99979716d619?from=github-us-finance) |
+| **Novogradac** | Staff Accountant, Intern | [Long Beach, CA](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance)<br>[Seattle, WA](https://coawp.com/go/7d6384f7-a632-4633-b068-d56a9bf5f667?from=github-us-finance)<br>[Portland, OR](https://coawp.com/go/a7be4c6b-161c-42c3-bd96-ac3e6393d3cb?from=github-us-finance)<br>[San Mateo, CA](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance)<br><sub>[+3 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=novogradac&q=%22Staff%20Accountant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 58 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 121 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 94 | 11 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 241 | 14 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 244 | 17 |
 | [Corporate Finance](#corporate-finance) | 141 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
 | [Risk & Compliance](#risk--compliance) | 197 | 10 |
@@ -314,18 +314,18 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>241 open roles</sub>
+<sub>244 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
 | **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
 | **BetaNXT** | Finance & Accounting, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5d00f544-6332-43d9-bb97-fc46a4466f96?from=github-us-finance) |
+| **Novogradac** | Staff Accountant, Intern | [Long Beach, CA](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance)<br>[Seattle, WA](https://coawp.com/go/7d6384f7-a632-4633-b068-d56a9bf5f667?from=github-us-finance)<br>[Portland, OR](https://coawp.com/go/a7be4c6b-161c-42c3-bd96-ac3e6393d3cb?from=github-us-finance)<br>[San Mateo, CA](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance)<br><sub>[+16 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=novogradac&q=%22Staff%20Accountant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance) |
 | **BMO** | Corporate Audit Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/2af07536-83c1-4c7a-90cd-5eaa6be36db3?from=github-us-finance) |
 | ↳ | Finance Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/36bd8143-2f7e-49ea-a2bf-a7bab61ef7d7?from=github-us-finance) |
 | **CF Industries** | Finance & Accounting, Intern | Northbrook, IL | — | Dec 28 | [Apply ↗](https://coawp.com/go/74015b47-fb49-4279-bbd7-b7b0630ac664?from=github-us-finance) |
 | **Granite Construction** | Office Admin, Intern | Ukiah, CA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/59330df7-3eb1-4fcc-bc9b-3f6f85469828?from=github-us-finance) |
-| **Novogradac** | Staff Accountant, Intern | [San Mateo, CA](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance)<br>[Walnut Creek, CA](https://coawp.com/go/44ad5fae-9c06-4dc4-9342-e8202eba6453?from=github-us-finance)<br>[Petaluma, CA](https://coawp.com/go/797c4d77-d7a8-48ac-8b94-823d5eb4b46d?from=github-us-finance)<br>[Philadelphia, PA](https://coawp.com/go/0659afc4-5a12-4413-b23e-99abf4abc55e?from=github-us-finance)<br><sub>[+13 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=novogradac&q=%22Staff%20Accountant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance) |
 | **Ryan** | Complex Property Tax, Intern | Austin, TX | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/9458a4c3-4180-4d9f-9119-b930f86a123b?from=github-us-finance) |
 | **Shaw Industries Group** | Corporate Tax, Intern | Dalton, GA | Spring 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7323ad84-61a8-40c9-a0a7-369b1d357cfd?from=github-us-finance) |
 | **Tools for Humanity** | Tax Audit, Intern | New York City, NY | 3 months | Dec 25 | [Apply ↗](https://coawp.com/go/ea1b5083-3573-464b-bed4-9335a8428e14?from=github-us-finance) |
