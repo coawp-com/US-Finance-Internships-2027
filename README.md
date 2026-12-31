@@ -29,9 +29,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 122 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 93 | 11 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 235 | 15 |
-| [Corporate Finance](#corporate-finance) | 133 | 3 |
+| [Corporate Finance](#corporate-finance) | 132 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
-| [Risk & Compliance](#risk--compliance) | 191 | 8 |
+| [Risk & Compliance](#risk--compliance) | 192 | 8 |
 | [Actuarial & Insurance](#actuarial--insurance) | 103 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -530,7 +530,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>133 open roles</sub>
+<sub>132 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -541,7 +541,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **H.B. Fuller** | Finance, Intern | Saint Paul, MN<br><sub>Hybrid</sub> | 3 months | Dec 22 | [Apply ↗](https://coawp.com/go/32ccc6b8-a6a5-4188-8eef-5137577d6840?from=github-us-finance) |
 | **Uline** | Financial Analyst, Intern | Pleasant Prairie, WI<br>Milwaukee, WI<br><sub>+3 more</sub> | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/419159cc-8642-4990-8952-7228f1c761ad?from=github-us-finance) |
 | **Cowboy Space** | Finance Manager, Intern | Kent, WA | Summer 2027<br><sub>3 months</sub> | Dec 21 | [Apply ↗](https://coawp.com/go/66c1a2f4-2705-42cb-adca-ca78dadc2369?from=github-us-finance) |
-| **Howmet Aerospace** | Finance, Intern | La Porte, IN | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/184770c8-927d-4c3f-8d69-b400c5f063c9?from=github-us-finance) |
 | **Tapestry Energy** | Business Operations – Finance & Operations, Intern | Mountain View, CA | 3 months | Dec 21 | [Apply ↗](https://coawp.com/go/3a117e65-8359-4e3f-9caf-51818765ef19?from=github-us-finance) |
 | **NASA Jet Propulsion Laboratory (JPL)** | Financial Strategy, Planning & Analysis, Intern | United States | — | Dec 20 | [Apply ↗](https://coawp.com/go/b9f717d6-4bd6-4087-894d-e17064614144?from=github-us-finance) |
 | **PulteGroup** | Finance, Intern | [West Palm Beach, FL](https://coawp.com/go/042112fc-5016-4e21-8a33-1420e0536d37?from=github-us-finance)<br>[Las Vegas, NV](https://coawp.com/go/d76419c1-f66e-4e5a-b07b-76bb35611c11?from=github-us-finance) | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/042112fc-5016-4e21-8a33-1420e0536d37?from=github-us-finance) |
@@ -721,7 +720,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>191 open roles</sub>
+<sub>192 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -834,6 +833,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Clean Harbors** | Compliance Specialist, Intern | [La Porte, TX](https://coawp.com/go/537e0e0e-c1e8-4cb5-81ec-c137e1d75a50?from=github-us-finance)<br>[Utah](https://coawp.com/go/0dbfc9a8-d322-46ac-a91b-86582b71c4cf?from=github-us-finance) | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/537e0e0e-c1e8-4cb5-81ec-c137e1d75a50?from=github-us-finance) |
 | **JPMorgan Chase** | Market Risk Management, Intern | New York City, NY | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/e58ae344-b518-4f33-bd37-87f4da2f3338?from=github-us-finance) |
 | **Cummins** | School to Work – Finance, Student | Columbus, IN<br><sub>Remote</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/0ab82bb5-056c-457e-bdd4-f93e5074daf0?from=github-us-finance) |
+| **3M** | Undergraduate Environmental Health & Safety (EHS), Intern | Maplewood, MN | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/6aa0334a-342a-477e-9d56-b3dec10ef218?from=github-us-finance) |
 | **Clarios** | EHS, Intern | Holland, OH | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/39902a95-2dce-4bd5-b49d-73e33bd2e2e5?from=github-us-finance) |
 | **First PREMIER Bank** | Dispute Review, Intern | Sioux Falls, SD | 3 months | Nov 22 | [Apply ↗](https://coawp.com/go/da6c8b32-6631-4a03-9b2c-73be55f5ac66?from=github-us-finance) |
 | ↳ | Vendor Management, Intern | Sioux Falls, SD | 3 months | Nov 22 | [Apply ↗](https://coawp.com/go/8a4c2c95-10cf-4b73-b66f-c4503b472eeb?from=github-us-finance) |
