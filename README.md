@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,009 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,011 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 237 | 15 |
 | [Corporate Finance](#corporate-finance) | 134 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
-| [Risk & Compliance](#risk--compliance) | 194 | 9 |
+| [Risk & Compliance](#risk--compliance) | 196 | 9 |
 | [Actuarial & Insurance](#actuarial--insurance) | 109 | 5 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -724,7 +724,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>194 open roles</sub>
+<sub>196 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -886,8 +886,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Watts Water Technologies** | EHS/​Safety, Intern | Menomonee Falls, WI<br>Germantown, WI | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/982c4cf3-3b27-4d74-b834-9fa46c02f795?from=github-us-finance) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Regulatory Compliance, Intern | Logan, UT | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/c84d3c7c-b9ea-488a-90bb-4887d681ea38?from=github-us-finance) |
 | **Navy Federal** | Summer Associate – Enterprise Operational Risk Management | Vienna, VA<br><sub>Hybrid</sub> | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/6ae5dcfd-62e1-4cff-b4d0-1ca0d21c7151?from=github-us-finance) |
+| **Saputo** | Environmental, Intern | Milwaukee, WI | — | Oct 5 | [Apply ↗](https://coawp.com/go/96bf44e9-09bc-4b4e-b215-932591e386c4?from=github-us-finance) |
 | **ServisFirst Bank** | Credit Analyst, Intern | Huntsville, AL | — | Oct 2 | [Apply ↗](https://coawp.com/go/6120d38a-c3cd-45ae-ac37-8eb3314f3474?from=github-us-finance) |
 | **nVent** | Environmental, Health, and Safety (EHS), Intern | Anoka, MN<br><sub>Remote</sub> | Summer 2027<br><sub>3 months</sub> | Sep 29 | [Apply ↗](https://coawp.com/go/30a85513-7211-4a98-aae4-8c9cccb1c4dc?from=github-us-finance) |
+| **Cencora (Innomar Strategies)** | Customer Account Setup and Credit, Intern | Carrollton, TX | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/c6c52a9b-3d06-4408-a6bf-b57fa5e3a1b8?from=github-us-finance) |
 | **GM Financial** | Credit Review, Intern | Fort Worth, TX<br><sub>Hybrid</sub> | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/85fe5b9c-588d-4b3d-845c-65c87aa00af0?from=github-us-finance) |
 | **Zurn Elkay Water Solutions** | Environmental Health and Safety, Intern | Freeport, IL<br>Detroit, MI<br><sub>+12 more</sub> | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/39979e84-6233-43f3-bec5-41263820a318?from=github-us-finance) |
 | **DTCC** | Governance & Reporting, Intern | Tampa, FL | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/4e6acec8-cdb8-4020-bcd4-cf6d607b6b7c?from=github-us-finance) |
