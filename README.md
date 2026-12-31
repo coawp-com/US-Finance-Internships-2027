@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,025 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,027 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 47 added in the past 7 days</sub>
+<sub>The newest 5 of 48 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -31,8 +31,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 240 | 14 |
 | [Corporate Finance](#corporate-finance) | 140 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
-| [Risk & Compliance](#risk--compliance) | 198 | 9 |
-| [Actuarial & Insurance](#actuarial--insurance) | 113 | 6 |
+| [Risk & Compliance](#risk--compliance) | 199 | 10 |
+| [Actuarial & Insurance](#actuarial--insurance) | 114 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
 
@@ -732,7 +732,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>198 open roles</sub>
+<sub>199 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -741,6 +741,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Vallourec** | Safety, Intern | Houston, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/0c5661e4-fca6-4004-b911-04a815ba2f05?from=github-us-finance) |
 | **BMO** | Enterprise Risk Management, Co-op | [Chicago, IL](https://coawp.com/go/00791c4f-72ef-4dd7-bfa5-8aaf40d83f7d?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/fca3fa7d-af46-4a5d-9bc9-a833b732f72c?from=github-us-finance) | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/00791c4f-72ef-4dd7-bfa5-8aaf40d83f7d?from=github-us-finance) |
 | ↳ | Risk Analyst, Co-op | [Chicago, IL](https://coawp.com/go/9b73d41e-8df6-4ecf-ad42-2bb8e8000de5?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/a8e82580-9cfa-441b-97a4-6ab21192bea9?from=github-us-finance) | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/9b73d41e-8df6-4ecf-ad42-2bb8e8000de5?from=github-us-finance) |
+| **CrowdStrike** | Privacy Launch, Intern | Sunnyvale, CA<br>Austin, TX<br><sub>+1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/c838fa18-a4a0-4c2b-84e2-385fb59d8fbe?from=github-us-finance) |
 | **Granite Construction** | Safety, Intern | Santa Clara, CA<br>Watsonville, CA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/53727308-f096-4c73-9919-2ca61633ceab?from=github-us-finance) |
 | **Rocket Companies** | Counterparty Risk Management, Intern | Detroit, MI | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/5325bb16-61c5-470a-85c9-1ff6bd585e84?from=github-us-finance) |
 | **National Indemnity Company** | Resilience, Intern | Omaha, NE | — | Dec 23 | [Apply ↗](https://coawp.com/go/f5a11406-ee03-4345-8c1e-f487a196b59c?from=github-us-finance) |
@@ -926,7 +927,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Actuarial & Insurance
 
-<sub>113 open roles</sub>
+<sub>114 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -936,6 +937,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **MSIG USA** | Catastrophe Modeling, Intern | Atlanta, GA<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/e923447f-69c5-426f-8696-ac40fde8725b?from=github-us-finance) |
 | **Blue Cross Blue Shield of Arizona** | Actuarial, Intern | Phoenix, AZ<br><sub>Hybrid</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/838480a4-ca81-45f0-8810-e77c987f18c0?from=github-us-finance) |
 | **Blue Cross Blue Shield of Massachusetts** | Actuary, Intern | Boston, MA | — | Dec 27 | [Apply ↗](https://coawp.com/go/4ac3c5c8-49e9-45cb-a5e1-07ef0594aa64?from=github-us-finance) |
+| **National Indemnity Company** | Underwriting, Intern | Omaha, NE | — | Dec 23 | [Apply ↗](https://coawp.com/go/ce53f1a4-88a8-4162-be4f-ad71278a4349?from=github-us-finance) |
 | **Markel** | Surety Department, Intern | Austin, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/ef9c96d0-22ad-4af1-aab7-40f629d6d9da?from=github-us-finance) |
 | **Sompo International Holdings** | Claims – EPL, Intern | Morristown, NJ | — | Dec 21 | [Apply ↗](https://coawp.com/go/f2dde738-b0fa-4aa8-8cc8-b0272bfe7ef4?from=github-us-finance) |
 | ↳ | Claims – Financial Lines, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/43b83b2c-2da9-4398-b19c-9f8b64ba6e36?from=github-us-finance) |
