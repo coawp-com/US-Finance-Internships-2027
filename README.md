@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,027 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,028 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, Dallas, San Francisco and Houston. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 121 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 94 | 11 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 240 | 14 |
-| [Corporate Finance](#corporate-finance) | 140 | 2 |
+| [Corporate Finance](#corporate-finance) | 141 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
 | [Risk & Compliance](#risk--compliance) | 199 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 114 | 6 |
@@ -534,7 +534,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Corporate Finance
 
-<sub>140 open roles</sub>
+<sub>141 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -655,6 +655,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Treasury, Intern | Folsom, NJ<br><sub>Hybrid</sub> | — | Sep 27 | [Apply ↗](https://coawp.com/go/3301ec97-4eb3-4906-982a-663da1b060f5?from=github-us-finance) |
 | **Zekelman Industries (Atlas Tube)** | Finance and Analytics, Intern | Cambridge, OH | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/96549f48-de67-459b-aff1-afd07a16e31a?from=github-us-finance) |
 | **Watts Water Technologies** | Finance, Intern | Fort Worth, TX<br><sub>Hybrid</sub> | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/fb1be786-fe01-4b80-b5e3-e86a9197fcc8?from=github-us-finance) |
+| **Clorox** | MBA Finance, Intern | Oakland, CA | Summer 2027 | Sep 21 | [Apply ↗](https://coawp.com/go/bb9d8c05-d1bb-4696-a00d-226352f09d8d?from=github-us-finance) |
 | **Honeywell** | Future Finance Leaders Program, Intern | [United States](https://coawp.com/go/99608dc4-01ff-4d7d-8efa-7e9a008b4585?from=github-us-finance)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=honeywell&q=%22Future%20Finance%20Leaders%20Program%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/99608dc4-01ff-4d7d-8efa-7e9a008b4585?from=github-us-finance) |
 | **Qualcomm** | Finance & Accounting, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/2b431788-02f6-4ddf-9ae2-e5bf20745322?from=github-us-finance) |
 | **GSK** | MBA – Finance, Intern | Philadelphia, PA<br>Troy, AL<br><sub>+4 more</sub> | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/9aed42e6-aa17-40e3-a787-31b3558c3489?from=github-us-finance) |
