@@ -2,13 +2,13 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,016 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,015 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 11 of 52 added in the past 7 days</sub>
+<sub>The newest 11 of 51 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -28,10 +28,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 58 | 1 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 120 | 4 |
 | [Investments & Asset Management](#investments--asset-management) | 94 | 11 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 242 | 17 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 242 | 16 |
 | [Corporate Finance](#corporate-finance) | 140 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 1 |
-| [Risk & Compliance](#risk--compliance) | 193 | 10 |
+| [Risk & Compliance](#risk--compliance) | 192 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 108 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -730,7 +730,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>193 open roles</sub>
+<sub>192 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -769,7 +769,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Enterprise Credit, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/fb9b5967-71df-46bd-b493-636d6074b714?from=github-us-finance) |
 | ↳ | Enterprise Risk Management, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/34092fd2-4d85-4d05-89a4-4ccb33e906c9?from=github-us-finance) |
 | ↳ | Fraud, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/b08979df-8599-4fe9-b370-53336b5714a8?from=github-us-finance) |
-| **Kiewit** | Sustainability – Environmental, Intern | Omaha, NE | Spring 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/2beafafa-5459-44e1-95c7-37397a28c582?from=github-us-finance) |
 | **Origin Bank** | Operations, Intern | Ruston, LA | 2 months | Dec 16 | [Apply ↗](https://coawp.com/go/e294f7bf-b92f-4ba8-b3d0-dc594ebdfbe5?from=github-us-finance) |
 | **VELCO** | Compliance, Intern | Rutland, VT | — | Dec 16 | [Apply ↗](https://coawp.com/go/d8286662-2009-4c5b-ad09-f53cfd10d2bf?from=github-us-finance) |
 | **Amgen** | Environment, Health, Safety and Sustainability, Co-op | Thousand Oaks, CA | 12 months | Dec 15 | [Apply ↗](https://coawp.com/go/8597d363-d67d-4987-b0ca-2d5b3be4adf4?from=github-us-finance) |
