@@ -2,21 +2,21 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **998 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,048 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
-Top cities: New York City, Chicago, Houston, San Francisco and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
+Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
 ## New this week
 
-<sub>The newest 11 of 51 added in the past 7 days</sub>
+<sub>The newest 6 of 101 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Atlantic Health System** | Clinical Internal Audit, Intern | Morristown, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ac65cfd4-b825-4daa-9577-21648bd1bc3e?from=github-us-finance) |
-| **Shamrock Foods** | Credit, Intern | Phoenix, AZ | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5129cf50-01da-4994-b94b-ebdeb34348a7?from=github-us-finance) |
-| **BetaNXT** | Finance & Accounting, Intern | New York City, NY | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5d00f544-6332-43d9-bb97-fc46a4466f96?from=github-us-finance) |
-| **Marsh McLennan** | Actuarial Science, Intern | Raleigh, NC<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/b2ebdc4e-5622-4cf3-939f-bbffa83d0cff?from=github-us-finance) |
-| **Novogradac** | Staff Accountant, Intern | [Long Beach, CA](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance)<br>[Seattle, WA](https://coawp.com/go/7d6384f7-a632-4633-b068-d56a9bf5f667?from=github-us-finance)<br>[Portland, OR](https://coawp.com/go/a7be4c6b-161c-42c3-bd96-ac3e6393d3cb?from=github-us-finance)<br>[San Mateo, CA](https://coawp.com/go/2d8ca72d-ad3f-467b-9ac5-ab9e5831b2ee?from=github-us-finance)<br><sub>[+3 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=novogradac&q=%22Staff%20Accountant%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/740cd2dd-9706-48fb-b60c-a6152805da84?from=github-us-finance) |
+| **Goldman Sachs** | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-finance) |
+| ↳ | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-finance)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-finance) |
+| ↳ | Investment Banking Summer Analyst – Classic | Chicago, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/658cb2dd-0a27-45eb-b14c-9bf1f0e53dfe?from=github-us-finance) |
+| ↳ | Investment Banking Summer Analyst – Emerging Markets LatAm | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/7a28a238-b858-46d6-bba8-4eb166f90eba?from=github-us-finance) |
+| ↳ | Investment Banking, Classic Summer Analyst | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/8993b01c-4bb4-44a7-b9a7-bdb806e05cac?from=github-us-finance) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -25,12 +25,12 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Quantitative Finance & Trading](#quantitative-finance--trading) | 58 | 1 |
-| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 118 | 4 |
-| [Investments & Asset Management](#investments--asset-management) | 94 | 11 |
+| [Quantitative Finance & Trading](#quantitative-finance--trading) | 59 | 2 |
+| [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 130 | 16 |
+| [Investments & Asset Management](#investments--asset-management) | 120 | 37 |
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 242 | 16 |
-| [Corporate Finance](#corporate-finance) | 139 | 2 |
-| [Banking & Wealth Advisory](#banking--wealth-advisory) | 48 | 1 |
+| [Corporate Finance](#corporate-finance) | 140 | 3 |
+| [Banking & Wealth Advisory](#banking--wealth-advisory) | 58 | 11 |
 | [Risk & Compliance](#risk--compliance) | 191 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 108 | 6 |
 
@@ -38,10 +38,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Quantitative Finance & Trading
 
-<sub>58 open roles</sub>
+<sub>59 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Summer Analyst – Quantitative Investing & Solutions | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/122a199c-1e54-468a-8409-d61df8225dff?from=github-us-finance) |
 | **Engineers Gate** | Quantitative Researcher, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/ddd6177f-8586-43ec-8b06-d0e0fabb710d?from=github-us-finance) |
 | **Engelhart** | Quantitative Research, Intern | Houston, TX | Summer 2027<br><sub>6 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/3c95d9d7-b5e4-4598-9f7d-6c5f3aee9c2e?from=github-us-finance) |
 | **Qube Research & Technologies** | Quantitative Research, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/4250bf06-5b8a-49fc-a4d6-0116d78d2672?from=github-us-finance) |
@@ -103,10 +104,17 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investment Banking & Capital Markets
 
-<sub>118 open roles</sub>
+<sub>130 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Investment Banking Summer Analyst | [Los Angeles, CA](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-finance)<br>[San Francisco, CA](https://coawp.com/go/dc7b473b-c276-4a82-b5a4-4581d461714f?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/acbb5ebd-c708-4772-a62b-22058af746ff?from=github-us-finance) |
+| ↳ | Investment Banking Summer Analyst – Classic | Chicago, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/658cb2dd-0a27-45eb-b14c-9bf1f0e53dfe?from=github-us-finance) |
+| ↳ | Investment Banking Summer Analyst – Emerging Markets LatAm | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/7a28a238-b858-46d6-bba8-4eb166f90eba?from=github-us-finance) |
+| ↳ | Investment Banking, Classic Summer Analyst | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/8993b01c-4bb4-44a7-b9a7-bdb806e05cac?from=github-us-finance) |
+| ↳ | Summer Analyst – FICC and Equities, Sales and Trading | [Boston, MA](https://coawp.com/go/0fce4dd4-4482-4955-8e9e-b22c8b05364d?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/20f2672c-a069-45d9-aaa2-c76d847ff692?from=github-us-finance)<br>[Houston, TX](https://coawp.com/go/516d0e9a-8997-456e-9c98-4497cac4664e?from=github-us-finance)<br>[San Francisco, CA](https://coawp.com/go/decba8c6-1405-46b2-b10f-0bfeca542cbf?from=github-us-finance)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=goldman-sachs&q=%22Summer%20Analyst%20%E2%80%93%20FICC%20and%20Equities%2C%20Sales%20and%20Trading%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/0fce4dd4-4482-4955-8e9e-b22c8b05364d?from=github-us-finance) |
+| ↳ | Summer Analyst – Investment Banking Classic | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/3533d80e-a2c3-4dfc-9a6c-5335ee9b40cd?from=github-us-finance) |
+| ↳ | Summer Analyst – Investment Banking, Capital Solutions Group | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/db472471-662e-4028-b903-7e91d30b2326?from=github-us-finance) |
 | **Santander** | Investment Banking Summer Analyst Program | San Francisco, CA | Summer 2028 | Dec 29 | [Apply ↗](https://coawp.com/go/79fa67c7-c0f6-4742-bbc6-99979716d619?from=github-us-finance) |
 | **UMB** | Capital Markets Sales, Intern | Kansas City, MO<br><sub>Remote</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/4dd24df5-f772-4da5-beab-e5b6ff32c389?from=github-us-finance) |
 | **JPMorgan Chase** | Global Investment Banking Summer Analyst Program | New York City, NY<br>Boston, MA<br><sub>+5 more</sub> | Summer 2028 | Dec 28 | [Apply ↗](https://coawp.com/go/77b4a529-bd42-4332-8228-d99caaa67074?from=github-us-finance) |
@@ -211,10 +219,18 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Investments & Asset Management
 
-<sub>94 open roles</sub>
+<sub>120 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Global Investment Research Summer Analyst – Equity Research | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/6854f18c-9c8c-4536-bc2f-853a9139df7b?from=github-us-finance) |
+| ↳ | Summer Analyst – Alternatives Client Strategies | [New York City, NY](https://coawp.com/go/af5ee4a3-3ddc-467e-8d9f-37962113db1d?from=github-us-finance)<br>[Salt Lake City, UT](https://coawp.com/go/f5d2e0b5-fff0-45c1-8a08-f5de9797340d?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/af5ee4a3-3ddc-467e-8d9f-37962113db1d?from=github-us-finance) |
+| ↳ | Summer Analyst – Alternatives Investing | [West Palm Beach, FL](https://coawp.com/go/4095e6eb-41e9-49aa-864d-66b633c70619?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/78c073de-a157-48f2-9a93-5671a202a51d?from=github-us-finance)<br>[Dallas, TX](https://coawp.com/go/fe986b68-c7f6-45f2-a9ed-7729066b19cf?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/4095e6eb-41e9-49aa-864d-66b633c70619?from=github-us-finance) |
+| ↳ | Summer Analyst – Asset & Wealth Management | [Newport Beach, CA](https://coawp.com/go/05bc613f-237b-403e-ae30-f08e8f3fc400?from=github-us-finance)<br>[Pittsburgh, PA](https://coawp.com/go/0a61994a-fa9e-4816-bca3-f9bfb4dea12d?from=github-us-finance)<br>[West Palm Beach, FL](https://coawp.com/go/3349bafe-152d-4a72-b974-969923eb2bef?from=github-us-finance)<br>[Houston, TX](https://coawp.com/go/48a7e183-72fd-4ae5-a13b-6722648bba92?from=github-us-finance)<br><sub>[+4 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=goldman-sachs&q=%22Summer%20Analyst%20%E2%80%93%20Asset%20%26%20Wealth%20Management%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/05bc613f-237b-403e-ae30-f08e8f3fc400?from=github-us-finance) |
+| ↳ | Summer Analyst – Asset & Wealth Management, Financial Planning | Atlanta, GA | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/fb155d43-0d45-4092-ae9b-33ece8874681?from=github-us-finance) |
+| ↳ | Summer Analyst – Portfolio Management | [New York City, NY](https://coawp.com/go/daae7320-0c21-44be-a51f-5a545b6f9864?from=github-us-finance)<br>[Dallas, TX](https://coawp.com/go/eeee0479-7f7f-4c7b-9517-1f7858459199?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/daae7320-0c21-44be-a51f-5a545b6f9864?from=github-us-finance) |
+| ↳ | Summer Analyst – Private Wealth Management | [West Palm Beach, FL](https://coawp.com/go/2676f665-7c29-457c-b791-8fb7f1de1f9b?from=github-us-finance)<br>[Chicago, IL](https://coawp.com/go/57954f93-c8a1-416d-bdd8-c3eb8dc816d1?from=github-us-finance)<br>[Miami, FL](https://coawp.com/go/86e93aa5-4abb-4578-9ce6-f3fe8bd2f1ea?from=github-us-finance)<br>[San Francisco, CA](https://coawp.com/go/ae6193ee-2dc9-44d3-bca3-e4a92bcc3831?from=github-us-finance)<br><sub>[+4 more postings](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=goldman-sachs&q=%22Summer%20Analyst%20%E2%80%93%20Private%20Wealth%20Management%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/2676f665-7c29-457c-b791-8fb7f1de1f9b?from=github-us-finance) |
+| ↳ | Summer Analyst – Public Markets & Investing | Salt Lake City, UT | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/00f9ec30-b780-4417-bdc3-bf84df74dd53?from=github-us-finance) |
 | **Comstock Companies** | Asset Management – Real Estate, Intern | Reston, VA | — | Dec 28 | [Apply ↗](https://coawp.com/go/b26ec039-0b03-4efd-8386-1dbbac18ed27?from=github-us-finance) |
 | **Blackstone** | Absolute Return Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/4e41a70a-38d1-4deb-8d28-a81717bd093f?from=github-us-finance) |
 | ↳ | MINT Program (Military), Intern | New York City, NY<br>District of Columbia | — | Dec 27 | [Apply ↗](https://coawp.com/go/ffdca044-11af-445f-a9f9-64f8efc6d44e?from=github-us-finance) |
@@ -311,7 +327,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>242 open roles</sub>
+<sub>The newest 236 of 242</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -519,21 +535,16 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Air Products** | Accounting – Internal Audit, Intern | Allentown, PA | — | Aug 26 | [Apply ↗](https://coawp.com/go/55cb468a-c395-4473-b375-87d2952aad09?from=github-us-finance) |
 | ↳ | IT & Cyber Audit, Intern | Allentown, PA | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/b5aae76c-e4c9-4065-8197-301f8275cacf?from=github-us-finance) |
 | **Cerity Partners** | Tax, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Spring 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/3835a054-50e8-47a2-baae-ff39d71d6669?from=github-us-finance) |
-| ↳ | Tax, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Summer 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/92d840cd-56fe-4370-9bbc-c8cf598c4d93?from=github-us-finance) |
-| ↳ | Tax, Intern | Louisville, KY | Summer 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/e9099b62-cc5d-45dc-b5f3-50117de2c55f?from=github-us-finance) |
-| **Withum** | Tax Verification, Intern | Princeton, FL<br>Whippany, NJ<br><sub>+2 more</sub> | Spring 2027 | Aug 18 | [Apply ↗](https://coawp.com/go/b3e6cd8f-bd7a-4517-86aa-c6afe9bac64c?from=github-us-finance) |
-| **Goldman Sachs** | Controllers Summer Analyst | Dallas, TX | Summer 2027 | Aug 14 | [Apply ↗](https://coawp.com/go/24af7e7f-bcbb-4427-8cb6-36bbf413dd15?from=github-us-finance) |
-| ↳ | Summer Analyst – Controllers | Salt Lake City, UT | Summer 2027 | Aug 14 | [Apply ↗](https://coawp.com/go/afe36ae7-e9de-466a-aed3-4f66bd8284e5?from=github-us-finance) |
-| ↳ | Summer Analyst – Internal Audit, Technology Audit | Dallas, TX | Summer 2027 | Aug 14 | [Apply ↗](https://coawp.com/go/362abc9c-366e-46fa-a30a-9cb728ce89fc?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
 ## Corporate Finance
 
-<sub>139 open roles</sub>
+<sub>140 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Summer Analyst – Executive Office, Investor Relations | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/5b1f2f9d-e9ce-43d5-b0e0-6efff44d595e?from=github-us-finance) |
 | **Nielsen** | Finance, Intern | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/60ce3f57-bc5e-483d-b519-90b2d80df6d0?from=github-us-finance) |
 | **C&S Wholesale Grocers** | Finance/​Accounting, Intern | Keene, NH | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/f4ff4da8-0c62-4b06-8a35-321369038928?from=github-us-finance) |
 | **Cummins** | Finance Positions, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/0bb77d12-b1c3-4efe-bed8-a33ae0fdeacf?from=github-us-finance) |
@@ -675,10 +686,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Banking & Wealth Advisory
 
-<sub>48 open roles</sub>
+<sub>58 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Goldman Sachs** | Summer Analyst – Asset & Wealth Management | [Morristown, NJ](https://coawp.com/go/3e8073bf-b0af-4640-9ef8-d8933246456f?from=github-us-finance)<br>[Boston, MA](https://coawp.com/go/7d5b4f13-a3af-49c3-9b2a-d579f7e1c2aa?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/b5d4266b-f56c-426f-933b-2955678f8d73?from=github-us-finance) | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/3e8073bf-b0af-4640-9ef8-d8933246456f?from=github-us-finance) |
+| ↳ | Summer Analyst – Asset & Wealth Management, Financial Planning | Detroit, MI | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/46f88e49-637a-40e4-ad57-2dd0ecaa596c?from=github-us-finance) |
+| ↳ | Summer Analyst – Asset & Wealth Management, Intern | Deerfield, IL | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/1bb88360-b041-4c66-9962-6c9e9bc68391?from=github-us-finance) |
+| ↳ | Summer Analyst – Private Wealth Management | [Houston, TX](https://coawp.com/go/443f4620-3264-433c-808e-d3045585f42a?from=github-us-finance)<br>[New York City, NY](https://coawp.com/go/8101ae2e-c3f2-4da3-99da-5d81e01c7a4f?from=github-us-finance)<br>[Atlanta, GA](https://coawp.com/go/83ad3677-0ca7-4275-987f-c259679971e0?from=github-us-finance)<br>[Seattle, WA](https://coawp.com/go/d0de3c2d-731a-4495-be33-06d520926f42?from=github-us-finance)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=goldman-sachs&q=%22Summer%20Analyst%20%E2%80%93%20Private%20Wealth%20Management%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/443f4620-3264-433c-808e-d3045585f42a?from=github-us-finance) |
 | **PNC Financial Services** | Corporate & Institutional Banking Undergraduate, Intern | Cincinnati, OH | — | Dec 28 | [Apply ↗](https://coawp.com/go/9d4bb669-527f-45f5-a6a2-ddc5caa12d32?from=github-us-finance) |
 | **Goldman Sachs** | Returnship Program – Asset & Wealth Management, Ayco, Intern | Albany, NY | — | Dec 18 | [Apply ↗](https://coawp.com/go/e5c7c42c-24a5-42fb-8c74-0db2eb41b44f?from=github-us-finance) |
 | **GM Financial** | Commercial Lending Services, Intern | Irving, TX<br><sub>Hybrid</sub> | — | Dec 17 | [Apply ↗](https://coawp.com/go/5e8e39dc-dda5-4efd-b636-ae95d4f0f96c?from=github-us-finance) |
@@ -1007,6 +1022,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Marsh McLennan** | Insurance, Intern | Chesterfield, MO<br>Overland Park, KS | Summer 2027 | Jul 19 | [Apply ↗](https://coawp.com/go/2353bc1c-7b2b-483f-ba14-c0a74e1a9f99?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
+
+**[View 6 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&utm_source=github&utm_medium=readme&utm_campaign=us-finance)**
 
 ## Questions
 
