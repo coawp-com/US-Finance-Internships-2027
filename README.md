@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,050 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,048 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,8 +28,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 59 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 132 | 17 |
 | [Investments & Asset Management](#investments--asset-management) | 122 | 39 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 241 | 16 |
-| [Corporate Finance](#corporate-finance) | 140 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 240 | 16 |
+| [Corporate Finance](#corporate-finance) | 139 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 58 | 11 |
 | [Risk & Compliance](#risk--compliance) | 191 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 107 | 6 |
@@ -329,7 +329,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>The newest 232 of 241</sub>
+<sub>The newest 233 of 240</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -506,7 +506,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Tax, Intern | Princeton, FL<br>Columbia, SC<br><sub>+21 more</sub> | Spring 2027<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c1ae2ab8-225d-4905-a817-8b6872034f5c?from=github-us-finance) |
 | ↳ | Tax, Intern | Princeton, FL<br>Irvine, CA<br><sub>+25 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/c81bd486-5f59-41f1-bad8-f82a879d9d54?from=github-us-finance) |
 | **Brown & Brown** | Finance, Intern | Daytona Beach, FL | — | Oct 8 | [Apply ↗](https://coawp.com/go/99ea7c28-6679-4a1e-8471-9ef4547db8a2?from=github-us-finance) |
-| **Midland States Bank** | Finance, Intern | Effingham, IL | Summer 2027 | Oct 4 | [Apply ↗](https://coawp.com/go/39c6208b-72e1-4270-b4aa-a0694f927b26?from=github-us-finance) |
 | **SCOR** | L&H Finance, Intern | Charlotte, NC<br>Kansas City, MO | — | Sep 23 | [Apply ↗](https://coawp.com/go/6c8283b1-df24-4ad5-8e17-e87eca4b84ea?from=github-us-finance) |
 | **Greenwood Village South** | Accounting, Intern | Des Moines, IA | — | Sep 22 | [Apply ↗](https://coawp.com/go/206ea264-d182-4f9f-ac02-1d4f33806f3d?from=github-us-finance) |
 | **Coinbase** | Tax Information Reporting, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 21 | [Apply ↗](https://coawp.com/go/f399f498-b8ec-4b2f-bdb7-48a698032b12?from=github-us-finance) |
@@ -533,12 +532,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Greystar Worldwide** | Property Accounting, Intern | Phoenix, AZ<br>Arizona | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/0156c705-8566-406d-a080-98dbbe010298?from=github-us-finance) |
 | ↳ | Property Accounting, Intern | Dallas, TX<br>Texas | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/65aaa2dc-a6d6-48c8-ad9e-15ddfbde1b8b?from=github-us-finance) |
 | **iA** | Cost Strategy, Intern | Johnson City, NY | Summer 2027 | Aug 28 | [Apply ↗](https://coawp.com/go/26e281e5-da05-4c53-8dc6-924a1d65e9c5?from=github-us-finance) |
+| **Air Products** | Accounting – Internal Audit, Intern | Allentown, PA | — | Aug 26 | [Apply ↗](https://coawp.com/go/55cb468a-c395-4473-b375-87d2952aad09?from=github-us-finance) |
+| ↳ | IT & Cyber Audit, Intern | Allentown, PA | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/b5aae76c-e4c9-4065-8197-301f8275cacf?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
 ## Corporate Finance
 
-<sub>140 open roles</sub>
+<sub>139 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -562,7 +563,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Oracle** | Financial Analyst – One Finance, Intern | Nashville, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/35159344-85b5-4e7a-a95f-f3543d474d58?from=github-us-finance) |
 | **Stripe** | Finance & Strategy, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/cfb39ffb-4900-406c-9113-5570e40f7220?from=github-us-finance) |
 | **Extant Aerospace** | Finance, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/05a1ac48-847b-4451-8f8e-09e2443b8400?from=github-us-finance) |
-| **GE Appliances** | Finance, Intern | Louisville, KY | Summer 2027<br><sub>4 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/a0c38135-369e-43c0-953a-928bb897b360?from=github-us-finance) |
 | **Mars** | Petcare Finance, Intern | Franklin, TN | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/785175df-df31-4fca-8aec-f566850096bf?from=github-us-finance) |
 | **Carpenter Technology** | Operations Finance, Intern | Latrobe, PA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/34d171de-27b6-4e69-8d1e-f1599f2e82f9?from=github-us-finance) |
 | **Fidelity National Information Services** | MBA Financial Analyst, Intern | Jacksonville, FL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/651efe4d-3665-4cd3-9d52-ca5ace5df858?from=github-us-finance) |
@@ -1020,7 +1020,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
-**[View 9 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&utm_source=github&utm_medium=readme&utm_campaign=us-finance)**
+**[View 7 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&utm_source=github&utm_medium=readme&utm_campaign=us-finance)**
 
 ## Questions
 
