@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,017 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,016 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Dallas. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Accounting, Audit & Tax](#accounting-audit--tax) | 242 | 17 |
 | [Corporate Finance](#corporate-finance) | 140 | 2 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 61 | 0 |
-| [Risk & Compliance](#risk--compliance) | 194 | 10 |
+| [Risk & Compliance](#risk--compliance) | 193 | 10 |
 | [Actuarial & Insurance](#actuarial--insurance) | 108 | 6 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [finance in Canada](https://github.com/coawp-com/Canadian-Finance-Internships-2027).
@@ -730,7 +730,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Risk & Compliance
 
-<sub>194 open roles</sub>
+<sub>193 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -913,7 +913,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Summer Associate, Technical Risk Analyst – Security | Vienna, VA<br>Pensacola, FL<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/bd8dac8f-0eaf-4f30-ae1c-14a03bb7674c?from=github-us-finance) |
 | **Coinbase** | Payment Risk, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 8 | [Apply ↗](https://coawp.com/go/af4e3256-cc28-4dca-b367-eb6ed0375967?from=github-us-finance) |
 | **Vertiv** | Product Material Compliance Engineering, Intern | Westerville, OH | Summer 2027 | Sep 8 | [Apply ↗](https://coawp.com/go/f62ea959-26bb-42bf-8c2b-090436f57124?from=github-us-finance) |
-| **Integra FEC** | Research Analyst, Intern | [Austin, TX](https://coawp.com/go/4dff748c-66c5-4320-911d-49c4be2d1008?from=github-us-finance)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&company=integra-fec&q=%22Research%20Analyst%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-finance)</sub> | — | Aug 31 | [Apply ↗](https://coawp.com/go/4dff748c-66c5-4320-911d-49c4be2d1008?from=github-us-finance) |
+| **Integra FEC** | Research Analyst, Intern | Austin, TX | — | Aug 31 | [Apply ↗](https://coawp.com/go/4dff748c-66c5-4320-911d-49c4be2d1008?from=github-us-finance) |
 | **General Matter** | Environmental, Health & Safety (EHS), Intern | Los Angeles, CA | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/cfba5041-9c77-44ab-9049-974aa304cbb2?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
