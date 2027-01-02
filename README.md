@@ -2,7 +2,7 @@
 
 # US Finance Internships 2027
 
-Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,047 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 finance internships and co-ops in the US, in banking, capital markets, investments, accounting, risk, actuarial and insurance. **1,049 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, Dallas, Houston and San Francisco. Terms: Spring and Summer 2027 and Summer 2028, mostly 2, 3, 4 or 12 months long.
 
@@ -28,8 +28,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Quantitative Finance & Trading](#quantitative-finance--trading) | 59 | 2 |
 | [Investment Banking & Capital Markets](#investment-banking--capital-markets) | 132 | 20 |
 | [Investments & Asset Management](#investments--asset-management) | 123 | 40 |
-| [Accounting, Audit & Tax](#accounting-audit--tax) | 243 | 16 |
-| [Corporate Finance](#corporate-finance) | 140 | 3 |
+| [Accounting, Audit & Tax](#accounting-audit--tax) | 244 | 16 |
+| [Corporate Finance](#corporate-finance) | 141 | 3 |
 | [Banking & Wealth Advisory](#banking--wealth-advisory) | 59 | 12 |
 | [Risk & Compliance](#risk--compliance) | 184 | 11 |
 | [Actuarial & Insurance](#actuarial--insurance) | 107 | 6 |
@@ -330,7 +330,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Accounting, Audit & Tax
 
-<sub>The newest 239 of 243</sub>
+<sub>The newest 238 of 244</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -382,6 +382,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Custom Truck One Source** | Internal Audit, Intern | Overland Park, KS | — | Dec 16 | [Apply ↗](https://coawp.com/go/392d7307-a696-4869-85be-ceec77a60cda?from=github-us-finance) |
 | **American Family Insurance Group** | Internal Data and Analytics Audit, Intern | Madison, WI<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/af375a5b-64aa-4ea0-be3e-5b57f0d41239?from=github-us-finance) |
 | **BlueCross BlueShield of South Carolina** | Audit – Accounting, Intern | Columbia, SC | — | Dec 15 | [Apply ↗](https://coawp.com/go/c604ee74-0878-49bb-ae2e-7099491003ce?from=github-us-finance) |
+| **Driven Brands** | Internal Audit, Intern | Charlotte, NC | — | Dec 15 | [Apply ↗](https://coawp.com/go/f12d05e7-5076-43cb-98d3-c1695bbdbf02?from=github-us-finance) |
 | **Marmon Holdings** | Accounting, Intern | Chicago, IL | — | Dec 15 | [Apply ↗](https://coawp.com/go/4d8b3f68-a219-42b0-81a3-26233e669b97?from=github-us-finance) |
 | **Origin Bank** | Internal Audit, Intern | Ruston, LA | — | Dec 15 | [Apply ↗](https://coawp.com/go/2adfe6fc-02c3-47a9-97d0-c1d3ff2657d4?from=github-us-finance) |
 | **Ryan** | Credits and Incentives, Intern | The Woodlands, TX | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/5a80879a-1338-4215-ac98-409115c24168?from=github-us-finance) |
@@ -539,14 +540,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Air Products** | Accounting – Internal Audit, Intern | Allentown, PA | — | Aug 26 | [Apply ↗](https://coawp.com/go/55cb468a-c395-4473-b375-87d2952aad09?from=github-us-finance) |
 | ↳ | IT & Cyber Audit, Intern | Allentown, PA | Summer 2027 | Aug 26 | [Apply ↗](https://coawp.com/go/b5aae76c-e4c9-4065-8197-301f8275cacf?from=github-us-finance) |
 | **Cerity Partners** | Tax, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Spring 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/3835a054-50e8-47a2-baae-ff39d71d6669?from=github-us-finance) |
-| ↳ | Tax, Intern | Cincinnati, OH<br><sub>Hybrid</sub> | Summer 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/92d840cd-56fe-4370-9bbc-c8cf598c4d93?from=github-us-finance) |
-| ↳ | Tax, Intern | Louisville, KY | Summer 2027 | Aug 23 | [Apply ↗](https://coawp.com/go/e9099b62-cc5d-45dc-b5f3-50117de2c55f?from=github-us-finance) |
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
 ## Corporate Finance
 
-<sub>140 open roles</sub>
+<sub>141 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -565,6 +564,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Finance, Intern | Denver, CO | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/e01596bd-9266-4972-99f0-53c9c5fc8970?from=github-us-finance) |
 | **United Parcel Service (UPS)** | BaSE Finance, Intern | United States | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/9540bd53-9e74-414e-ae9f-f949b19b3883?from=github-us-finance) |
 | **Heaven Hill** | Financial Planning & Analysis, Intern | Louisville, KY | 4 months | Dec 18 | [Apply ↗](https://coawp.com/go/16505447-703f-4e1b-a2f2-b3d4f5588e0d?from=github-us-finance) |
+| **Driven Brands** | FP&A, Intern | Charlotte, NC | — | Dec 17 | [Apply ↗](https://coawp.com/go/979fcc6b-81a1-44ee-b9a0-870e61fd870b?from=github-us-finance) |
 | **Humana** | Graduate – Capital Strategy & Planning, Intern | Arlington, VA<br>Louisville, KY | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/39439a13-f00d-49ad-a8ba-1fe96b025965?from=github-us-finance) |
 | **OneMain Financial** | Finance Analyst, Intern | New York | — | Dec 17 | [Apply ↗](https://coawp.com/go/3626953b-4b48-48ff-b154-d08bd4d722f2?from=github-us-finance) |
 | **Oracle** | Financial Analyst – One Finance, Intern | Nashville, TN | — | Dec 17 | [Apply ↗](https://coawp.com/go/35159344-85b5-4e7a-a95f-f3543d474d58?from=github-us-finance) |
@@ -1022,7 +1022,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-finance-internships-2027">Back to top</a></sub></p>
 
-**[View 4 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&utm_source=github&utm_medium=readme&utm_campaign=us-finance)**
+**[View 6 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=finance,insurance&utm_source=github&utm_medium=readme&utm_campaign=us-finance)**
 
 ## Questions
 
